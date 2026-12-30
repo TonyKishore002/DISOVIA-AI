@@ -1,0 +1,102 @@
+[
+{
+"tneaCode": "1",
+"programme": "Regular B.E./B.Tech.",
+"category": "Tamil Nadu student",
+"perSemester": 15200,
+"firstPayment": 32000,
+"year": "2025-26",
+"source": "fee-ceg",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "1",
+"programme": "Regular B.E./B.Tech.",
+"category": "First graduate",
+"perSemester": 9200,
+"firstPayment": 26000,
+"year": "2025-26",
+"source": "fee-ceg",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "1",
+"programme": "Self-supporting B.E./B.Tech.",
+"category": "Tamil Nadu student",
+"perSemester": 25000,
+"firstPayment": 41800,
+"year": "2025-26",
+"source": "fee-ceg",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "1",
+"programme": "Self-supporting B.E./B.Tech.",
+"category": "First graduate",
+"perSemester": 10200,
+"firstPayment": 27000,
+"year": "2025-26",
+"source": "fee-ceg",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "2",
+"programme": "Regular B.Tech.",
+"category": "Tamil Nadu student",
+"perSemester": 15200,
+"firstPayment": 32000,
+"year": "2025-26",
+"source": "fee-act",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "2",
+"programme": "Self-supporting B.Tech.",
+"category": "Tamil Nadu student",
+"perSemester": 25000,
+"firstPayment": 41800,
+"year": "2025-26",
+"source": "fee-act",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "4",
+"programme": "Regular B.E./B.Tech. (except Aeronautical)",
+"category": "Tamil Nadu student",
+"perSemester": 15200,
+"firstPayment": 32000,
+"year": "2025-26",
+"source": "fee-mit",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "4",
+"programme": "Regular B.E./B.Tech. (except Aeronautical)",
+"category": "First graduate",
+"perSemester": 9200,
+"firstPayment": 26000,
+"year": "2025-26",
+"source": "fee-mit",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "4",
+"programme": "Regular B.E. Aeronautical Engineering",
+"category": "Tamil Nadu student",
+"perSemester": 18200,
+"firstPayment": 35000,
+"year": "2025-26",
+"source": "fee-mit",
+"note": "First payment includes a refundable deposit of ₹7,000"
+},
+{
+"tneaCode": "4",
+"programme": "Regular B.E. Aeronautical Engineering",
+"category": "First graduate",
+"perSemester": 10200,
+"firstPayment": 27000,
+"year": "2025-26",
+"source": "fee-mit",
+"note": "First payment includes a refundable deposit of ₹7,000"
+}
+]

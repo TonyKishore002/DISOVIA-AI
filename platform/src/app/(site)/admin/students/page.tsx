@@ -1,0 +1,16 @@
+import { desc, sql } from "drizzle-orm";
+import { Act } from "@/components/admin";
+import { Empty, Pager } from "@/components/ui";
+import { getDb } from "@/db/client";
+import { ref } from "@/db/ref";
+import { assessments, reviews, users } from "@/db/schema";
+import { fmtDate } from "@/lib/constants";
+import { pageOf } from "@/lib/server/admin";
+import { requireAdmin } from "@/lib/server/session";
+export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
+  const me = await requireAdmin(), p = await searchParams, q = (p.q ?? "").slice(0, 100), page = pageOf(p.page), db = await getDb(), like = "%" + q.replace(/[%_\\]/g, "\\$&") + "%";
+  const where = q ? sql`(${users.name} ilike ${like} or ${users.email} ilike ${like})` : undefined;
+  const [[{ n }], rows] = await Promise.all([db.select({ n: sql<number>`count(*)::int` }).from(users).where(where), db.select({ id: users.id, name: users.name, email: users.email, role: users.role, status: users.status, createdAt: users.createdAt, last: users.lastLoginAt, tests: sql<number>`(select count(*)::int from ${assessments} a where a.user_id = ${ref(users.id)})`, revs: sql<number>`(select count(*)::int from ${reviews} r where r.user_id = ${ref(users.id)})` }).from(users).where(where).orderBy(desc(users.id)).limit(30).offset((page - 1) * 30)]);
+  return <div className="stack"><h1>Students and administrators</h1><p className="muted prose">Marks, chats, results and optional eligibility details are private to each student and are not shown here.</p><form className="row"><label className="sr" htmlFor="q">Search by name or email</label><input id="q" name="q" type="search" className="input" style={{ maxWidth: 360 }} placeholder="Name or email" defaultValue={q} /><button className="btn" style={{ minHeight: 54 }}>Search</button></form>
+    {rows.length ? <ul className="list">{rows.map((u) => <li key={u.id} className="stack-sm"><p className="row"><span className="strong">{u.name}</span><span>{u.email}</span>{u.role === "admin" && <span className="tag iris">Administrator</span>}{u.status === "suspended" && <span className="tag bad">Suspended</span>}</p><p className="small muted">Joined {fmtDate(u.createdAt)}. {u.last ? `Last signed in ${fmtDate(u.last)}.` : "Never signed in."} {u.tests} {u.tests === 1 ? "assessment" : "assessments"}, {u.revs} {u.revs === 1 ? "review" : "reviews"}.</p>{u.id === me.id ? <p className="small">This is you.</p> : <div className="row"><Act url={`/api/admin/users/${u.id}`} body={{ action: "reset_link" }} ask="Are you sure who you are giving this to?" show="reset">Password reset link</Act>{u.status === "active" ? <Act url={`/api/admin/users/${u.id}`} body={{ action: "suspend" }} ask="Suspend this account?">Suspend</Act> : <Act url={`/api/admin/users/${u.id}`} body={{ action: "restore" }}>Restore</Act>}<Act url={`/api/admin/users/${u.id}`} body={{ action: u.role === "admin" ? "make_student" : "make_admin" }} ask={u.role === "admin" ? "Remove administrator access?" : "Give full administrator access?"}>{u.role === "admin" ? "Remove administrator" : "Make administrator"}</Act></div>}</li>)}</ul> : <Empty title="Nobody found" />}<Pager page={page} pages={Math.ceil(n / 30)} href={(x) => `/admin/students?page=${x}${q ? `&q=${encodeURIComponent(q)}` : ""}`} /></div>;
+}

@@ -1,0 +1,25 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { and, asc, eq } from "drizzle-orm";
+import { Act, FeeForm, ProgrammeForm, RecordForm } from "@/components/admin";
+import { STATUS, factName } from "@/components/facts";
+import { Ext } from "@/components/ui";
+import { getDb } from "@/db/client";
+import * as t from "@/db/schema";
+import { fmtDate, fmtINR } from "@/lib/constants";
+import { sourceOptions } from "@/lib/server/admin";
+import { listCourses } from "@/lib/server/queries";
+import { TITLE, readRecord, recordStrings } from "@/lib/server/records";
+import { requireAdmin } from "@/lib/server/session";
+export default async function Page({ params }: { params: Promise<{ type: string; id: string }> }) {
+  await requireAdmin(); const p = await params, type = p.type as t.EntityType, isNew = p.id === "new", id = Number(p.id);
+  if (!Object.hasOwn(TITLE, type) || (!isNew && !/^\d{1,9}$/.test(p.id))) notFound();
+  const db = await getDb(), [r, sources] = await Promise.all([isNew ? null : readRecord(type, id), sourceOptions()]); if (!isNew && !r) notFound();
+  const facts = isNew ? [] : await db.select({ f: t.factSources, title: t.sources.title, url: t.sources.url }).from(t.factSources).leftJoin(t.sources, eq(t.sources.id, t.factSources.sourceId)).where(and(eq(t.factSources.entityType, type), eq(t.factSources.entityId, id))).orderBy(asc(t.factSources.field));
+  const college = type === "college" && r ? await Promise.all([db.select().from(t.collegeProgrammes).where(eq(t.collegeProgrammes.collegeId, id)).orderBy(asc(t.collegeProgrammes.name)), db.select().from(t.collegeFees).where(eq(t.collegeFees.collegeId, id)).orderBy(asc(t.collegeFees.id)), listCourses()]) : null;
+  const name = r ? String(r[TITLE[type]]) : `New ${type}`, url = `/api/admin/colleges/${id}`;
+  return <div className="stack-lg"><div className="row between"><h1>{name}</h1>{r && r.published === true && <Link className="btn ghost sm" href={`/${type}s/${r.slug}`}>See the student page</Link>}</div><div className="split"><section className="stack"><h2>Details</h2><RecordForm key={r ? String((r.updatedAt as Date).getTime()) : "new"} type={type} id={isNew ? null : id} initial={recordStrings(type, r)} published={r ? r.published as boolean : false} sources={sources} warn={isNew ? "Leave anything you cannot confirm empty. Students will see “Information unavailable”." : undefined} /></section>
+    <aside className="stack"><h2 className="h3">Facts and sources</h2>{facts.length ? <ul className="src-list">{facts.map(({ f, title, url }) => <li key={f.id} className="stack-sm small"><p className="strong">{factName(f.field)}</p><p>{url ? <Ext href={url}>{title}</Ext> : "Written by Disovia"}</p><p><span className={`tag ${STATUS[f.status][0]}`}>{STATUS[f.status][1]}</span></p>{f.verifiedAt && <p className="muted">Checked {fmtDate(f.verifiedAt)}</p>}{f.note && <p className="muted">{f.note}</p>}{f.status !== "editorial" && <div className="row">{f.sourceId && f.status !== "admin_verified" && <Act method="PATCH" url={`/api/admin/facts/${f.id}`} body={{ status: "admin_verified" }} ask="Did you compare it with the source?">I checked this</Act>}{f.status !== "outdated" && <Act method="PATCH" url={`/api/admin/facts/${f.id}`} body={{ status: "outdated" }}>May be old</Act>}</div>}</li>)}</ul> : <p className="muted small">No facts recorded yet.</p>}</aside></div>
+    {college && <><section className="stack"><div className="row between"><h2>Programmes ({college[0].length})</h2>{!!r!.aicteId && <Act method="PUT" url={`${url}/programmes`} show="sync">Update from AICTE</Act>}</div>{college[0].length > 0 && <div className="table-wrap" tabIndex={0} role="region" aria-label="Table" style={{ maxHeight: 420, overflowY: "auto" }}><table><thead><tr><th>Programme</th><th className="num">Places</th><th>Year</th><th><span className="sr">Actions</span></th></tr></thead><tbody>{college[0].map((x) => <tr key={x.id}><td>{x.name}</td><td className="num">{x.intake ?? "–"}</td><td>{x.academicYear}</td><td><Act method="DELETE" url={`${url}/programmes/${x.id}`} ask="Remove it?">Remove</Act></td></tr>)}</tbody></table></div>}<details className="acc"><summary>Add a programme by hand</summary><div><ProgrammeForm collegeId={id} sources={sources} courses={college[2].map((c) => ({ slug: c.slug, label: `${c.award} ${c.name}` }))} /></div></details></section>
+      <section className="stack"><h2>Fees ({college[1].length})</h2>{college[1].length > 0 && <div className="table-wrap" tabIndex={0} role="region" aria-label="Table"><table><thead><tr><th>Programme</th><th>Student</th><th className="num">Per year</th><th>Year</th><th><span className="sr">Actions</span></th></tr></thead><tbody>{college[1].map((x) => <tr key={x.id}><td>{x.programme}</td><td>{x.category}</td><td className="num">{fmtINR(x.perYear)}</td><td>{x.academicYear}</td><td><Act method="DELETE" url={`${url}/fees/${x.id}`} ask="Remove it?">Remove</Act></td></tr>)}</tbody></table></div>}<details className="acc"><summary>Add a fee</summary><div><FeeForm collegeId={id} sources={sources} /></div></details></section></>}</div>;
+}

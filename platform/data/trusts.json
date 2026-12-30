@@ -1,0 +1,2339 @@
+{
+ "version": "2026-12-30",
+ "sources": [
+  {
+   "slug": "b4s-alkem-healthcare-scholarship-program",
+   "title": "Alkem Healthcare Scholarship, 2026–27",
+   "publisher": "Alkem Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/alkem-healthcare-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-gsk-scholars-programme",
+   "title": "GSK Scholars Programme, 2026–27",
+   "publisher": "GSK Pharma, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/gsk-scholars-programme",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-aarohan-mbbs-scholarship",
+   "title": "Aarohan MBBS Scholarship, 2026–27",
+   "publisher": "Buddy4Study India Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/aarohan-mbbs-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-tsdpl-silver-jubilee-scholarship-program",
+   "title": "TSDPL Silver Jubilee Scholarship, 2026–27",
+   "publisher": "Tata Steel Downstream Products (TSDPL), on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/tsdpl-silver-jubilee-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-colgate-keep-india-smiling-scholarship-program",
+   "title": "Colgate Keep India Smiling Scholarship, 2026–27",
+   "publisher": "Colgate-Palmolive (India), on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/colgate-keep-india-smiling-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-winnie-sun-scholarship-program",
+   "title": "Winnie Sun Scholarship for girls in MBBS, 2026–27",
+   "publisher": "Concentrix, with Buddy4Study India Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/winnie-sun-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-buddy4study-india-foundation-scholarship",
+   "title": "Buddy4Study India Foundation Scholarship, 2026–27",
+   "publisher": "Buddy4Study India Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-gev-memorial-merit-scholarship-for-law-students",
+   "title": "GEV Memorial Merit Scholarship for law students, 2026–27",
+   "publisher": "GEV Memorial scholarship fund, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/gev-memorial-merit-scholarship-for-law-students",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-loreal-india-for-young-women-in-science-scholarships",
+   "title": "L’Oréal India For Young Women in Science, 2026–27",
+   "publisher": "L’Oréal India, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/loreal-india-for-young-women-in-science-scholarships",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-the-tata-capital-pankh-scholarship-programme",
+   "title": "Tata Capital Pankh Scholarship, 2026–27",
+   "publisher": "Tata Capital, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-tata-aia-paras-scholarship-programme",
+   "title": "Tata AIA PARAS Scholarship, 2026–27",
+   "publisher": "Tata AIA Life Insurance, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/tata-aia-paras-scholarship-programme",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-teleperformance-scholarship",
+   "title": "TP Scholarship for degree students, 2026–27",
+   "publisher": "TP (Teleperformance), on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/teleperformance-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-dr-rajendra-prasad-scholarship-program",
+   "title": "Dr. Rajendra Prasad Scholarship, 2026–27",
+   "publisher": "Buddy4Study India Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/dr-rajendra-prasad-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-mahindra-saarthi-abhiyaan",
+   "title": "Mahindra Saarthi Abhiyaan for truck drivers’ daughters, 2026–27",
+   "publisher": "Mahindra & Mahindra, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/mahindra-saarthi-abhiyaan",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-buddy4study-gati-shakti-scholarship-program",
+   "title": "Gati Shakti Scholarship for drivers’ children, 2026–27",
+   "publisher": "Buddy4Study India Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/buddy4study-gati-shakti-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-sml-mahindra-scholarship-program",
+   "title": "SML Unnati Scholarship for drivers’ daughters, 2026–27",
+   "publisher": "SML Mahindra, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/sml-mahindra-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-jk-tyre-shiksha-sarthi-scholarship-program",
+   "title": "JK Tyre Shiksha Sarthi Scholarship, 2026–27",
+   "publisher": "JK Tyre & Industries, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/jk-tyre-shiksha-sarthi-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-aditya-birla-capital-scholarship",
+   "title": "Aditya Birla Capital Scholarship for girls, 2026–27",
+   "publisher": "Aditya Birla Capital, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/aditya-birla-capital-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-ugo-scholarship-program",
+   "title": "U-Go Scholarship for young women, 2026–27",
+   "publisher": "U-Go, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/ugo-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-rolls-royce-wings4her-scholarship-for-women-engineering-stud",
+   "title": "Rolls-Royce Wings4Her Scholarship, 2026–27",
+   "publisher": "Rolls-Royce India, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/rolls-royce-wings4her-scholarship-for-women-engineering-students",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-hope-engineering-scholarship-by-schaeffler-india",
+   "title": "Schaeffler India HOPE Engineering Scholarship, 2026–27",
+   "publisher": "Schaeffler India, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/hope-engineering-scholarship-by-schaeffler-india",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-dxc-progressing-minds-scholarship",
+   "title": "DXC Progressing Minds Scholarship, 2026–27",
+   "publisher": "DXC Technology, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/dxc-progressing-minds-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-bharti-airtel-scholarship",
+   "title": "Bharti Airtel Scholarship, 2026–27",
+   "publisher": "Bharti Airtel Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/bharti-airtel-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-bajaj-finserv-scholarship-program",
+   "title": "Bajaj Finserv Scholarship, 2026–27",
+   "publisher": "Bajaj Finserv, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/bajaj-finserv-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-idfc-first-bank-engineering-scholarship",
+   "title": "IDFC FIRST Bank Engineering Scholarship, 2026–27",
+   "publisher": "IDFC FIRST Bank, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/idfc-first-bank-engineering-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-mohan-t-advani-centennial-scholarship-programme",
+   "title": "Mohan T Advani Centennial Scholarship, 2026–27",
+   "publisher": "Blue Star Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/mohan-t-advani-centennial-scholarship-programme",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-sdef-india-scholarship",
+   "title": "SDEF India Scholarship, 2026–27",
+   "publisher": "SDEF, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/sdef-india-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-shiksha-sankalp-lakshya-scholarship",
+   "title": "Shiksha Sankalp Lakshya Scholarship, 2026–27",
+   "publisher": "Shiksha Sankalp Society, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/shiksha-sankalp-lakshya-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-raman-kant-munjal-scholarships",
+   "title": "Raman Kant Munjal Scholarship, 2026–27",
+   "publisher": "Raman Kant Munjal Foundation, Hero FinCorp, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/raman-kant-munjal-scholarships",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-vylor-agritech-scholarship-program",
+   "title": "VYLOR Agritech Scholarship, 2026–27",
+   "publisher": "VYLOR, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/vylor-agritech-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-b-s-abdur-rahman-india-in-a-classroom-scholarship",
+   "title": "B.S. Abdur Rahman India in a Classroom Scholarship, 2026–27",
+   "publisher": "B.S. Abdur Rahman Crescent Institute, Chennai, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/b-s-abdur-rahman-india-in-a-classroom-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-ratti-chhatr-scholarship",
+   "title": "Panasonic Ratti Chhatr Scholarship for IIT students, 2026–27",
+   "publisher": "Panasonic, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/ratti-chhatr-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-wings-women-inspiring-growth-in-stem",
+   "title": "WINGS Scholarship for women at IIT Bombay, 2026–27",
+   "publisher": "IIT Bombay, WINGS programme, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/wings-women-inspiring-growth-in-stem",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-ujjivan-small-finance-bank-transgender-scholarship",
+   "title": "Ujjivan Transgender Scholarship, 2026–27",
+   "publisher": "Ujjivan Small Finance Bank, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/ujjivan-small-finance-bank-transgender-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-nikon-scholarship-program",
+   "title": "Nikon Scholarship for photography students, 2026–27",
+   "publisher": "Nikon India, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/nikon-scholarship-program",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-iet-india-scholarship-awards",
+   "title": "IET India Scholarship Award, 2026–27",
+   "publisher": "The Institution of Engineering and Technology, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/iet-india-scholarship-awards",
+   "kind": "web page"
+  }
+ ],
+ "scholarships": [
+  {
+   "slug": "alkem-bsc-nursing",
+   "name": "Alkem Healthcare Scholarship: B.Sc. Nursing",
+   "provider": "Alkem Foundation",
+   "kind": "trust",
+   "source": "b4s-alkem-healthcare-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/alkem-healthcare-scholarship-program",
+    "match": "Alkem Healthcare Scholarship Program (B.Sc. Nursing)"
+   },
+   "summary": "For first-year B.Sc. Nursing students in government colleges.",
+   "benefit": "₹50,000, for one year.",
+   "eligibility": [
+    "First year of B.Sc. Nursing in a recognised government college",
+    "Parents’ income up to ₹8 lakh a year",
+    "Students who lost a parent, or have a disability, get preference"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "other": [
+     "You study first-year B.Sc. Nursing in a government college"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-12-16",
+   "closesOn": "2027-01-15",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It pays for hostel, food, uniforms and books, in the first year of nursing.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/alkem-healthcare-scholarship-program"
+  },
+  {
+   "slug": "alkem-mbbs",
+   "name": "Alkem Healthcare Scholarship: MBBS",
+   "provider": "Alkem Foundation",
+   "kind": "trust",
+   "source": "b4s-alkem-healthcare-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/alkem-healthcare-scholarship-program",
+    "match": "Alkem Healthcare Scholarship Program (MBBS)"
+   },
+   "summary": "For first-year MBBS students in government medical colleges.",
+   "benefit": "₹60,000, for one year.",
+   "eligibility": [
+    "First year of MBBS in a government medical college",
+    "Parents’ income up to ₹8 lakh a year",
+    "Students who lost a parent, or have a disability, get preference"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "other": [
+     "You study first-year MBBS in a government college"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-12-16",
+   "closesOn": "2027-01-15",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "Government MBBS fees are low, but hostel, books and instruments are not. This covers the costly first year.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/alkem-healthcare-scholarship-program"
+  },
+  {
+   "slug": "gsk-scholars",
+   "name": "GSK Scholars Programme",
+   "provider": "GSK Pharma",
+   "kind": "trust",
+   "source": "b4s-gsk-scholars-programme",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/gsk-scholars-programme",
+    "match": "GSK Scholars Programme"
+   },
+   "summary": "Long support for MBBS students in government medical colleges.",
+   "benefit": "Up to ₹1 lakh a year, for up to 4.5 years.",
+   "eligibility": [
+    "First year of MBBS in a government medical college",
+    "At least 65% in Class 12",
+    "Parents’ income below ₹6 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 65,
+    "other": [
+     "You study first-year MBBS in a government college"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-12-02",
+   "closesOn": "2027-01-10",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It runs for almost the whole MBBS course, so the family can plan every year and not only the first.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/gsk-scholars-programme"
+  },
+  {
+   "slug": "aarohan-mbbs",
+   "name": "Aarohan MBBS Scholarship",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-aarohan-mbbs-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/aarohan-mbbs-scholarship",
+    "match": "Aarohan MBBS Scholarship"
+   },
+   "summary": "For first-year MBBS students in government or private colleges.",
+   "benefit": "₹1 lakh, once.",
+   "eligibility": [
+    "First year of MBBS through NEET UG counselling, in a government or private college",
+    "At least 60% in Class 12",
+    "Family income up to ₹6 lakh a year",
+    "No other scholarship of the same kind at the same time",
+    "You agree to do 20 hours of community health service"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 60,
+    "other": [
+     "You study first-year MBBS and have no similar scholarship"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "NEET UG counselling allotment letter"
+   ],
+   "mode": "window",
+   "opensOn": "2026-12-09",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It also accepts private medical colleges, where the first-year fee is hardest.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/aarohan-mbbs-scholarship"
+  },
+  {
+   "slug": "tsdpl-mbbs-bds",
+   "name": "TSDPL Silver Jubilee Scholarship: MBBS and BDS",
+   "provider": "Tata Steel Downstream Products (TSDPL)",
+   "kind": "trust",
+   "source": "b4s-tsdpl-silver-jubilee-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/tsdpl-silver-jubilee-scholarship-program",
+    "match": "TSDPL Silver Jubilee Scholarship Program 2026-27 (MBBS / BDS)"
+   },
+   "summary": "For MBBS and BDS students who finished Class 12 in Chennai or eight other places.",
+   "benefit": "₹1 lakh, for one year.",
+   "eligibility": [
+    "Any year of MBBS or BDS",
+    "At least 60% in Class 10 and in Class 12",
+    "Class 12 completed in Chennai, Tada or one of seven other listed places",
+    "Family income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 500000,
+    "minPercent": 60,
+    "other": [
+     "You finished Class 12 in Chennai or another listed place, and study MBBS or BDS"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-11-30",
+   "closesOn": "2027-01-02",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It is meant for a few named places, and Chennai is one of them. It pays for fees, books and hostel for a year.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/tsdpl-silver-jubilee-scholarship-program"
+  },
+  {
+   "slug": "colgate-bds",
+   "name": "Colgate Keep India Smiling Scholarship: BDS",
+   "provider": "Colgate-Palmolive (India)",
+   "kind": "trust",
+   "source": "b4s-colgate-keep-india-smiling-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/colgate-keep-india-smiling-scholarship-program",
+    "match": "Colgate Keep India Smiling Scholarship for BDS"
+   },
+   "summary": "For dental students in any year.",
+   "benefit": "₹75,000, once.",
+   "eligibility": [
+    "Any year of BDS in a government or private college",
+    "At least 65% in Class 12; later years also need 60% in the last examination",
+    "Parents’ income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 65,
+    "other": [
+     "You study BDS"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-11-09",
+   "closesOn": "2026-12-21",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "Dental students buy their own instruments. This helps with those costs and with the fee.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/colgate-keep-india-smiling-scholarship-program"
+  },
+  {
+   "slug": "winnie-sun-mbbs",
+   "name": "Winnie Sun Scholarship for girls in MBBS",
+   "provider": "Concentrix, with Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-winnie-sun-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/winnie-sun-scholarship-program",
+    "match": "Winnie Sun Scholarship Program"
+   },
+   "summary": "For girls in the first year of MBBS.",
+   "benefit": "Up to ₹65,000 a year, for the whole course.",
+   "eligibility": [
+    "Girl in the first year of MBBS in a recognised college",
+    "Family income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 500000,
+    "other": [
+     "You study first-year MBBS"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-09-28",
+   "closesOn": "2026-11-15",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It continues for up to five years, so a girl can finish the long MBBS course without stopping for money.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/winnie-sun-scholarship-program"
+  },
+  {
+   "slug": "b4s-foundation-medical",
+   "name": "Buddy4Study India Foundation Scholarship: medical and health",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-india-foundation-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+    "match": "Buddy4Study India Foundation Scholarship For Medical Courses"
+   },
+   "summary": "For MBBS, BDS, B.Pharm., health science and similar degrees.",
+   "benefit": "₹20,000 to ₹1 lakh.",
+   "eligibility": [
+    "First or second year of a medical, pharmacy or health degree",
+    "At least 60% in Class 12, and in the first year if you are in the second",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 60
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "First-year mark sheet, for second-year students"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-21",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "medical"
+   ],
+   "purpose": "It covers pharmacy and allied health degrees too, which many medical scholarships leave out.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship"
+  },
+  {
+   "slug": "b4s-foundation-engineering",
+   "name": "Buddy4Study India Foundation Scholarship: engineering",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-india-foundation-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+    "match": "Buddy4Study India Foundation Scholarship for Engineering"
+   },
+   "summary": "For first and second-year B.E. and B.Tech. students.",
+   "benefit": "₹35,000 to ₹75,000.",
+   "eligibility": [
+    "First or second year of B.E. or B.Tech. in a recognised college",
+    "At least 60% in Class 12, and in the first year if you are in the second",
+    "Family income up to ₹8 lakh a year",
+    "Government school students, girls and orphans get preference"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 60
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "First-year mark sheet, for second-year students"
+   ],
+   "mode": "window",
+   "opensOn": "2026-05-21",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It is open to every branch and every recognised college, so most engineering students can try.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship"
+  },
+  {
+   "slug": "b4s-foundation-design",
+   "name": "Buddy4Study India Foundation Scholarship: design and architecture",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-india-foundation-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+    "match": "Buddy4Study India Foundation Scholarship for Design"
+   },
+   "summary": "For B.Des., B.F.A., B.Arch. and planning students.",
+   "benefit": "₹30,000 to ₹60,000.",
+   "eligibility": [
+    "First or second year of a design, fine arts, architecture or planning degree",
+    "At least 60% in Class 12, and in the first year if you are in the second",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 60,
+    "other": [
+     "You study design, fine arts, architecture or planning"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "First-year mark sheet, for second-year students"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-21",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "engineering",
+    "arts"
+   ],
+   "purpose": "This helps creative students with the fee, materials and a laptop.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship"
+  },
+  {
+   "slug": "b4s-foundation-law",
+   "name": "Buddy4Study India Foundation Scholarship: law",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-india-foundation-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+    "match": "Buddy4Study India Foundation Scholarship for Integrated Law"
+   },
+   "summary": "For students of the five-year law degree.",
+   "benefit": "₹50,000 to ₹2 lakh.",
+   "eligibility": [
+    "First or second year of a five-year integrated law degree",
+    "At least 60% in Class 12, and in the first year if you are in the second",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 60,
+    "other": [
+     "You study an integrated law degree"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "First-year mark sheet, for second-year students"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-21",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "arts"
+   ],
+   "purpose": "Law schools that admit through CLAT are expensive. This can pay a real part of the fee.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship"
+  },
+  {
+   "slug": "b4s-foundation-degree",
+   "name": "Buddy4Study India Foundation Scholarship: any degree",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-india-foundation-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship",
+    "match": "Buddy4Study India Foundation Scholarship for General Graduation"
+   },
+   "summary": "For first-year students of any regular degree.",
+   "benefit": "The page prints two ranges, from ₹6,000 to ₹50,000. Check the form for the present amount.",
+   "eligibility": [
+    "First year of a regular full-time degree in any stream",
+    "At least 60% in Class 12",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 60
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Mark sheet of your last class or semester",
+    "Income certificate or other income proof",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-05-28",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "It is for ordinary B.A., B.Sc. and B.Com. students, whom many company scholarships leave out.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-india-foundation-scholarship"
+  },
+  {
+   "slug": "gev-memorial-law",
+   "name": "GEV Memorial Merit Scholarship for law students",
+   "provider": "GEV Memorial scholarship fund",
+   "kind": "trust",
+   "source": "b4s-gev-memorial-merit-scholarship-for-law-students",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/gev-memorial-merit-scholarship-for-law-students",
+    "match": "GEV Memorial Merit Scholarship"
+   },
+   "summary": "For law students, and for students who have applied for a law entrance exam.",
+   "benefit": "₹50,000 to ₹2 lakh a year.",
+   "eligibility": [
+    "Studying law in any year, or applied for CLAT, AILET, LSAT or another law entrance exam",
+    "At least 60% in Class 10 and in Class 12",
+    "Parents’ income up to ₹10 lakh a year",
+    "You agree to join the mentoring programme"
+   ],
+   "rules": {
+    "incomeMax": 1000000,
+    "minPercent": 60,
+    "other": [
+     "You study law or have applied for a law entrance exam"
+    ]
+   },
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Admission letter, college ID or bonafide certificate",
+    "Income certificate or other income proof",
+    "Law entrance result, if you have one",
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID"
+   ],
+   "mode": "window",
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "arts"
+   ],
+   "purpose": "You can apply before you have a seat, and it also gives you a mentor in the law profession.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/gev-memorial-merit-scholarship-for-law-students"
+  },
+  {
+   "slug": "loreal-women-in-science",
+   "name": "L’Oréal India For Young Women in Science",
+   "provider": "L’Oréal India",
+   "kind": "trust",
+   "source": "b4s-loreal-india-for-young-women-in-science-scholarships",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/loreal-india-for-young-women-in-science-scholarships",
+    "match": "Young Women In Science Scholarships 2026-27 for UG"
+   },
+   "summary": "For girls who study a science-related degree.",
+   "benefit": "₹62,500, for one year.",
+   "eligibility": [
+    "Girl in any year of a science-related degree, except the final year",
+    "At least 85% in Class 12, science stream",
+    "Parents’ income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 600000,
+    "minPercent": 85,
+    "other": [
+     "You studied science and take a science-related degree"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-10-05",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "It encourages girls to stay in science, and the name of the award also helps in later applications.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/loreal-india-for-young-women-in-science-scholarships"
+  },
+  {
+   "slug": "tata-capital-pankh",
+   "name": "Tata Capital Pankh Scholarship",
+   "provider": "Tata Capital",
+   "kind": "trust",
+   "source": "b4s-the-tata-capital-pankh-scholarship-programme",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme",
+    "match": "Tata Capital Pankh Scholarship Programme for General Graduation"
+   },
+   "summary": "For degree, diploma and ITI students from low-income families.",
+   "benefit": "Part of the fee, up to ₹18,000. Higher marks bring a larger share.",
+   "eligibility": [
+    "Studying a degree such as B.A., B.Sc. or B.Com., a diploma or an ITI course",
+    "At least 60% in your last class or semester",
+    "Parents’ income up to ₹4 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 400000,
+    "other": [
+     "At least 60% in your last class or semester"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Mark sheet of your last class or semester",
+    "Admission letter, college ID or bonafide certificate",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-06-04",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "In an arts and science college it can pay most of the yearly fee.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/the-tata-capital-pankh-scholarship-programme"
+  },
+  {
+   "slug": "tata-aia-paras",
+   "name": "Tata AIA PARAS Scholarship",
+   "provider": "Tata AIA Life Insurance",
+   "kind": "trust",
+   "source": "b4s-tata-aia-paras-scholarship-programme",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/tata-aia-paras-scholarship-programme",
+    "match": "Tata AIA PARAS Scholarship Program"
+   },
+   "summary": "For students of commerce, economics, management, statistics and similar degrees.",
+   "benefit": "₹15,000 a year.",
+   "eligibility": [
+    "Studying commerce, economics, accounts, banking, management, data science, statistics or a similar degree",
+    "Woman, transgender person, person with a disability, or SC or ST student",
+    "Parents’ income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 500000,
+    "other": [
+     "You are a woman, transgender person, person with a disability, or SC or ST student"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "Community or disability certificate, if it applies"
+   ],
+   "mode": "window",
+   "opensOn": "2026-12-14",
+   "closesOn": "2027-01-07",
+   "streams": [
+    "arts"
+   ],
+   "purpose": "It opens finance and insurance careers to students who are often missing from them.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/tata-aia-paras-scholarship-programme"
+  },
+  {
+   "slug": "tp-undergraduate",
+   "name": "TP Scholarship for degree students",
+   "provider": "TP (Teleperformance)",
+   "kind": "trust",
+   "source": "b4s-teleperformance-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/teleperformance-scholarship",
+    "match": "TP Scholarship for Undergraduate Students"
+   },
+   "summary": "For degree students in cities where TP has an office.",
+   "benefit": "₹30,000, once.",
+   "eligibility": [
+    "Any year of a degree, in a college in a listed TP city",
+    "At least 60% in your last class or semester",
+    "Parents’ income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 500000,
+    "other": [
+     "Your college is in a city on TP’s list",
+     "At least 60% in your last class or semester"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-06-30",
+   "closesOn": "2027-01-03",
+   "streams": [],
+   "purpose": "The amount is the same for every course, so it goes a long way in a low-fee college. Check the city list first.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/teleperformance-scholarship"
+  },
+  {
+   "slug": "rajendra-prasad-class12",
+   "name": "Dr. Rajendra Prasad Scholarship: after Class 12",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-dr-rajendra-prasad-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/dr-rajendra-prasad-scholarship-program",
+    "match": "Dr. Rajendra Prasad Scholarship Program 2026-27 (For 12th passed"
+   },
+   "summary": "For students who passed Class 12 in 2025 or 2026.",
+   "benefit": "Up to ₹30,000, once, depending on your fee.",
+   "eligibility": [
+    "Passed Class 12 in 2025 or 2026",
+    "At least 65% in Class 12",
+    "Parents’ income up to ₹8 lakh a year",
+    "Government school students and persons with disabilities get preference"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 65
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-04-21",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "It helps with the move from school to college: admission fee, books and the first months of rent.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/dr-rajendra-prasad-scholarship-program"
+  },
+  {
+   "slug": "mahindra-saarthi",
+   "name": "Mahindra Saarthi Abhiyaan for truck drivers’ daughters",
+   "provider": "Mahindra & Mahindra",
+   "kind": "trust",
+   "source": "b4s-mahindra-saarthi-abhiyaan",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/mahindra-saarthi-abhiyaan",
+    "match": "Mahindra Saarthi Abhiyaan"
+   },
+   "summary": "For daughters of truck drivers, from Class 11 to postgraduate level.",
+   "benefit": "₹10,000.",
+   "eligibility": [
+    "Girl in Class 11 or 12, a diploma, a degree or a postgraduate course",
+    "Daughter or ward of a truck driver"
+   ],
+   "rules": {
+    "gender": "female",
+    "other": [
+     "A parent or guardian drives a truck"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Mark sheet of your last class or semester",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "Commercial driving licence of the parent"
+   ],
+   "mode": "window",
+   "opensOn": "2026-10-12",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "It keeps girls studying in families that depend on a driver’s income.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/mahindra-saarthi-abhiyaan"
+  },
+  {
+   "slug": "gati-shakti-drivers",
+   "name": "Gati Shakti Scholarship for drivers’ children",
+   "provider": "Buddy4Study India Foundation",
+   "kind": "trust",
+   "source": "b4s-buddy4study-gati-shakti-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/buddy4study-gati-shakti-scholarship-program",
+    "match": "Buddy4Study Gati Shakti Scholarship"
+   },
+   "summary": "For children of truck, bus, pickup and delivery drivers.",
+   "benefit": "Up to ₹30,000.",
+   "eligibility": [
+    "Child of a commercial vehicle driver, including last-mile delivery",
+    "Class 9 to postgraduate level",
+    "At least 60% in your last class or semester",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "other": [
+     "A parent drives a truck, bus or other commercial vehicle",
+     "At least 60% in your last class or semester"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Mark sheet of your last class or semester",
+    "Fee receipt or fee structure",
+    "Commercial driving licence of the parent"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-24",
+   "closesOn": "2026-10-31",
+   "streams": [],
+   "purpose": "Both sons and daughters can apply, not only daughters.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/buddy4study-gati-shakti-scholarship-program"
+  },
+  {
+   "slug": "sml-unnati",
+   "name": "SML Unnati Scholarship for drivers’ daughters",
+   "provider": "SML Mahindra",
+   "kind": "trust",
+   "source": "b4s-sml-mahindra-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/sml-mahindra-scholarship-program",
+    "match": "SML Unnati Scholarship"
+   },
+   "summary": "For drivers’ daughters who study science, technology or engineering.",
+   "benefit": "₹30,000.",
+   "eligibility": [
+    "Girl in any year of a science, technology or engineering degree or diploma",
+    "Daughter of a goods vehicle or bus driver",
+    "At least 60% in the last year",
+    "Family income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 600000,
+    "other": [
+     "A parent drives a truck, bus or other commercial vehicle",
+     "At least 60% in the last year"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Mark sheet of your last class or semester",
+    "Fee receipt or fee structure",
+    "Commercial driving licence of the parent",
+    "Income certificate or other income proof"
+   ],
+   "mode": "window",
+   "opensOn": "2026-09-18",
+   "closesOn": "2026-11-30",
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "purpose": "It supports girls who are the first in a driver’s family to take a technical course.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/sml-mahindra-scholarship-program"
+  },
+  {
+   "slug": "jk-tyre-shiksha-sarthi",
+   "name": "JK Tyre Shiksha Sarthi Scholarship",
+   "provider": "JK Tyre & Industries",
+   "kind": "trust",
+   "source": "b4s-jk-tyre-shiksha-sarthi-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/jk-tyre-shiksha-sarthi-scholarship-program",
+    "match": "JK Tyre Shiksha Sarthi"
+   },
+   "summary": "For daughters of heavy vehicle drivers in Tamil Nadu and four other states.",
+   "benefit": "₹25,000 a year for professional degrees and ₹15,000 for other degrees and diplomas.",
+   "eligibility": [
+    "Girl who lives in Tamil Nadu, Karnataka, Rajasthan, Madhya Pradesh or Uttarakhand",
+    "Daughter of a heavy vehicle driver",
+    "At least 55% in the last year",
+    "Parents’ income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 500000,
+    "other": [
+     "A parent drives a truck, bus or other commercial vehicle",
+     "At least 55% in the last year"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Mark sheet of your last class or semester",
+    "Class 10 and 12 mark sheets",
+    "Fee receipt or fee structure",
+    "Income certificate or other income proof",
+    "Commercial driving licence of the parent"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-04",
+   "closesOn": "2026-09-20",
+   "streams": [],
+   "purpose": "Tamil Nadu is one of only five states chosen, so this one is meant for families here.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/jk-tyre-shiksha-sarthi-scholarship-program"
+  },
+  {
+   "slug": "aditya-birla-capital-girls",
+   "name": "Aditya Birla Capital Scholarship for girls",
+   "provider": "Aditya Birla Capital",
+   "kind": "trust",
+   "source": "b4s-aditya-birla-capital-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/aditya-birla-capital-scholarship",
+    "match": "Aditya Birla Capital Scholarship"
+   },
+   "summary": "For girls in government schools and colleges.",
+   "benefit": "Up to ₹45,000 for degree students, for one year.",
+   "eligibility": [
+    "Girl in a recognised government school or college",
+    "At least 60% in the last year",
+    "Family income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 600000,
+    "other": [
+     "You study in a government college",
+     "At least 60% in the last year"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Mark sheet of your last class or semester",
+    "Class 10 and 12 mark sheets",
+    "Admission letter, college ID or bonafide certificate",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-22",
+   "closesOn": "2026-11-22",
+   "streams": [],
+   "purpose": "Fees in government colleges are low, so this can also pay for hostel, travel and books.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/aditya-birla-capital-scholarship"
+  },
+  {
+   "slug": "u-go-women",
+   "name": "U-Go Scholarship for young women",
+   "provider": "U-Go",
+   "kind": "trust",
+   "source": "b4s-ugo-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/ugo-scholarship-program",
+    "match": "U-GO Scholarship Program"
+   },
+   "summary": "For women in professional degrees such as teaching, nursing, pharmacy, medicine, engineering and law.",
+   "benefit": "₹40,000 to ₹60,000 a year until the course ends.",
+   "eligibility": [
+    "Woman in any year of a professional degree, except the final year",
+    "At least 70% in Class 10 and in Class 12",
+    "Family income below ₹5 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 500000,
+    "minPercent": 70
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-20",
+   "closesOn": "2026-08-20",
+   "streams": [],
+   "purpose": "It is paid every year for the whole course, so you can plan ahead.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/ugo-scholarship-program"
+  },
+  {
+   "slug": "rolls-royce-wings4her",
+   "name": "Rolls-Royce Wings4Her Scholarship",
+   "provider": "Rolls-Royce India",
+   "kind": "trust",
+   "source": "b4s-rolls-royce-wings4her-scholarship-for-women-engineering-stud",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/rolls-royce-wings4her-scholarship-for-women-engineering-students",
+    "match": "Rolls-Royce Wings4Her Scholarship for Women Engineering"
+   },
+   "summary": "For women in the first or second year of engineering.",
+   "benefit": "₹75,000 a year.",
+   "eligibility": [
+    "Woman in the first or second year of an engineering degree in an AICTE-recognised college",
+    "At least 60% in Class 10, Class 12 and the latest semester",
+    "Family income up to ₹4 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 400000,
+    "minPercent": 60,
+    "aicte": true
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-11-05",
+   "closesOn": "2026-11-23",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It covers the fee and also a laptop, hostel and travel, so nothing small stops you.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/rolls-royce-wings4her-scholarship-for-women-engineering-students"
+  },
+  {
+   "slug": "schaeffler-hope",
+   "name": "Schaeffler India HOPE Engineering Scholarship",
+   "provider": "Schaeffler India",
+   "kind": "trust",
+   "source": "b4s-hope-engineering-scholarship-by-schaeffler-india",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/hope-engineering-scholarship-by-schaeffler-india",
+    "match": "Schaeffler India Hope Engineering"
+   },
+   "summary": "For girls in the first year of engineering.",
+   "benefit": "₹50,000 a year for four years.",
+   "eligibility": [
+    "Girl in the first year of engineering in a recognised college",
+    "At least 60% in Class 12 science (40% for students with a disability)",
+    "Parents’ income up to ₹5 lakh a year",
+    "Mechanical, automobile, mechatronics and electrical branches get preference"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 500000,
+    "minPercent": 60
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-01",
+   "closesOn": "2026-09-03",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It supports all four years and adds six months with a mentor from the company.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/hope-engineering-scholarship-by-schaeffler-india"
+  },
+  {
+   "slug": "dxc-progressing-minds",
+   "name": "DXC Progressing Minds Scholarship",
+   "provider": "DXC Technology",
+   "kind": "trust",
+   "source": "b4s-dxc-progressing-minds-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/dxc-progressing-minds-scholarship",
+    "match": "DXC Progressing Minds Scholarship for Graduation"
+   },
+   "summary": "For women and transgender students in science, technology, engineering or mathematics.",
+   "benefit": "₹50,000, once.",
+   "eligibility": [
+    "Woman or transgender student in any year of such a degree",
+    "At least 60% in the last semester or year",
+    "Family income up to ₹4 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 400000,
+    "other": [
+     "You are a woman or a transgender student",
+     "At least 60% in the last semester or year"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-10-15",
+   "closesOn": "2026-10-31",
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "purpose": "It can pay for a laptop and internet as well as fees. The form was open for only two weeks, so be ready early.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/dxc-progressing-minds-scholarship"
+  },
+  {
+   "slug": "bharti-airtel",
+   "name": "Bharti Airtel Scholarship",
+   "provider": "Bharti Airtel Foundation",
+   "kind": "trust",
+   "source": "b4s-bharti-airtel-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/bharti-airtel-scholarship",
+    "match": "Bharti Airtel Scholarship"
+   },
+   "summary": "Full fees for first-year technology students in the top 50 engineering colleges.",
+   "benefit": "The whole yearly fee, hostel and mess charges, and a laptop, for up to five years.",
+   "eligibility": [
+    "First year of electronics, IT, computer science, data science, aerospace or a similar degree",
+    "College in the NIRF top 50 for engineering",
+    "Parents’ income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "notifiedInstitution": true,
+    "other": [
+     "You study a technology branch on their list"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "JEE or other entrance score card",
+    "Bank statements for six months"
+   ],
+   "mode": "window",
+   "opensOn": "2026-06-03",
+   "closesOn": "2026-11-16",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It can make a top college completely free. Think of it when you choose between colleges.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/bharti-airtel-scholarship"
+  },
+  {
+   "slug": "bajaj-finserv-tech",
+   "name": "Bajaj Finserv Scholarship: technology",
+   "provider": "Bajaj Finserv",
+   "kind": "trust",
+   "source": "b4s-bajaj-finserv-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/bajaj-finserv-scholarship-program",
+    "match": "Bajaj Finserv Scholarship Program FY 2026-27 (For Technology"
+   },
+   "summary": "For first-year computer science, IT, AI and data science students in top colleges.",
+   "benefit": "₹2 lakh a year for a B.E. or B.Tech. degree.",
+   "eligibility": [
+    "First year of computer science, IT, AI, data science or statistics engineering",
+    "At least 75% in Class 10 and in Class 12",
+    "Parents’ income up to ₹15 lakh a year",
+    "College on their list of top NIRF colleges"
+   ],
+   "rules": {
+    "incomeMax": 1500000,
+    "minPercent": 75,
+    "notifiedInstitution": true
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-24",
+   "closesOn": "2026-10-15",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "The income limit is high, so middle-income families who get no other help can also apply.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now” next to the right group.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/bajaj-finserv-scholarship-program"
+  },
+  {
+   "slug": "idfc-first-engineering",
+   "name": "IDFC FIRST Bank Engineering Scholarship",
+   "provider": "IDFC FIRST Bank",
+   "kind": "trust",
+   "source": "b4s-idfc-first-bank-engineering-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/idfc-first-bank-engineering-scholarship",
+    "match": "IDFC FIRST Bank Engineering Scholarship"
+   },
+   "summary": "For first-year engineering students in colleges on the bank’s list.",
+   "benefit": "Up to ₹1 lakh a year, for up to four years.",
+   "eligibility": [
+    "First year of B.E. or B.Tech.",
+    "College on the bank’s list",
+    "Family income up to ₹6 lakh a year",
+    "Mobile number linked to Aadhaar"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "notifiedInstitution": true
+   },
+   "documents": [
+    "Admission letter, college ID or bonafide certificate",
+    "Fee receipt or fee structure",
+    "Class 10 certificate or birth certificate",
+    "Income certificate or other income proof",
+    "Aadhaar or another government photo ID"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-20",
+   "closesOn": "2026-09-20",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It pays the actual fee up to ₹1 lakh, every year of the degree. Check the college list before you accept a seat.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/idfc-first-bank-engineering-scholarship"
+  },
+  {
+   "slug": "mohan-advani-engineering",
+   "name": "Mohan T Advani Centennial Scholarship",
+   "provider": "Blue Star Foundation",
+   "kind": "trust",
+   "source": "b4s-mohan-t-advani-centennial-scholarship-programme",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/mohan-t-advani-centennial-scholarship-programme",
+    "match": "Mohan T Advani Centennial Scholarship Programme for Engineering"
+   },
+   "summary": "For engineering and architecture students in colleges on the foundation’s list.",
+   "benefit": "₹1 lakh or 75% of the academic fee, whichever is less.",
+   "eligibility": [
+    "First or second year of engineering (not civil) or architecture",
+    "At least 80% in Class 10 and in Class 12; second-year students need 80% in Class 12 and 75% in the first year",
+    "College on the foundation’s list",
+    "Family income below ₹6 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 80,
+    "notifiedInstitution": true,
+    "other": [
+     "Your branch is not civil engineering"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Admission letter, college ID or bonafide certificate",
+    "Fee receipt or fee structure",
+    "Mark sheet of your last class or semester",
+    "Income certificate or other income proof"
+   ],
+   "mode": "window",
+   "opensOn": "2026-06-17",
+   "closesOn": "2026-10-30",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "The money goes straight to the college, so there is no need to pay first and claim later.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/mohan-t-advani-centennial-scholarship-programme"
+  },
+  {
+   "slug": "sdef-professional",
+   "name": "SDEF India Scholarship",
+   "provider": "SDEF",
+   "kind": "trust",
+   "source": "b4s-sdef-india-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/sdef-india-scholarship",
+    "match": "SDEF India Scholarship"
+   },
+   "summary": "For first-year engineering, MBBS, BDS and B.Arch. students with good ranks.",
+   "benefit": "Up to ₹50,000 a year, up to ₹2 lakh in four years.",
+   "eligibility": [
+    "First year of B.E., B.Tech., MBBS, BDS or B.Arch.",
+    "At least 80% in Class 12",
+    "The entrance rank or marks set for your course and category",
+    "Family income up to ₹12 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 1200000,
+    "minPercent": 80,
+    "other": [
+     "Your entrance rank meets their table"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "Entrance score card"
+   ],
+   "mode": "window",
+   "opensOn": "2026-10-08",
+   "closesOn": "2026-11-30",
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "purpose": "It also helps families that earn too much for government schemes but still find fees hard.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/sdef-india-scholarship"
+  },
+  {
+   "slug": "shiksha-sankalp-lakshya",
+   "name": "Shiksha Sankalp Lakshya Scholarship",
+   "provider": "Shiksha Sankalp Society",
+   "kind": "trust",
+   "source": "b4s-shiksha-sankalp-lakshya-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/shiksha-sankalp-lakshya-scholarship",
+    "match": "Shiksha Sankalp Lakshya Scholarship"
+   },
+   "summary": "For strong students in government and public universities.",
+   "benefit": "Up to ₹1 lakh a year for tuition and hostel.",
+   "eligibility": [
+    "Full-time degree in a government, state, central or public university",
+    "At least 85% in Class 12",
+    "Family income up to ₹6 lakh a year",
+    "No other scholarship for the same course"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 85,
+    "other": [
+     "You study in a government or public university and have no other scholarship"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook",
+    "Entrance result, such as NEET, JEE or CUET"
+   ],
+   "mode": "window",
+   "opensOn": "2026-09-16",
+   "closesOn": "2026-10-15",
+   "streams": [],
+   "purpose": "It rewards students who choose a public university, and it covers arts and commerce as well as science.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/shiksha-sankalp-lakshya-scholarship"
+  },
+  {
+   "slug": "raman-kant-munjal",
+   "name": "Raman Kant Munjal Scholarship",
+   "provider": "Raman Kant Munjal Foundation, Hero FinCorp",
+   "kind": "trust",
+   "source": "b4s-raman-kant-munjal-scholarships",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/raman-kant-munjal-scholarships",
+    "match": "Raman Kant Munjal Scholarships"
+   },
+   "summary": "For first-year students of commerce, business and economics.",
+   "benefit": "₹40,000 to ₹5.5 lakh a year, for three years.",
+   "eligibility": [
+    "First year of BBA, B.Com. (Hons), BMS, B.A. Economics or another finance degree",
+    "At least 80% in Class 10 and in Class 12 (70% for students with a disability)",
+    "Parents’ income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 80,
+    "other": [
+     "You study a finance, commerce or business degree"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Class 10 and 12 mark sheets",
+    "Income certificate or other income proof",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-08",
+   "closesOn": "2026-10-30",
+   "streams": [
+    "arts"
+   ],
+   "purpose": "It is made for commerce students, and it lasts for the whole degree.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/raman-kant-munjal-scholarships"
+  },
+  {
+   "slug": "vylor-agriculture",
+   "name": "VYLOR Agritech Scholarship",
+   "provider": "VYLOR",
+   "kind": "trust",
+   "source": "b4s-vylor-agritech-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/vylor-agritech-scholarship-program",
+    "match": "VYLOR Agritech Scholarship Program for Undergraduate"
+   },
+   "summary": "For agriculture students in government colleges.",
+   "benefit": "₹25,000 a year.",
+   "eligibility": [
+    "Any year of an agriculture or allied degree in a government college or state agricultural university",
+    "Family income up to ₹6 lakh a year",
+    "Female students get preference"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "other": [
+     "You study agriculture or an allied subject in a government college"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Admission letter, college ID or bonafide certificate",
+    "Mark sheet of your last class or semester",
+    "Fee receipt or fee structure",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-10-28",
+   "closesOn": "2026-12-15",
+   "streams": [],
+   "purpose": "This pays for field work, books and hostel.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/vylor-agritech-scholarship-program"
+  },
+  {
+   "slug": "bsa-crescent-classroom",
+   "name": "B.S. Abdur Rahman India in a Classroom Scholarship",
+   "provider": "B.S. Abdur Rahman Crescent Institute, Chennai",
+   "kind": "trust",
+   "source": "b4s-b-s-abdur-rahman-india-in-a-classroom-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/b-s-abdur-rahman-india-in-a-classroom-scholarship",
+    "match": "India in a Classroom Scholarship"
+   },
+   "summary": "For SC, ST and Muslim students who join this institute in Chennai.",
+   "benefit": "Half or all of the cost: tuition, hostel, food and examination fees.",
+   "eligibility": [
+    "SC, ST or Muslim student with a community certificate",
+    "Passed Class 12 with the marks set for your board",
+    "Joining a degree at the Chennai campus",
+    "Parents’ income up to ₹5 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 500000,
+    "other": [
+     "You are an SC, ST or Muslim student and join this institute"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Class 10 and 12 mark sheets",
+    "Community certificate",
+    "Income certificate or other income proof"
+   ],
+   "mode": "window",
+   "opensOn": "2026-08-01",
+   "closesOn": "2026-09-28",
+   "streams": [],
+   "purpose": "A full award means you pay nothing at all, not even for the hostel.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/b-s-abdur-rahman-india-in-a-classroom-scholarship"
+  },
+  {
+   "slug": "panasonic-ratti-chhatr",
+   "name": "Panasonic Ratti Chhatr Scholarship for IIT students",
+   "provider": "Panasonic",
+   "kind": "trust",
+   "source": "b4s-ratti-chhatr-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/ratti-chhatr-scholarship",
+    "match": "Panasonic Ratti Chhatr Scholarship"
+   },
+   "summary": "For first-year B.Tech. students at any IIT.",
+   "benefit": "₹70,250 a year until 2028. It may be extended.",
+   "eligibility": [
+    "First year of B.E. or B.Tech. at any IIT",
+    "More than 75% in Class 12",
+    "Family income up to ₹8 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "minPercent": 75,
+    "other": [
+     "You study at an IIT"
+    ]
+   },
+   "documents": [
+    "Class 12 mark sheet",
+    "Aadhaar or another government photo ID",
+    "Admission letter from the IIT",
+    "First-semester fee receipt",
+    "Income certificate or other income proof",
+    "Bank passbook",
+    "Passport-size photograph"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-20",
+   "closesOn": "2026-08-20",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It helps with living costs at an IIT, which fee waivers do not cover.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/ratti-chhatr-scholarship"
+  },
+  {
+   "slug": "wings-iit-bombay",
+   "name": "WINGS Scholarship for women at IIT Bombay",
+   "provider": "IIT Bombay, WINGS programme",
+   "kind": "trust",
+   "source": "b4s-wings-women-inspiring-growth-in-stem",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/wings-women-inspiring-growth-in-stem",
+    "match": "WINGS"
+   },
+   "summary": "For girls who plan to join a science or engineering degree at IIT Bombay in 2027.",
+   "benefit": "The tuition fee, ₹2 lakh a year.",
+   "eligibility": [
+    "Girl who plans to join IIT Bombay in 2027–28",
+    "No other government tuition grant",
+    "A CPI of 6.0 or more each year to continue"
+   ],
+   "rules": {
+    "gender": "female",
+    "other": [
+     "You will join IIT Bombay in 2027"
+    ]
+   },
+   "documents": [
+    "No papers are needed at this stage"
+   ],
+   "mode": "window",
+   "opensOn": "2026-09-08",
+   "closesOn": "2026-12-31",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "You register before you know your JEE result, so there is nothing to lose by applying early.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Check every answer before you go on.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/wings-women-inspiring-growth-in-stem"
+  },
+  {
+   "slug": "ujjivan-transgender",
+   "name": "Ujjivan Transgender Scholarship",
+   "provider": "Ujjivan Small Finance Bank",
+   "kind": "trust",
+   "source": "b4s-ujjivan-small-finance-bank-transgender-scholarship",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/ujjivan-small-finance-bank-transgender-scholarship",
+    "match": "Ujjivan Small Finance Bank Transgender"
+   },
+   "summary": "For transgender students in an open school or open university.",
+   "benefit": "Up to ₹40,000, once.",
+   "eligibility": [
+    "Transgender student in an open school or open university",
+    "At least 35% in Class 10 or Class 12",
+    "Parents’ income up to ₹10 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 1000000,
+    "other": [
+     "You are a transgender student in an open school or open university"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Mark sheet of your last class or semester",
+    "Admission letter, college ID or bonafide certificate",
+    "Fee receipt or fee structure",
+    "Income certificate or other income proof"
+   ],
+   "mode": "window",
+   "opensOn": "2026-03-18",
+   "closesOn": "2026-12-31",
+   "streams": [],
+   "purpose": "It helps students who had to leave regular classes to come back and finish.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/ujjivan-small-finance-bank-transgender-scholarship"
+  },
+  {
+   "slug": "nikon-photography",
+   "name": "Nikon Scholarship for photography students",
+   "provider": "Nikon India",
+   "kind": "trust",
+   "source": "b4s-nikon-scholarship-program",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/nikon-scholarship-program",
+    "match": "Nikon Scholarship Program"
+   },
+   "summary": "For students of photography courses.",
+   "benefit": "Up to ₹1 lakh, depending on the course fee.",
+   "eligibility": [
+    "Passed Class 12 in any stream",
+    "Studying a photography course of three months or more",
+    "Parents’ income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "other": [
+     "You study a photography course"
+    ]
+   },
+   "documents": [
+    "Passport-size photograph",
+    "Aadhaar or another government photo ID",
+    "Class 12 mark sheet",
+    "Admission letter, college ID or bonafide certificate",
+    "Fee receipt or fee structure",
+    "Income certificate or other income proof",
+    "Bank passbook"
+   ],
+   "mode": "window",
+   "opensOn": "2026-07-24",
+   "closesOn": "2026-09-23",
+   "streams": [
+    "arts"
+   ],
+   "purpose": "Cameras and courses are costly, and most scholarships cover only regular degrees.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Upload clear copies of your papers.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/nikon-scholarship-program"
+  },
+  {
+   "slug": "iet-india-award",
+   "name": "IET India Scholarship Award",
+   "provider": "The Institution of Engineering and Technology",
+   "kind": "trust",
+   "source": "b4s-iet-india-scholarship-awards",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/iet-india-scholarship-awards",
+    "match": "IET India Scholarship Award"
+   },
+   "summary": "A contest for engineering students, with a round in Chennai.",
+   "benefit": "₹1 lakh for each regional winner. The national winner gets ₹6 lakh.",
+   "eligibility": [
+    "Any year of an engineering degree approved by AICTE or UGC",
+    "All papers cleared in the first attempt",
+    "At least 60% or 6.0 CGPA so far"
+   ],
+   "rules": {
+    "other": [
+     "You have no arrears and at least 60% so far"
+    ]
+   },
+   "documents": [
+    "No papers are needed to apply"
+   ],
+   "mode": "window",
+   "opensOn": "2026-04-22",
+   "closesOn": "2026-07-05",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "Family income does not matter here. It is won on merit, and it is good to show when you look for a job.",
+   "steps": [
+    "Read “Who can apply” above, and make sure each point is true for you.",
+    "Open the scholarship page and choose “Apply now”.",
+    "Sign in, or register on Buddy4Study with your e-mail or mobile number. It is free.",
+    "Choose “Start application” and fill in your marks, college and family income exactly as in your papers.",
+    "Check every answer before you go on.",
+    "Accept the terms, check the preview and submit. Write down the application number.",
+    "Watch your phone and e-mail. If you are shortlisted, they contact you there."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/iet-india-scholarship-awards"
+  }
+ ]
+}

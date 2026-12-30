@@ -1,0 +1,436 @@
+[
+{
+"slug": "aicte-pragati-degree",
+"name": "AICTE Pragati Scholarship for Girls (Degree)",
+"provider": "AICTE",
+"source": "nsp-pragati",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Supports girls studying technical degree courses in AICTE-approved institutions.",
+"benefit": "₹50,000 a year, for up to 4 years (3 years for lateral entry). 5,000 scholarships are earmarked each year.",
+"eligibility": [
+"Girl admitted to the first year of a degree course, or second year through lateral entry, in an AICTE-approved institution",
+"At most two girls from one family",
+"Family income not more than ₹8 lakh a year"
+],
+"rules": {
+"gender": "female",
+"incomeMax": 800000,
+"aicte": true
+},
+"opensOn": "2026-06-01",
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government"
+],
+"annualAmount": 50000
+},
+{
+"slug": "aicte-saksham-degree",
+"name": "AICTE Saksham Scholarship (Degree)",
+"provider": "AICTE",
+"source": "nsp-saksham",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Supports specially-abled students in technical degree courses.",
+"benefit": "₹50,000 a year, for up to 4 years (3 years for lateral entry). All eligible applicants receive it, according to the guidelines.",
+"eligibility": [
+"Disability of 40% or more",
+"Admitted to the first year of a degree course, or second year through lateral entry, in an AICTE-approved institution",
+"Family income not more than ₹8 lakh a year"
+],
+"rules": {
+"disability": true,
+"incomeMax": 800000,
+"aicte": true
+},
+"opensOn": "2026-06-01",
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Disability certificate"
+],
+"annualAmount": 50000
+},
+{
+"slug": "aicte-swanath-degree",
+"name": "AICTE Swanath Scholarship (Degree)",
+"provider": "AICTE",
+"source": "nsp-swanath",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Supports students who have lost parents, or whose family faces the specific hardships listed in the guidelines.",
+"benefit": "₹50,000 a year, for up to 4 years. 1,000 degree scholarships a year.",
+"eligibility": [
+"Covers students such as orphans, those who lost a parent to Covid-19, and wards of martyred armed-forces or central paramilitary personnel – read the guideline for the exact list",
+"Family income not more than ₹8 lakh a year",
+"Studying in an AICTE-approved institution and not receiving another government or AICTE scholarship"
+],
+"rules": {
+"hardship": true,
+"incomeMax": 800000,
+"aicte": true
+},
+"opensOn": "2026-06-01",
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government"
+],
+"annualAmount": 50000
+},
+{
+"slug": "central-sector-scheme",
+"name": "Central Sector Scheme of Scholarships for College and University Students (PM-USP)",
+"provider": "Ministry of Education",
+"source": "nsp-csss",
+"extraSources": [
+"nsp-list"
+],
+"summary": "A merit-cum-means scholarship based on Class 12 board results.",
+"benefit": "₹12,000 a year for the first three years of a degree and ₹20,000 in the fourth year of a technical course such as B.E./B.Tech.",
+"eligibility": [
+"Above the 80th percentile of successful candidates in your stream and board in Class 12",
+"Family income up to ₹4.5 lakh a year",
+"Regular degree course, and not receiving another scholarship or fee waiver"
+],
+"rules": {
+"incomeMax": 450000,
+"percentile80": true
+},
+"opensOn": "2026-06-02",
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government"
+],
+"annualAmount": 12000
+},
+{
+"slug": "sc-top-class",
+"name": "Top Class Scholarship for SC Students",
+"provider": "Ministry of Social Justice and Empowerment",
+"source": "nsp-sctop",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Full support for SC students admitted to notified institutions.",
+"benefit": "Tuition and non-refundable fees (limit ₹2 lakh a year in private institutions) plus an academic allowance of ₹86,000 in the first year and ₹41,000 in later years.",
+"eligibility": [
+"SC student admitted to the first year of a full-time course in a notified institution",
+"Family income up to ₹8 lakh a year",
+"Limited by the number of places given to each institution; 30% reserved for girls"
+],
+"rules": {
+"communities": [
+"SC",
+"SCA"
+],
+"incomeMax": 800000,
+"notifiedInstitution": true
+},
+"opensOn": "2026-06-01",
+"closesOn": "2026-12-11",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Community certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "pm-yasasvi-college",
+"name": "PM YASASVI Top Class Education in College (OBC, EBC and DNT)",
+"provider": "Ministry of Social Justice and Empowerment",
+"source": "nsp-yasasvi",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Support for OBC, EBC and DNT students in notified top institutions.",
+"benefit": "Tuition and non-refundable fees (limit ₹2 lakh a year in private institutions), ₹3,000 a month for living costs, ₹5,000 a year for books and a one-time ₹45,000 for a computer.",
+"eligibility": [
+"OBC, EBC or DNT student admitted to a full-time course in a notified institution",
+"Family income up to ₹2.5 lakh a year",
+"Limited by the number of places given to each institution"
+],
+"rules": {
+"communities": [
+"BC",
+"BCM",
+"MBC",
+"DNC"
+],
+"incomeMax": 250000,
+"notifiedInstitution": true
+},
+"opensOn": "2026-06-01",
+"closesOn": "2026-12-11",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Community certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "st-national-scholarship",
+"name": "National Scholarship for Higher Education of ST Students (Top Class)",
+"provider": "Ministry of Tribal Affairs",
+"source": "nsp-st",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Support for ST students in identified premier institutions.",
+"benefit": "Fees and allowances as set out in the guidelines.",
+"eligibility": [
+"ST student admitted to a graduate or postgraduate course in an institution notified by the Ministry",
+"Family income up to ₹6 lakh a year"
+],
+"rules": {
+"communities": [
+"ST"
+],
+"incomeMax": 600000,
+"notifiedInstitution": true
+},
+"opensOn": null,
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Community certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "post-matric-disabilities",
+"name": "Post-Matric Scholarship for Students with Disabilities",
+"provider": "Department of Empowerment of Persons with Disabilities",
+"source": "nsp-depd",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Helps students with disabilities continue after Class 10, including degree courses.",
+"benefit": "Fee reimbursement and allowances. 17,000 scholarships a year, half of them for female candidates.",
+"eligibility": [
+"Benchmark disability of 40% or more",
+"Family income up to ₹2.5 lakh a year",
+"Class 11 up to a recognised degree or postgraduate course"
+],
+"rules": {
+"disability": true,
+"incomeMax": 250000
+},
+"opensOn": "2026-07-25",
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Disability certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "top-class-disabilities",
+"name": "Top Class Education for Students with Disabilities",
+"provider": "Department of Empowerment of Persons with Disabilities",
+"source": "nsp-depd",
+"extraSources": [
+"nsp-list"
+],
+"summary": "Higher support for students with disabilities in notified institutions.",
+"benefit": "Admission and tuition fees up to ₹1.90 lakh a year, plus ₹3,000 a month for hostel residents or ₹1,500 for day scholars, plus a special allowance of ₹2,000 a month. 300 scholarships.",
+"eligibility": [
+"Benchmark disability of 40% or more",
+"Family income up to ₹8 lakh a year",
+"Degree or postgraduate course in a notified institution"
+],
+"rules": {
+"disability": true,
+"incomeMax": 800000,
+"notifiedInstitution": true
+},
+"opensOn": null,
+"closesOn": "2026-12-31",
+"applyUrl": "https://scholarships.gov.in/",
+"mode": "window",
+"documents": [
+"Income certificate issued by the State/UT government",
+"Disability certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "tn-first-graduate",
+"name": "First Graduate Tuition Fee Concession (Tamil Nadu)",
+"provider": "Government of Tamil Nadu",
+"source": "dte-schemes",
+"extraSources": [
+"tnea-brochure"
+],
+"summary": "A tuition concession for the first person in a family to take a degree, when admitted through counselling.",
+"benefit": "A yearly concession that depends on the college: ₹2,000 in government colleges; ₹25,000 in self-financing colleges (₹27,500 for accredited courses); ₹12,000–₹20,000 at Anna University.",
+"eligibility": [
+"First graduate in the family, with a certificate from the Headquarters Deputy Tahsildar",
+"Admitted through TNEA counselling",
+"Not available if a brother or sister already used it for a professional course"
+],
+"rules": {
+"firstGraduate": true,
+"tnea": true
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://dte.tn.gov.in/schemes-engineering-students",
+"mode": "admission",
+"documents": [
+"First graduate certificate",
+"Joint declaration by student and parent"
+],
+"annualAmount": 25000
+},
+{
+"slug": "tn-govt-school-75",
+"name": "7.5% Government School Quota – full fee support",
+"provider": "Government of Tamil Nadu",
+"source": "tnea-brochure",
+"extraSources": [],
+"summary": "Reserves seats in professional courses for government-school students and pays their fees.",
+"benefit": "The state government pays tuition, hostel and development fees for students admitted under the quota.",
+"eligibility": [
+"Studied Classes 6 to 12 in Tamil Nadu government schools (corporation, municipal, Adi Dravidar and tribal welfare, Kallar reclamation, forest and other department schools are included)",
+"Admitted under the 7.5% reservation in counselling"
+],
+"rules": {
+"govtSchool": true,
+"tnea": true
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://www.tneaonline.org/",
+"mode": "admission",
+"documents": [
+"Proof of government school study from Class 6 to 12"
+],
+"annualAmount": null
+},
+{
+"slug": "aicte-tfw",
+"name": "AICTE Tuition Fee Waiver (TFW)",
+"provider": "AICTE, through TNEA",
+"source": "tnea-brochure",
+"extraSources": [],
+"summary": "Waives tuition on a small number of extra seats in self-financing colleges.",
+"benefit": "Full tuition waiver on up to 5% of approved seats in each course. Other fees must still be paid.",
+"eligibility": [
+"Parents' income below ₹8 lakh a year from all sources",
+"B.E./B.Tech. in a self-financing college, or a self-supporting course in an aided college",
+"You cannot change college or course after taking a TFW seat"
+],
+"rules": {
+"incomeMax": 800000,
+"tnea": true
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://www.tneaonline.org/",
+"mode": "admission",
+"documents": [
+"Income certificate"
+],
+"annualAmount": null
+},
+{
+"slug": "tn-post-matric-sc-st",
+"name": "Post-Matric Scholarship for SC, SCA and ST students (Tamil Nadu)",
+"provider": "Government of Tamil Nadu",
+"source": "dte-schemes",
+"extraSources": [
+"tnea-brochure"
+],
+"summary": "Pays fees for SC, SCA and ST students in professional courses.",
+"benefit": "₹50,000 a year for non-accredited courses and ₹55,000 a year for accredited courses in self-financing colleges.",
+"eligibility": [
+"SC, SCA or ST student (SC/SCA converted Christians are included)",
+"Parents' income below ₹2.5 lakh a year"
+],
+"rules": {
+"communities": [
+"SC",
+"SCA",
+"ST"
+],
+"incomeMax": 250000
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://ssp.tn.gov.in/",
+"mode": "admission",
+"documents": [
+"Income certificate",
+"Community certificate"
+],
+"annualAmount": 50000
+},
+{
+"slug": "pudhumai-penn",
+"name": "Pudhumai Penn (Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme)",
+"provider": "Social Welfare Department, Tamil Nadu",
+"source": "tn-pudhumai",
+"extraSources": [],
+"summary": "Monthly support for girls from government schools who go on to higher education.",
+"benefit": "₹1,000 a month, paid to your bank account until you finish your first degree, diploma or ITI course.",
+"eligibility": [
+"Girl who studied Classes 6 to 12 in government schools",
+"First higher-education course in a recognised institution",
+"Can be combined with other scholarships"
+],
+"rules": {
+"gender": "female",
+"govtSchool": true
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/pudhumai-penn",
+"mode": "ongoing",
+"documents": null,
+"annualAmount": 12000
+},
+{
+"slug": "tamil-pudhalvan",
+"name": "Tamil Pudhalvan",
+"provider": "Social Welfare Department, Tamil Nadu",
+"source": "tn-pudhalvan",
+"extraSources": [],
+"summary": "Monthly support for boys from government and Tamil-medium aided schools who go on to higher education.",
+"benefit": "₹1,000 a month, paid to your bank account until you finish your first degree, diploma or ITI course.",
+"eligibility": [
+"Boy who studied Classes 6 to 12 in government schools, or Tamil medium in government-aided schools",
+"First higher-education course in a recognised institution",
+"Can be combined with other scholarships"
+],
+"rules": {
+"gender": "male",
+"govtSchool": true
+},
+"opensOn": null,
+"closesOn": null,
+"applyUrl": "https://umis.tn.gov.in/",
+"mode": "ongoing",
+"documents": null,
+"annualAmount": 12000
+}
+]

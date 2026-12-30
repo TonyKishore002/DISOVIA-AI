@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { CompareButton, FilterForm, SaveButton } from "@/components/client";
+import { Empty, PageHead, Pager } from "@/components/ui";
+import { DISTRICTS } from "@/lib/constants";
+import { StreamTabs } from "@/components/stream-tabs";
+import { isStream } from "@/lib/paths";
+import { COLLEGE_TYPES, listColleges, listCourses, savedIds } from "@/lib/server/queries";
+import { getUser } from "@/lib/server/session";
+export const metadata: Metadata = { title: "Colleges in Tamil Nadu", description: "Search colleges by district, course and type, using official records." };
+export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string>> }) {
+  const s = await searchParams, u = await getUser();
+  const [r, courses, saved] = await Promise.all([listColleges({ ...s, page: Number(s.page) || 1 }), listCourses({ stream: s.stream }), savedIds(u?.id, "college")]);
+  const href = (p: number) => { const q = new URLSearchParams(Object.entries(s).filter(([k, v]) => v && k !== "page")); q.set("page", String(p)); return "/colleges?" + q; };
+  return <><PageHead eyebrow="Colleges" title="Find a college in Tamil Nadu"><p className="lead">Engineering, medical, and arts and science colleges from official lists. Pick a stream, then narrow it down by place and course.</p></PageHead>
+    <StreamTabs base="/colleges" now={s.stream ?? ""} />
+    <FilterForm action="/colleges">{isStream(s.stream) && <input type="hidden" name="stream" value={s.stream} />}<div className="field"><label htmlFor="q">Name, place or TNEA code</label><input id="q" name="q" type="search" defaultValue={s.q} className="input" /></div><div className="field"><label htmlFor="d">District</label><select id="d" name="district" className="select" defaultValue={s.district ?? ""}><option value="">All districts</option>{DISTRICTS.map((d) => <option key={d}>{d}</option>)}</select></div><div className="field"><label htmlFor="c">Course</label><select id="c" name="course" className="select" defaultValue={s.course ?? ""}><option value="">Any course</option>{courses.filter((c) => c.colleges).sort((a, b) => a.name.localeCompare(b.name)).map((c) => <option key={c.slug} value={c.slug}>{c.name === c.award ? c.name : `${c.name} (${c.award})`}</option>)}</select></div><div className="field"><label htmlFor="t">Type</label><select id="t" name="type" className="select" defaultValue={s.type ?? ""}><option value="">All types</option>{Object.entries(COLLEGE_TYPES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></div><div className="field"><label htmlFor="o">Order</label><select id="o" name="sort" className="select" defaultValue={s.sort ?? ""}><option value="">A to Z</option><option value="rank">NIRF rank first</option></select></div></FilterForm>
+    <p className="muted" style={{ marginBottom: 20 }} role="status">{r.total} {r.total === 1 ? "college" : "colleges"}</p>
+    {r.rows.length ? <><div className="grid cols-3">{r.rows.map((c) => <article className="card" key={c.id}><h3><Link href={`/colleges/${c.slug}`}>{c.name}</Link></h3><p className="muted">{[c.district, c.institutionType].filter(Boolean).join(", ")}</p><p className="row">{c.tneaCode && <span className="tag">TNEA {c.tneaCode}</span>}{c.nirf && <span className="tag yellow">NIRF {c.nirf.category ?? "Engineering"} {c.nirf.year}: {c.nirf.rank}</span>}{c.autonomous && <span className="tag iris">Autonomous</span>}</p><p className="small">{c.programmes ? `${c.programmes} ${c.programmes === 1 ? "programme" : "programmes"}` : "Programme list unavailable"}. {c.fees ? "Fees recorded." : "Fees unavailable."}</p><div className="foot"><SaveButton key={`${c.id}${saved.has(c.id)}`} type="college" id={c.id} saved={saved.has(c.id)} signedIn={!!u} /><CompareButton type="college" slug={c.slug} /></div></article>)}</div><Pager page={r.page} pages={r.pages} href={href} /></> : <Empty title="No colleges match those filters" action={<Link className="btn" href="/colleges">Clear filters</Link>}>Try removing the district or the course.</Empty>}</>;
+}

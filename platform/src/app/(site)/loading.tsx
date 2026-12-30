@@ -1,0 +1,1 @@
+export default function Loading() { return <div role="status" aria-label="Loading" className="stack-lg"><div className="skeleton" style={{ height: 120, maxWidth: 640 }} /><div className="grid cols-3">{[0, 1, 2, 3, 4, 5].map((i) => <div key={i} className="skeleton" style={{ height: 210 }} />)}</div></div>; }

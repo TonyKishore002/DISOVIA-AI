@@ -1,0 +1,268 @@
+[
+{
+"slug": "tnea",
+"name": "Tamil Nadu Engineering Admissions (TNEA)",
+"body": "Directorate of Technical Education, Tamil Nadu",
+"kind": "Counselling (no entrance exam)",
+"source": "tnea-brochure",
+"url": "https://www.tneaonline.org/",
+"cycle": "2027",
+"summary": "Single-window counselling for B.E./B.Tech. seats in Tamil Nadu. Rank is based on Class 12 marks, not a separate exam.",
+"eligibility": [
+"Class 12 pass with Mathematics, Physics and Chemistry",
+"Minimum average in the three subjects: 45% for General; 40% for BC, BCM, MBC and DNC; 40% for SC, SCA and ST",
+"Tamil Nadu nativity rules apply – see the brochure"
+],
+"pattern": [
+"Rank mark out of 200 = Mathematics (100) + Physics (50) + Chemistry (50)",
+"Marks from different boards are normalised"
+],
+"syllabus": [
+"No separate syllabus: prepare for your Class 12 board examinations"
+],
+"syllabusUrl": null,
+"fee": "₹500 registration; ₹250 for SC, SCA and ST (2026 cycle)",
+"events": [],
+"note": "The 2026 cycle has finished. Dates for 2027 had not been published when we checked. The rules shown are from the 2026 brochure and may change.",
+"fields": [
+"Engineering"
+]
+},
+{
+"slug": "jee-main",
+"name": "JEE (Main)",
+"body": "National Testing Agency",
+"kind": "National entrance exam",
+"source": "jeemain-bulletin",
+"url": "https://jeemain.nta.nic.in/",
+"cycle": "2027",
+"summary": "For admission to NITs, IIITs and other centrally funded institutes, and the first step towards the IITs.",
+"eligibility": [
+"Passed Class 12 or equivalent in 2025 or 2026, or appearing in 2027",
+"No age limit for the exam itself; institutes may set their own"
+],
+"pattern": [
+"Paper 1 (B.E./B.Tech.): 75 questions in 3 hours",
+"Mathematics, Physics and Chemistry: 20 multiple-choice and 5 numerical questions each"
+],
+"syllabus": [
+"Mathematics",
+"Physics",
+"Chemistry",
+"Paper 2A adds drawing and aptitude for B.Arch.; Paper 2B adds planning"
+],
+"syllabusUrl": "https://jeemain.nta.nic.in/document/syllabus/",
+"fee": "Paper 1, centres in India: General ₹1,000 (male) / ₹800 (female); EWS and OBC-NCL ₹900 / ₹800; SC, ST, PwD and third gender ₹500",
+"events": [
+{
+"label": "Session 1 application",
+"start": "2026-10-24",
+"end": "2026-11-22",
+"type": "apply"
+},
+{
+"label": "Session 1 exam (20–24 and 28 January)",
+"start": "2027-01-20",
+"end": "2027-01-28",
+"type": "exam"
+},
+{
+"label": "Session 2 application",
+"start": "2027-01-05",
+"end": "2027-02-03",
+"type": "apply"
+},
+{
+"label": "Session 2 application with ₹500 late fee",
+"start": "2027-02-04",
+"end": "2027-02-07",
+"type": "late"
+},
+{
+"label": "Session 2 exam",
+"start": "2027-04-02",
+"end": "2027-04-07",
+"type": "exam"
+}
+],
+"note": null,
+"fields": [
+"Engineering",
+"Architecture"
+]
+},
+{
+"slug": "jee-advanced",
+"name": "JEE (Advanced)",
+"body": "IIT Delhi (2027)",
+"kind": "National entrance exam",
+"source": "jeeadv",
+"url": "https://jeeadv.ac.in/",
+"cycle": "2027",
+"summary": "The entrance exam for the IITs, open only to top performers in JEE (Main).",
+"eligibility": [
+"Among the top 2,50,000 in the B.E./B.Tech. paper of JEE (Main) 2027",
+"Born on or after 1 October 2002 (five-year relaxation for SC, ST and PwD)",
+"At most two attempts in two consecutive years",
+"Class 12 in 2026 or 2027"
+],
+"pattern": null,
+"syllabus": [
+"Physics",
+"Chemistry",
+"Mathematics"
+],
+"syllabusUrl": "https://jeeadv.ac.in/",
+"fee": null,
+"events": [
+{
+"label": "Exam",
+"start": "2027-05-23",
+"end": "2027-05-23",
+"type": "exam"
+}
+],
+"note": null,
+"fields": [
+"Engineering"
+]
+},
+{
+"slug": "viteee",
+"name": "VITEEE",
+"body": "Vellore Institute of Technology",
+"kind": "University entrance exam",
+"source": "viteee",
+"url": "https://viteee.vit.ac.in/",
+"cycle": "2027",
+"summary": "Entrance exam for B.Tech. programmes in the VIT group.",
+"eligibility": [
+"Born on or after 1 July 2004",
+"60% aggregate in Mathematics (or Biology), Physics and Chemistry, with at least 50% in Mathematics (or Biology) – relaxations are listed on the official page"
+],
+"pattern": [
+"100 questions in 2 hours",
+"Mathematics or Biology 40, Physics 25, Chemistry 25, Aptitude 5, English 5"
+],
+"syllabus": [
+"Mathematics or Biology",
+"Physics",
+"Chemistry",
+"Aptitude",
+"English"
+],
+"syllabusUrl": "https://viteee.vit.ac.in/",
+"fee": "₹1,450",
+"events": [
+{
+"label": "Exam (tentative)",
+"start": "2027-04-27",
+"end": "2027-05-02",
+"type": "exam"
+}
+],
+"note": "Applications were open when we checked; the closing date was not confirmed.",
+"fields": [
+"Engineering"
+]
+},
+{
+"slug": "nata",
+"name": "NATA",
+"body": "Council of Architecture",
+"kind": "National aptitude test",
+"source": "nata",
+"url": "https://www.nata.in/",
+"cycle": "2027",
+"summary": "Aptitude test in architecture for admission to B.Arch.",
+"eligibility": null,
+"pattern": null,
+"syllabus": null,
+"syllabusUrl": "https://www.nata.in/",
+"fee": null,
+"events": [],
+"note": "The website says 2027 registration will commence soon. No dates had been published when we checked.",
+"fields": [
+"Architecture"
+]
+},
+{
+"slug": "neet-ug",
+"name": "NEET (UG)",
+"body": "National Testing Agency",
+"kind": "National entrance exam",
+"source": "neet",
+"url": "https://neet.nta.nic.in/",
+"cycle": "2027",
+"summary": "National entrance test for undergraduate medical and related courses, including MBBS and BDS.",
+"eligibility": null,
+"pattern": null,
+"syllabus": [
+"Physics",
+"Chemistry",
+"Biology"
+],
+"syllabusUrl": "https://neet.nta.nic.in/",
+"fee": null,
+"events": [],
+"note": "No official 2027 dates were available when we checked.",
+"fields": [
+"Medicine and health"
+]
+},
+{
+"slug": "cuet-ug",
+"name": "CUET (UG)",
+"body": "National Testing Agency",
+"kind": "National entrance exam",
+"source": "cuet",
+"url": "https://cuet.nta.nic.in/",
+"cycle": "2027",
+"summary": "Common test used by central and some other universities for undergraduate admission.",
+"eligibility": null,
+"pattern": null,
+"syllabus": null,
+"syllabusUrl": "https://cuet.nta.nic.in/",
+"fee": null,
+"events": [],
+"note": "No official 2027 dates were available when we checked.",
+"fields": [
+"Arts, science and commerce"
+]
+},
+{
+"slug": "clat",
+"name": "CLAT",
+"body": "Consortium of National Law Universities",
+"kind": "National entrance exam",
+"source": "clat",
+"url": "https://consortiumofnlus.ac.in/",
+"cycle": "2027",
+"summary": "Entrance test for five-year integrated law programmes at the National Law Universities.",
+"eligibility": null,
+"pattern": [
+"2 hours, 2:00 p.m. to 4:00 p.m."
+],
+"syllabus": null,
+"syllabusUrl": "https://consortiumofnlus.ac.in/",
+"fee": null,
+"events": [
+{
+"label": "Application",
+"start": "2026-08-03",
+"end": "2026-10-31",
+"type": "apply"
+},
+{
+"label": "Exam",
+"start": "2026-12-06",
+"end": "2026-12-06",
+"type": "exam"
+}
+],
+"note": null,
+"fields": [
+"Law"
+]
+}
+]

@@ -1,0 +1,597 @@
+[
+{
+"slug": "nsp-list",
+"title": "NSP – All Scholarships list",
+"publisher": "Ministry of Education, Government of India",
+"url": "https://scholarships.gov.in/All-Scholarships",
+"kind": "web page"
+},
+{
+"slug": "nsp-pragati",
+"title": "AICTE Pragati (Degree) guidelines",
+"publisher": "AICTE",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-saksham",
+"title": "AICTE Saksham (Degree) guidelines",
+"publisher": "AICTE",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2012_G.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-swanath",
+"title": "AICTE Swanath guidelines",
+"publisher": "AICTE",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_3039_G.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-csss",
+"title": "PM-USP Central Sector Scheme guidelines",
+"publisher": "Ministry of Education",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_07022024_updated.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-sctop",
+"title": "Top Class Scholarship for SC Students guidelines",
+"publisher": "Ministry of Social Justice and Empowerment",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-yasasvi",
+"title": "PM YASASVI Top Class College guidelines",
+"publisher": "Ministry of Social Justice and Empowerment",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-st",
+"title": "National Scholarship for ST students guidelines",
+"publisher": "Ministry of Tribal Affairs",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nsp-depd",
+"title": "Scholarships for Students with Disabilities guidelines",
+"publisher": "Department of Empowerment of Persons with Disabilities",
+"url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+"kind": "PDF"
+},
+{
+"slug": "dte-schemes",
+"title": "DTE Tamil Nadu – Schemes for engineering students",
+"publisher": "Directorate of Technical Education, Tamil Nadu",
+"url": "https://dte.tn.gov.in/schemes-engineering-students",
+"kind": "web page"
+},
+{
+"slug": "tnea-brochure",
+"title": "TNEA 2026 Information Brochure (copy hosted by SREC)",
+"publisher": "Directorate of Technical Education, Tamil Nadu",
+"url": "https://srec.ac.in/themes/frontend/document/Admission-Procedure-2026.pdf",
+"kind": "PDF (copy on a college website)"
+},
+{
+"slug": "tn-pudhumai",
+"title": "Pudhumai Penn scheme page",
+"publisher": "Social Welfare Department, Tamil Nadu",
+"url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/pudhumai-penn",
+"kind": "web page"
+},
+{
+"slug": "tn-pudhalvan",
+"title": "Tamil Pudhalvan scheme page",
+"publisher": "Social Welfare Department, Tamil Nadu",
+"url": "https://www.tnsocialwelfare.tn.gov.in/en/specilisationswoman-welfare/tamil-pudhalvan",
+"kind": "web page"
+},
+{
+"slug": "jeemain-bulletin",
+"title": "JEE (Main) 2027 Information Bulletin",
+"publisher": "National Testing Agency",
+"url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+"kind": "PDF"
+},
+{
+"slug": "jeeadv",
+"title": "JEE (Advanced) 2027 website",
+"publisher": "IIT Delhi",
+"url": "https://jeeadv.ac.in/",
+"kind": "web page"
+},
+{
+"slug": "viteee",
+"title": "VITEEE 2027 page",
+"publisher": "Vellore Institute of Technology",
+"url": "https://viteee.vit.ac.in/",
+"kind": "web page"
+},
+{
+"slug": "clat",
+"title": "CLAT 2027 press release",
+"publisher": "Consortium of National Law Universities",
+"url": "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf",
+"kind": "PDF"
+},
+{
+"slug": "nata",
+"title": "NATA website",
+"publisher": "Council of Architecture",
+"url": "https://www.nata.in/",
+"kind": "web page"
+},
+{
+"slug": "neet",
+"title": "NEET (UG) website",
+"publisher": "National Testing Agency",
+"url": "https://neet.nta.nic.in/",
+"kind": "web page"
+},
+{
+"slug": "cuet",
+"title": "CUET (UG) website",
+"publisher": "National Testing Agency",
+"url": "https://cuet.nta.nic.in/",
+"kind": "web page"
+},
+{
+"slug": "dote-locator",
+"title": "DoTE College Locator",
+"publisher": "Directorate of Technical Education, Tamil Nadu",
+"url": "https://dte.tn.gov.in/college-locator",
+"kind": "web page"
+},
+{
+"slug": "aicte-dashboard",
+"title": "AICTE Approved Institutes 2026-27",
+"publisher": "AICTE",
+"url": "https://facilities.aicte-india.org/dashboard/pages/angulardashboard.php#!/approved",
+"kind": "public dashboard"
+},
+{
+"slug": "au-r2025",
+"title": "Anna University – UG curricula and syllabi, Regulations 2025 (affiliated institutions)",
+"publisher": "Centre for Academic Courses, Anna University",
+"url": "https://cac.annauniv.edu/aidetails/ai_ug_cands_2025ft.html",
+"kind": "web page"
+},
+{
+"slug": "nirf-2025",
+"title": "NIRF India Rankings 2025 – Engineering",
+"publisher": "National Institutional Ranking Framework",
+"url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+"kind": "web page"
+},
+{
+"slug": "nirf-2025-150",
+"title": "NIRF 2025 Engineering – rank band up to 150",
+"publisher": "National Institutional Ranking Framework",
+"url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+"kind": "web page"
+},
+{
+"slug": "nirf-2025-200",
+"title": "NIRF 2025 Engineering – rank band up to 200",
+"publisher": "National Institutional Ranking Framework",
+"url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking200.html",
+"kind": "web page"
+},
+{
+"slug": "nirf-2025-300",
+"title": "NIRF 2025 Engineering – rank band up to 300",
+"publisher": "National Institutional Ranking Framework",
+"url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+"kind": "web page"
+},
+{
+"slug": "fee-ceg",
+"title": "CEG Campus UG fee structure 2025-26",
+"publisher": "Anna University",
+"url": "https://www.annauniv.edu/pdf/CEG_UG_Fee_Structure.pdf",
+"kind": "PDF"
+},
+{
+"slug": "fee-act",
+"title": "ACT Campus UG fee structure 2025-26",
+"publisher": "Anna University",
+"url": "https://www.annauniv.edu/pdf/ACT_UG_Fee_Structure.pdf",
+"kind": "PDF"
+},
+{
+"slug": "fee-mit",
+"title": "MIT Campus UG fee structure 2025-26",
+"publisher": "Anna University",
+"url": "https://www.annauniv.edu/pdf/MIT_UG_Fee_Structure.pdf",
+"kind": "PDF"
+},
+{
+"slug": "onet",
+"title": "O*NET 31.1 Database",
+"publisher": "U.S. Department of Labor, Employment and Training Administration",
+"url": "https://www.onetcenter.org/database.html",
+"kind": "database (CC BY 4.0)"
+},
+{
+"slug": "au-syl-0",
+"title": "B.E. Civil Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/B.E.%20Civil%20Engineering%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-1",
+"title": "B.Tech. Agricultural Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/B.Tech.%20Agricultural%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-2",
+"title": "B.E. Geo Informatics Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/B.E.%20Geoinformatics.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-3",
+"title": "B.E. Environmental Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/BE_Environmental%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-4",
+"title": "B.E. Civil Engineering (Environmental Engineering) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/B.E.%20Civil%20(Environmental%20Engg).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-5",
+"title": "B.E. Environmental Science and Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Civil/B.E.%20Environmental%20Science%20and%20Tech..pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-6",
+"title": "B.E. Computer Science and Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/BE%20CSE.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-7",
+"title": "B.Tech. Information Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.Tech.%20IT%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-8",
+"title": "B.E. Computer and Communication Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E%20-%20Computer%20&%20Comm.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-9",
+"title": "B.Tech. Artificial Intelligence and Data Science – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.Tech.%20AI%20and%20DS.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-10",
+"title": "B.Tech. Computer Science and Business Systems – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.%20CSBS%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-11",
+"title": "B.E. Computer Science and Engineering (Data Science) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.%20CSE%20(DS).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-12",
+"title": "B.E. Computer Science and Engineering (Internet of Things) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.%20CSE%20(IoT).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-13",
+"title": "B.E. Computer Science and Engineering (Cyber Security) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.CSE%20(Cyber%20Sec).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-14",
+"title": "B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.%20CSE%20(AI%20&%20ML).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-15",
+"title": "B.E. Computer Science and Engineering (Artificial Intelligence) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.%20CSE%20(Artificial%20Intelligence).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-16",
+"title": "B.E. Computer Science and Design – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/CSIE/B.E.CSD.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-17",
+"title": "B.E. Aeronautical Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Aeronautical%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-18",
+"title": "B.E. Automobile Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Automobile%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-19",
+"title": "B.E. Mechanical Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Mechanical%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-20",
+"title": "B.E. Manufacturing Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Manufacturing%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-21",
+"title": "B.E. Industrial Engineering and Management – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Industrial%20Engineering%20and%20Management.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-22",
+"title": "B.E. Marine Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Marine%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-23",
+"title": "B.E. Mechatronics Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Mechatronics%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-24",
+"title": "B.E. Mechanical and Automation Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Mechanical%20and%20Automation%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-25",
+"title": "B.E. Robotics and Automation – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Robotics%20and%20Automation.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-26",
+"title": "B.E. Aerospace Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Aerospace%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-27",
+"title": "B.E. Mechanical (Specialized in Automobile)Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Mechanical%20(specialised%20in%20Automobile)%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-28",
+"title": "B.E. Mechanical Engineering (Specialized in Smart Manufacturing) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.,%20Mechanical%20Engineering%20(specialised%20in%20Smart%20Mfg..pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-29",
+"title": "B.E. Robotics and Artificial Intelligence – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Mech/B.E.%20Robotics%20and%20Artificial%20Intelligence%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-30",
+"title": "B.E. Electronics and Communication Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/ECE/B.E%20ECE.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-31",
+"title": "B.E. Electronics Engineering (VLSI Design & Technology) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/ECE/B.E.%20EE%20(VLSI%20Design%20and%20Tech).pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-32",
+"title": "B.E. Electronics and Computer Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/ECE/B.E%20Electronics%20&%20Computer%20Eng.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-33",
+"title": "B.E. Biomedical Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/ECE/B.E.%20Biomedical.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-34",
+"title": "B.E. Medical Electronics – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/ECE/B.E.%20Medical%20Electronics.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-35",
+"title": "B.E. Electrical and Electronics Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/EEE/B.E.%20EEE.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-36",
+"title": "B.E. Electronics and Instrumentation Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/EEE/B.E.%20Electronics%20and%20Instrumentation.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-37",
+"title": "B.E. Instrumentation and Control Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/EEE/B.E.%20Instrumentation%20and%20Control%20Engineering.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-38",
+"title": "B.E. Electrical and Computer Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/EEE/B.E.%20Electrical%20and%20Comp%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-39",
+"title": "B.E. Electrical and Electronics Engineering (Training Integrated Programme) – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/EEE/B.E.%20EEE%20-(Training%20Integrated)%20.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-40",
+"title": "B.Tech. Chemical Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech%20Chemical.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-41",
+"title": "B.Tech. Chemical and Electrochemical Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.E.%20Chemical%20and%20Electrochemical.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-42",
+"title": "B.Tech. Petroleum Engineering – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.%20Petroleum%20Engg..pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-43",
+"title": "B.Tech. Petrochemical Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech%20Petrochemical%20Technology.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-44",
+"title": "B.Tech. Biotechnology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech%20Biotech.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-45",
+"title": "B.Tech. Pharmaceutical Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.%20Pharmaceutical%20Technology.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-46",
+"title": "B.Tech. Food Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech._Food_Technology.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-47",
+"title": "B.Tech. Plastics Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.%20Plastics%20Tech.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-48",
+"title": "B.Tech.Textile Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech%20Textile%20Technology.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-49",
+"title": "B.Tech.Textile Chemistry – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.Textile Chemistry.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-50",
+"title": "B.Tech. Fashion Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.%20Fashion%20Technology.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-51",
+"title": "B.Tech. Handloom and Textile Technology – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Tech/B.Tech.%20Handloom%20tech.pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-52",
+"title": "B. Arch – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Arch/B.Arch..pdf",
+"kind": "PDF"
+},
+{
+"slug": "au-syl-53",
+"title": "B. Des. – R2025 curriculum and syllabus",
+"publisher": "Anna University",
+"url": "https://cac.annauniv.edu/aidetails/afug_2025_fu/Arch/B.Des..pdf",
+"kind": "PDF"
+}
+]

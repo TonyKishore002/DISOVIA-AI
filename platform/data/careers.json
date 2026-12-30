@@ -1,0 +1,4317 @@
+[
+{
+"slug": "software-developer",
+"title": "Software developer",
+"soc": "15-1252.00",
+"field": "Computing",
+"summary": "Builds the apps, websites and systems people use every day, and keeps them working.",
+"dayToDay": "Talking through what a feature should do, writing and testing code, fixing faults, and reviewing code written by teammates.",
+"entryRoutes": [
+"B.E./B.Tech. in computer science, IT or a related branch",
+"BCA or B.Sc. Computer Science, often followed by MCA",
+"Self-taught programmers with a strong project portfolio are hired by some employers"
+],
+"progression": [
+"Junior developer",
+"Developer",
+"Senior developer",
+"Tech lead or architect",
+"Engineering manager"
+],
+"subjects": [
+"maths",
+"computer"
+],
+"strengths": [
+"analytical",
+"detail",
+"creative"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": 0
+},
+"courses": [
+"be-computer-science-engineering",
+"btech-information-technology",
+"be-computer-science-design",
+"btech-computer-science-business-systems",
+"bca"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 3.61,
+"I": 6.05,
+"A": 2.37,
+"S": 1.81,
+"E": 1.87,
+"C": 5.62
+},
+"onetTitle": "Software Developers",
+"onetSkills": [
+"Programming",
+"Critical Thinking",
+"Judgment and Decision Making",
+"Systems Analysis",
+"Reading Comprehension",
+"Active Learning",
+"Technology Design",
+"Systems Evaluation"
+],
+"onetTasks": [
+"Analyze user needs and software requirements to determine feasibility of design within time and cost constraints.",
+"Develop or direct software system testing or validation procedures, programming, or documentation.",
+"Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces.",
+"Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.",
+"Prepare reports or correspondence concerning project specifications, activities, or status.",
+"Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system."
+]
+},
+{
+"slug": "data-scientist",
+"title": "Data scientist",
+"soc": "15-2051.00",
+"field": "Computing",
+"summary": "Finds patterns in large sets of data and turns them into answers an organisation can act on.",
+"dayToDay": "Cleaning data, building statistical models, making charts, and explaining what the numbers do and do not show.",
+"entryRoutes": [
+"B.Tech. AI and Data Science or B.E. CSE",
+"B.Sc. Statistics or Mathematics followed by a master's degree",
+"Any quantitative degree with programming and statistics skills"
+],
+"progression": [
+"Data analyst",
+"Data scientist",
+"Senior data scientist",
+"Lead or principal data scientist"
+],
+"subjects": [
+"maths",
+"computer",
+"economics"
+],
+"strengths": [
+"analytical",
+"detail",
+"communication"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": 1
+},
+"courses": [
+"btech-artificial-intelligence-data-science",
+"be-cse-data-science",
+"be-computer-science-engineering",
+"be-cse-artificial-intelligence-machine-learning"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 2.17,
+"I": 6.98,
+"A": 2.61,
+"S": 1.66,
+"E": 1.71,
+"C": 5.39
+},
+"onetTitle": "Data Scientists",
+"onetSkills": [
+"Mathematics",
+"Critical Thinking",
+"Reading Comprehension",
+"Programming",
+"Complex Problem Solving",
+"Speaking",
+"Active Learning",
+"Writing"
+],
+"onetTasks": [
+"Analyze, manipulate, or process large sets of data using statistical software.",
+"Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",
+"Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",
+"Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+"Recommend data-driven solutions to key stakeholders.",
+"Identify business problems or management objectives that can be addressed through data analysis."
+]
+},
+{
+"slug": "ai-engineer",
+"title": "AI and machine learning engineer",
+"soc": "15-1221.00",
+"field": "Computing",
+"summary": "Designs computer systems that learn from data, such as speech, vision and language tools.",
+"dayToDay": "Preparing training data, testing models, measuring where they fail, and putting reliable ones into products.",
+"entryRoutes": [
+"B.E./B.Tech. in AI, machine learning or CSE",
+"A master's or PhD for research positions",
+"Mathematics or electronics graduates who build strong programming skills"
+],
+"progression": [
+"ML engineer",
+"Senior ML engineer",
+"Research engineer or scientist",
+"AI lead"
+],
+"subjects": [
+"maths",
+"computer",
+"physics"
+],
+"strengths": [
+"analytical",
+"creative",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": 0
+},
+"courses": [
+"be-cse-artificial-intelligence-machine-learning",
+"be-cse-artificial-intelligence",
+"btech-artificial-intelligence-data-science",
+"be-robotics-artificial-intelligence"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 3.74,
+"I": 7.0,
+"A": 2.95,
+"S": 2.0,
+"E": 2.49,
+"C": 4.8
+},
+"onetTitle": "Computer and Information Research Scientists",
+"onetSkills": [
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving",
+"Systems Analysis",
+"Reading Comprehension",
+"Active Listening",
+"Systems Evaluation",
+"Programming"
+],
+"onetTasks": [
+"Analyze problems to develop solutions involving computer hardware and software.",
+"Apply theoretical expertise and innovation to create or apply new technology, such as adapting principles for applying computers to new uses.",
+"Assign or schedule tasks to meet work priorities and goals.",
+"Meet with managers, vendors, and others to solicit cooperation and resolve problems.",
+"Design computers and the software that runs them.",
+"Conduct logical analyses of business, scientific, engineering, and other technical problems, formulating mathematical models of problems for solution by computers."
+]
+},
+{
+"slug": "cyber-security-analyst",
+"title": "Cyber security analyst",
+"soc": "15-1212.00",
+"field": "Computing",
+"summary": "Protects computers, networks and people's data from attacks and misuse.",
+"dayToDay": "Watching for unusual activity, testing systems for weak points, responding to incidents and teaching colleagues safe habits.",
+"entryRoutes": [
+"B.E. CSE (Cyber Security) or any computing degree",
+"Networking or IT degree plus industry security certifications"
+],
+"progression": [
+"Security analyst",
+"Security engineer",
+"Incident response or penetration testing specialist",
+"Security architect",
+"Chief information security officer"
+],
+"subjects": [
+"maths",
+"computer"
+],
+"strengths": [
+"analytical",
+"detail",
+"organising"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": 1
+},
+"courses": [
+"be-cse-cyber-security",
+"be-computer-science-engineering",
+"btech-information-technology",
+"be-computer-communication-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 3.56,
+"I": 5.4,
+"A": 1.34,
+"S": 2.11,
+"E": 2.85,
+"C": 6.08
+},
+"onetTitle": "Information Security Analysts",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening",
+"Speaking",
+"Writing",
+"Systems Analysis",
+"Monitoring"
+],
+"onetTasks": [
+"Develop plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure and to meet emergency data processing needs.",
+"Monitor current reports of computer viruses to determine when to update virus protection systems.",
+"Encrypt data transmissions and erect firewalls to conceal confidential information as it is being transmitted and to keep out tainted digital transfers.",
+"Perform risk assessments and execute tests of data processing system to ensure functioning of data processing activities and security measures.",
+"Modify computer security files to incorporate new software, correct errors, or change individual access status.",
+"Review violations of computer security procedures and discuss procedures with violators to ensure violations are not repeated."
+]
+},
+{
+"slug": "network-engineer",
+"title": "Network engineer",
+"soc": "15-1241.00",
+"field": "Computing",
+"summary": "Plans and runs the networks that connect offices, phones, data centres and the internet.",
+"dayToDay": "Designing networks, setting up equipment, tracking down faults and planning for growth.",
+"entryRoutes": [
+"B.E. in computer and communication, ECE, CSE or IT",
+"Diploma or BCA with networking certifications"
+],
+"progression": [
+"Network technician",
+"Network engineer",
+"Senior engineer",
+"Network architect"
+],
+"subjects": [
+"computer",
+"physics",
+"maths"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"organising"
+],
+"prefs": {
+"people": 0,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"be-computer-communication-engineering",
+"be-electronics-communication-engineering",
+"btech-information-technology",
+"be-cse-internet-of-things"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 4.04,
+"I": 5.28,
+"A": 2.25,
+"S": 2.17,
+"E": 3.2,
+"C": 5.06
+},
+"onetTitle": "Computer Network Architects",
+"onetSkills": [
+"Critical Thinking",
+"Reading Comprehension",
+"Systems Evaluation",
+"Programming",
+"Complex Problem Solving",
+"Systems Analysis",
+"Judgment and Decision Making",
+"Active Listening"
+],
+"onetTasks": [
+"Develop disaster recovery plans.",
+"Develop or recommend network security measures, such as firewalls, network security audits, or automated security probes.",
+"Develop and implement solutions for network problems.",
+"Maintain networks by performing activities such as file addition, deletion, or backup.",
+"Coordinate network operations, maintenance, repairs, or upgrades.",
+"Coordinate installation of new equipment."
+]
+},
+{
+"slug": "ux-designer",
+"title": "UX and digital product designer",
+"soc": "15-1255.00",
+"field": "Design",
+"summary": "Shapes how websites and apps look and feel so that people can use them without struggling.",
+"dayToDay": "Interviewing users, sketching screens, making prototypes, watching people try them and improving the design.",
+"entryRoutes": [
+"B.Des. or B.E. Computer Science and Design",
+"Any degree with a strong design portfolio"
+],
+"progression": [
+"Junior designer",
+"Product designer",
+"Senior designer",
+"Design lead"
+],
+"subjects": [
+"arts",
+"computer",
+"english"
+],
+"strengths": [
+"creative",
+"empathy",
+"communication"
+],
+"prefs": {
+"people": 1,
+"outdoors": -2,
+"structure": -1
+},
+"courses": [
+"bdes",
+"be-computer-science-design"
+],
+"links": [
+{
+"label": "National Institute of Design",
+"url": "https://www.nid.edu/"
+},
+{
+"label": "NIFT",
+"url": "https://www.nift.ac.in/"
+}
+],
+"riasec": {
+"R": 2.59,
+"I": 4.88,
+"A": 4.48,
+"S": 2.2,
+"E": 3.13,
+"C": 4.4
+},
+"onetTitle": "Web and Digital Interface Designers",
+"onetSkills": [
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening",
+"Active Learning",
+"Programming",
+"Writing"
+],
+"onetTasks": [
+"Identify problems uncovered by testing or customer feedback, and correct problems or refer problems to appropriate personnel for correction.",
+"Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+"Write supporting code for Web applications or Web sites.",
+"Perform Web site tests according to planned schedules, or after any Web site or product revision.",
+"Collaborate with web development professionals, such as front-end or back-end developers, to complete the full scope of Web development projects.",
+"Develop new visual design concepts and modify concepts based on stakeholder feedback."
+]
+},
+{
+"slug": "game-designer",
+"title": "Video game designer",
+"soc": "15-1255.01",
+"field": "Design",
+"summary": "Invents the rules, story, characters and challenges that make a game worth playing.",
+"dayToDay": "Writing design documents, building test levels, balancing difficulty and working with artists and programmers.",
+"entryRoutes": [
+"B.Des. or an animation and game design degree",
+"B.E. Computer Science and Design with game projects",
+"A portfolio of small finished games"
+],
+"progression": [
+"Level or gameplay designer",
+"Senior designer",
+"Lead designer",
+"Creative director"
+],
+"subjects": [
+"arts",
+"computer",
+"english"
+],
+"strengths": [
+"creative",
+"analytical",
+"communication"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": -2
+},
+"courses": [
+"bdes",
+"be-computer-science-design",
+"be-computer-science-engineering"
+],
+"links": [
+{
+"label": "National Institute of Design",
+"url": "https://www.nid.edu/"
+}
+],
+"riasec": {
+"R": 2.77,
+"I": 4.15,
+"A": 6.38,
+"S": 2.3,
+"E": 3.92,
+"C": 3.85
+},
+"onetTitle": "Video Game Designers",
+"onetSkills": [
+"Programming",
+"Active Listening",
+"Reading Comprehension",
+"Critical Thinking",
+"Judgment and Decision Making",
+"Complex Problem Solving",
+"Active Learning",
+"Time Management"
+],
+"onetTasks": [
+"Balance and adjust gameplay experiences to ensure the critical and commercial success of the product.",
+"Devise missions, challenges, or puzzles to be encountered in game play.",
+"Create core game features, including storylines, role-play mechanics, and character biographies for a new video game or game franchise.",
+"Solicit, obtain, and integrate feedback from design and technical staff into original game design.",
+"Conduct regular design reviews throughout the game development process.",
+"Develop and maintain design level documentation, including mechanics, guidelines, and mission outlines."
+]
+},
+{
+"slug": "civil-engineer",
+"title": "Civil engineer",
+"soc": "17-2051.00",
+"field": "Engineering",
+"summary": "Designs and builds roads, bridges, water supply and buildings that have to stay safe for decades.",
+"dayToDay": "Studying sites, calculating loads, preparing drawings, checking materials and supervising construction.",
+"entryRoutes": [
+"B.E. Civil Engineering through TNEA or JEE",
+"Diploma in Civil Engineering with lateral entry to the second year"
+],
+"progression": [
+"Site or design engineer",
+"Project engineer",
+"Project manager",
+"Consultant or chief engineer"
+],
+"subjects": [
+"maths",
+"physics"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"organising"
+],
+"prefs": {
+"people": 1,
+"outdoors": 2,
+"structure": 1
+},
+"courses": [
+"be-civil-engineering",
+"be-civil-environmental-engineering",
+"be-geoinformatics-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+},
+{
+"label": "TNPSC",
+"url": "https://www.tnpsc.gov.in/"
+}
+],
+"riasec": {
+"R": 6.43,
+"I": 5.15,
+"A": 2.21,
+"S": 1.69,
+"E": 2.66,
+"C": 4.61
+},
+"onetTitle": "Civil Engineers",
+"onetSkills": [
+"Active Listening",
+"Speaking",
+"Reading Comprehension",
+"Mathematics",
+"Critical Thinking",
+"Complex Problem Solving",
+"Time Management",
+"Systems Analysis"
+],
+"onetTasks": [
+"Direct engineering activities, ensuring compliance with environmental, safety, or other governmental regulations.",
+"Manage and direct the construction, operations, or maintenance activities at project site.",
+"Inspect project sites to monitor progress and ensure conformance to design specifications and safety or sanitation standards.",
+"Compute load and grade requirements, water flow rates, or material stress factors to determine design specifications.",
+"Plan and design transportation or hydraulic systems or structures, using computer-assisted design or drawing tools.",
+"Provide technical advice to industrial or managerial personnel regarding design, construction, program modifications, or structural repairs."
+]
+},
+{
+"slug": "environmental-engineer",
+"title": "Environmental engineer",
+"soc": "17-2081.00",
+"field": "Engineering",
+"summary": "Uses engineering to keep water, air and land clean and to deal with waste safely.",
+"dayToDay": "Testing samples, designing treatment plants, checking that industries follow pollution rules and writing reports.",
+"entryRoutes": [
+"B.E. Environmental or Civil Engineering",
+"B.Tech. Chemical Engineering followed by specialisation"
+],
+"progression": [
+"Environmental engineer",
+"Senior engineer",
+"Compliance or project manager",
+"Consultant"
+],
+"subjects": [
+"chemistry",
+"biology",
+"maths"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"detail"
+],
+"prefs": {
+"people": 0,
+"outdoors": 1,
+"structure": 1
+},
+"courses": [
+"be-environmental-engineering",
+"be-civil-environmental-engineering",
+"be-environmental-science-technology",
+"btech-chemical-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 5.17,
+"I": 6.1,
+"A": 1.96,
+"S": 2.22,
+"E": 3.17,
+"C": 4.59
+},
+"onetTitle": "Environmental Engineers",
+"onetSkills": [
+"Writing",
+"Speaking",
+"Reading Comprehension",
+"Monitoring",
+"Critical Thinking",
+"Active Listening",
+"Judgment and Decision Making",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Design, or supervise the design of, systems, processes, or equipment for control, management, or remediation of water, air, or soil quality.",
+"Assess the existing or potential environmental impact of land use projects on air, water, or land.",
+"Collaborate with environmental scientists, planners, hazardous waste technicians, engineers, experts in law or business, or other specialists to address environmental problems.",
+"Advise corporations or government agencies of procedures to follow in cleaning up contaminated sites to protect people and the environment.",
+"Develop proposed project objectives and targets and report to management on progress in attaining them.",
+"Monitor progress of environmental improvement programs."
+]
+},
+{
+"slug": "mechanical-engineer",
+"title": "Mechanical engineer",
+"soc": "17-2141.00",
+"field": "Engineering",
+"summary": "Designs, builds and improves machines, from pumps and engines to factory equipment.",
+"dayToDay": "Making 3D designs, running tests, solving breakdowns and improving how things are made.",
+"entryRoutes": [
+"B.E. Mechanical Engineering through TNEA or JEE",
+"Diploma in Mechanical Engineering with lateral entry"
+],
+"progression": [
+"Design or production engineer",
+"Senior engineer",
+"Project or plant manager",
+"Technical director"
+],
+"subjects": [
+"maths",
+"physics"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"creative"
+],
+"prefs": {
+"people": 0,
+"outdoors": 0,
+"structure": 1
+},
+"courses": [
+"be-mechanical-engineering",
+"be-mechanical-automation-engineering",
+"be-mechanical-smart-manufacturing",
+"be-manufacturing-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 6.39,
+"I": 5.12,
+"A": 2.02,
+"S": 1.22,
+"E": 1.97,
+"C": 4.83
+},
+"onetTitle": "Mechanical Engineers",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Active Listening",
+"Science",
+"Mathematics",
+"Judgment and Decision Making",
+"Complex Problem Solving",
+"Operations Analysis"
+],
+"onetTasks": [
+"Read and interpret blueprints, technical drawings, schematics, or computer-generated reports.",
+"Research, design, evaluate, install, operate, or maintain mechanical products, equipment, systems or processes to meet requirements.",
+"Specify system components or direct modification of products to ensure conformance with engineering design, performance specifications, or environmental regulations.",
+"Confer with engineers or other personnel to implement operating procedures, resolve system malfunctions, or provide technical information.",
+"Investigate equipment failures or difficulties to diagnose faulty operation and recommend remedial actions.",
+"Recommend design modifications to eliminate machine or system malfunctions."
+]
+},
+{
+"slug": "automotive-engineer",
+"title": "Automotive engineer",
+"soc": "17-2141.02",
+"field": "Engineering",
+"summary": "Develops cars, two-wheelers and other vehicles, including their electric and safety systems.",
+"dayToDay": "Designing parts, running vehicle tests, studying results and working with suppliers.",
+"entryRoutes": [
+"B.E. Automobile or Mechanical Engineering",
+"B.E. Electrical with an electric-vehicle focus"
+],
+"progression": [
+"Graduate engineer",
+"Design or test engineer",
+"Lead engineer",
+"Programme manager"
+],
+"subjects": [
+"physics",
+"maths"
+],
+"strengths": [
+"hands_on",
+"analytical",
+"creative"
+],
+"prefs": {
+"people": 0,
+"outdoors": 0,
+"structure": 1
+},
+"courses": [
+"be-automobile-engineering",
+"be-mechanical-automobile",
+"be-mechanical-engineering",
+"be-mechatronics-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 6.17,
+"I": 5.67,
+"A": 2.55,
+"S": 1.37,
+"E": 2.13,
+"C": 4.06
+},
+"onetTitle": "Automotive Engineers",
+"onetSkills": [
+"Critical Thinking",
+"Complex Problem Solving",
+"Reading Comprehension",
+"Writing",
+"Speaking",
+"Mathematics",
+"Judgment and Decision Making",
+"Systems Evaluation"
+],
+"onetTasks": [
+"Conduct or direct system-level automotive testing.",
+"Provide technical direction to other engineers or engineering support personnel.",
+"Perform failure, variation, or root cause analyses.",
+"Calibrate vehicle systems, including control algorithms or other software systems.",
+"Design or analyze automobile systems in areas such as aerodynamics, alternate fuels, ergonomics, hybrid power, brakes, transmissions, steering, calibration, safety, or diagnostics.",
+"Prepare or present technical or project status reports."
+]
+},
+{
+"slug": "robotics-engineer",
+"title": "Robotics engineer",
+"soc": "17-2199.08",
+"field": "Engineering",
+"summary": "Creates robots and automatic systems that move, sense and make decisions.",
+"dayToDay": "Combining mechanical parts, electronics and code, then testing until the machine behaves reliably.",
+"entryRoutes": [
+"B.E. Robotics and Automation, Mechatronics or ECE",
+"Mechanical or CSE degree with robotics projects"
+],
+"progression": [
+"Robotics engineer",
+"Senior engineer",
+"Automation lead",
+"Research or product head"
+],
+"subjects": [
+"physics",
+"maths",
+"computer"
+],
+"strengths": [
+"hands_on",
+"analytical",
+"creative"
+],
+"prefs": {
+"people": 0,
+"outdoors": -1,
+"structure": 0
+},
+"courses": [
+"be-robotics-automation",
+"be-robotics-artificial-intelligence",
+"be-mechatronics-engineering",
+"be-mechanical-automation-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 6.18,
+"I": 5.61,
+"A": 1.79,
+"S": 1.49,
+"E": 1.79,
+"C": 4.48
+},
+"onetTitle": "Robotics Engineers",
+"onetSkills": [
+"Critical Thinking",
+"Systems Analysis",
+"Reading Comprehension",
+"Monitoring",
+"Judgment and Decision Making",
+"Complex Problem Solving",
+"Active Listening",
+"Writing"
+],
+"onetTasks": [
+"Review or approve designs, calculations, or cost estimates.",
+"Process or interpret signals or sensor data.",
+"Debug robotics programs.",
+"Build, configure, or test robots or robotic applications.",
+"Create back-ups of robot programs or parameters.",
+"Provide technical support for robotic systems."
+]
+},
+{
+"slug": "aerospace-engineer",
+"title": "Aerospace engineer",
+"soc": "17-2011.00",
+"field": "Engineering",
+"summary": "Designs and tests aircraft, drones, satellites and rockets.",
+"dayToDay": "Running simulations, studying airflow and structures, testing parts and documenting every result.",
+"entryRoutes": [
+"B.E. Aeronautical or Aerospace Engineering",
+"Mechanical Engineering followed by an aerospace master's degree"
+],
+"progression": [
+"Design or analysis engineer",
+"Senior engineer",
+"Systems engineer",
+"Programme lead"
+],
+"subjects": [
+"physics",
+"maths"
+],
+"strengths": [
+"analytical",
+"detail",
+"creative"
+],
+"prefs": {
+"people": -1,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"be-aeronautical-engineering",
+"be-aerospace-engineering",
+"be-mechanical-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+},
+{
+"label": "ISRO",
+"url": "https://www.isro.gov.in/"
+}
+],
+"riasec": {
+"R": 5.65,
+"I": 6.05,
+"A": 2.35,
+"S": 1.25,
+"E": 2.52,
+"C": 4.44
+},
+"onetTitle": "Aerospace Engineers",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Writing",
+"Science",
+"Mathematics",
+"Judgment and Decision Making",
+"Complex Problem Solving",
+"Speaking"
+],
+"onetTasks": [
+"Formulate conceptual design of aeronautical or aerospace products or systems to meet customer requirements or conform to environmental regulations.",
+"Evaluate product data or design from inspections or reports for conformance to engineering principles, customer requirements, environmental regulations, or quality standards.",
+"Direct or coordinate activities of engineering or technical personnel involved in designing, fabricating, modifying, or testing of aircraft or aerospace products.",
+"Plan or conduct experimental, environmental, operational, or stress tests on models or prototypes of aircraft or aerospace systems or equipment.",
+"Diagnose performance problems by reviewing reports or documentation from customers or field engineers or by inspecting malfunctioning or damaged products.",
+"Formulate mathematical models or other methods of computer analysis to develop, evaluate, or modify design, according to customer engineering requirements."
+]
+},
+{
+"slug": "electrical-engineer",
+"title": "Electrical engineer",
+"soc": "17-2071.00",
+"field": "Engineering",
+"summary": "Works on power generation, motors, wiring and the electric systems behind homes, factories and vehicles.",
+"dayToDay": "Designing circuits and power systems, checking safety, testing equipment and solving failures.",
+"entryRoutes": [
+"B.E. Electrical and Electronics Engineering",
+"Diploma in EEE with lateral entry"
+],
+"progression": [
+"Graduate engineer",
+"Design or maintenance engineer",
+"Senior engineer",
+"Chief engineer"
+],
+"subjects": [
+"physics",
+"maths"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"detail"
+],
+"prefs": {
+"people": 0,
+"outdoors": 0,
+"structure": 1
+},
+"courses": [
+"be-electrical-electronics-engineering",
+"be-electrical-computer-engineering",
+"be-eee-training-integrated"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+},
+{
+"label": "TNPSC",
+"url": "https://www.tnpsc.gov.in/"
+}
+],
+"riasec": {
+"R": 6.02,
+"I": 5.45,
+"A": 2.12,
+"S": 1.72,
+"E": 2.44,
+"C": 4.43
+},
+"onetTitle": "Electrical Engineers",
+"onetSkills": [
+"Writing",
+"Reading Comprehension",
+"Critical Thinking",
+"Speaking",
+"Complex Problem Solving",
+"Active Listening",
+"Active Learning",
+"Monitoring"
+],
+"onetTasks": [
+"Design, implement, maintain, or improve electrical instruments, equipment, facilities, components, products, or systems for commercial, industrial, or domestic purposes.",
+"Oversee project production efforts to assure projects are completed on time and within budget.",
+"Direct or coordinate manufacturing, construction, installation, maintenance, support, documentation, or testing activities to ensure compliance with specifications, codes, or customer requirements.",
+"Perform detailed calculations to compute and establish manufacturing, construction, or installation standards or specifications.",
+"Operate computer-assisted engineering or design software or equipment to perform engineering tasks.",
+"Confer with engineers, customers, or others to discuss existing or potential engineering projects or products."
+]
+},
+{
+"slug": "electronics-engineer",
+"title": "Electronics and communication engineer",
+"soc": "17-2072.00",
+"field": "Engineering",
+"summary": "Develops the electronic circuits and signals inside phones, satellites, medical devices and sensors.",
+"dayToDay": "Designing and testing circuits, writing embedded code and measuring signals.",
+"entryRoutes": [
+"B.E. Electronics and Communication Engineering",
+"Electronics diploma with lateral entry"
+],
+"progression": [
+"Hardware or embedded engineer",
+"Senior engineer",
+"System architect",
+"R&D manager"
+],
+"subjects": [
+"physics",
+"maths",
+"computer"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"be-electronics-communication-engineering",
+"be-electronics-instrumentation-engineering",
+"be-instrumentation-control-engineering",
+"be-electronics-computer-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 6.24,
+"I": 5.81,
+"A": 2.03,
+"S": 1.59,
+"E": 1.62,
+"C": 4.68
+},
+"onetTitle": "Electronics Engineers, Except Computer",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Complex Problem Solving",
+"Speaking",
+"Systems Analysis",
+"Judgment and Decision Making",
+"Active Listening",
+"Writing"
+],
+"onetTasks": [
+"Design electronic components, software, products, or systems for commercial, industrial, medical, military, or scientific applications.",
+"Operate computer-assisted engineering or design software or equipment to perform electronics engineering tasks.",
+"Evaluate project work to ensure effectiveness, technical adequacy, or compatibility in the resolution of complex electronics engineering problems.",
+"Direct or coordinate activities concerned with manufacture, construction, installation, maintenance, operation, or modification of electronic equipment, products, or systems.",
+"Confer with engineers, customers, vendors, or others to discuss existing or potential electronics engineering projects or products.",
+"Provide technical support or instruction to staff or customers regarding electronics equipment standards."
+]
+},
+{
+"slug": "chip-designer",
+"title": "Chip (VLSI) design engineer",
+"soc": "17-2061.00",
+"field": "Engineering",
+"summary": "Designs the processors and chips that everything electronic depends on.",
+"dayToDay": "Describing circuits in code, simulating them, checking timing and power, and preparing designs for manufacture.",
+"entryRoutes": [
+"B.E. Electronics Engineering (VLSI Design and Technology) or ECE",
+"A master's degree in VLSI for specialist work"
+],
+"progression": [
+"Design or verification engineer",
+"Senior engineer",
+"Lead",
+"Chip architect"
+],
+"subjects": [
+"physics",
+"maths",
+"computer"
+],
+"strengths": [
+"analytical",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": 1
+},
+"courses": [
+"be-electronics-vlsi-design",
+"be-electronics-communication-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 5.69,
+"I": 5.56,
+"A": 1.83,
+"S": 1.82,
+"E": 1.98,
+"C": 5.37
+},
+"onetTitle": "Computer Hardware Engineers",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Writing",
+"Speaking",
+"Complex Problem Solving",
+"Active Listening",
+"Active Learning",
+"Judgment and Decision Making"
+],
+"onetTasks": [
+"Update knowledge and skills to keep up with rapid advancements in computer technology.",
+"Design and develop computer hardware and support peripherals, including central processing units (CPUs), support logic, microprocessors, custom integrated circuits, and printers and disk drives.",
+"Confer with engineering staff and consult specifications to evaluate interface between hardware and software and operational and performance requirements of overall system.",
+"Build, test, and modify product prototypes, using working models or theoretical models constructed with computer simulation.",
+"Write detailed functional specifications that document the hardware development process and support hardware introduction.",
+"Test and verify hardware and support peripherals to ensure that they meet specifications and requirements, by recording and analyzing test data."
+]
+},
+{
+"slug": "biomedical-engineer",
+"title": "Biomedical engineer",
+"soc": "17-2031.00",
+"field": "Engineering",
+"summary": "Applies engineering to health care: scanners, artificial limbs, monitors and implants.",
+"dayToDay": "Developing or maintaining medical devices, talking with doctors, testing safety and training hospital staff.",
+"entryRoutes": [
+"B.E. Biomedical Engineering or Medical Electronics",
+"Electronics or mechanical degree followed by a biomedical master's"
+],
+"progression": [
+"Biomedical engineer",
+"Product or clinical specialist",
+"Senior engineer",
+"R&D or hospital technology head"
+],
+"subjects": [
+"biology",
+"physics",
+"maths"
+],
+"strengths": [
+"analytical",
+"empathy",
+"hands_on"
+],
+"prefs": {
+"people": 1,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"be-biomedical-engineering",
+"be-medical-electronics"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 5.44,
+"I": 6.75,
+"A": 2.11,
+"S": 2.45,
+"E": 1.84,
+"C": 4.48
+},
+"onetTitle": "Bioengineers and Biomedical Engineers",
+"onetSkills": [
+"Writing",
+"Speaking",
+"Reading Comprehension",
+"Active Listening",
+"Science",
+"Mathematics",
+"Judgment and Decision Making",
+"Critical Thinking"
+],
+"onetTasks": [
+"Evaluate the safety, efficiency, and effectiveness of biomedical equipment.",
+"Prepare technical reports, data summary documents, or research articles for scientific publication, regulatory submissions, or patent applications.",
+"Design or develop medical diagnostic or clinical instrumentation, equipment, or procedures, using the principles of engineering and biobehavioral sciences.",
+"Conduct research, along with life scientists, chemists, and medical scientists, on the engineering aspects of the biological systems of humans and animals.",
+"Adapt or design computer hardware or software for medical science uses.",
+"Maintain databases of experiment characteristics or results."
+]
+},
+{
+"slug": "chemical-engineer",
+"title": "Chemical engineer",
+"soc": "17-2041.00",
+"field": "Engineering",
+"summary": "Takes a reaction that works in a lab and makes it work safely at the scale of a factory.",
+"dayToDay": "Designing processes, checking plant conditions, improving yield and preventing accidents.",
+"entryRoutes": [
+"B.Tech. Chemical Engineering or Petrochemical Technology",
+"B.Sc. Chemistry followed by a technology degree"
+],
+"progression": [
+"Process engineer",
+"Senior process engineer",
+"Plant manager",
+"Technical director"
+],
+"subjects": [
+"chemistry",
+"maths",
+"physics"
+],
+"strengths": [
+"analytical",
+"detail",
+"organising"
+],
+"prefs": {
+"people": 0,
+"outdoors": 0,
+"structure": 1
+},
+"courses": [
+"btech-chemical-engineering",
+"btech-chemical-electrochemical-engineering",
+"btech-petrochemical-technology",
+"btech-plastics-technology"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 6.27,
+"I": 5.75,
+"A": 1.8,
+"S": 1.02,
+"E": 1.85,
+"C": 4.54
+},
+"onetTitle": "Chemical Engineers",
+"onetSkills": [
+"Science",
+"Critical Thinking",
+"Reading Comprehension",
+"Complex Problem Solving",
+"Systems Evaluation",
+"Systems Analysis",
+"Judgment and Decision Making",
+"Active Learning"
+],
+"onetTasks": [
+"Develop safety procedures to be employed by workers operating equipment or working in close proximity to ongoing chemical reactions.",
+"Troubleshoot problems with chemical manufacturing processes.",
+"Monitor and analyze data from processes and experiments.",
+"Evaluate chemical equipment and processes to identify ways to optimize performance or to ensure compliance with safety and environmental regulations.",
+"Design and plan layout of equipment.",
+"Prepare estimate of production costs and production progress reports for management."
+]
+},
+{
+"slug": "petroleum-engineer",
+"title": "Petroleum engineer",
+"soc": "17-2171.00",
+"field": "Engineering",
+"summary": "Finds safe, efficient ways to bring oil and gas out of the ground.",
+"dayToDay": "Studying rock and pressure data, planning wells and monitoring production, sometimes at remote sites.",
+"entryRoutes": [
+"B.Tech. Petroleum Engineering",
+"Chemical or mechanical engineering followed by specialisation"
+],
+"progression": [
+"Field engineer",
+"Reservoir or drilling engineer",
+"Senior engineer",
+"Asset manager"
+],
+"subjects": [
+"physics",
+"chemistry",
+"maths"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"organising"
+],
+"prefs": {
+"people": 0,
+"outdoors": 2,
+"structure": 0
+},
+"courses": [
+"btech-petroleum-engineering",
+"btech-petrochemical-technology",
+"btech-chemical-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 5.37,
+"I": 5.33,
+"A": 1.92,
+"S": 1.78,
+"E": 3.04,
+"C": 4.32
+},
+"onetTitle": "Petroleum Engineers",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Writing",
+"Systems Evaluation",
+"Systems Analysis",
+"Speaking",
+"Judgment and Decision Making",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Specify and supervise well modification and stimulation programs to maximize oil and gas recovery.",
+"Monitor production rates, and plan rework processes to improve production.",
+"Maintain records of drilling and production operations.",
+"Analyze data to recommend placement of wells and supplementary processes to enhance production.",
+"Assist engineering and other personnel to solve operating problems.",
+"Direct and monitor the completion and evaluation of wells, well testing, or well surveys."
+]
+},
+{
+"slug": "marine-engineer",
+"title": "Marine engineer",
+"soc": "17-2121.00",
+"field": "Engineering",
+"summary": "Runs and designs the engines and systems that keep ships moving.",
+"dayToDay": "On board: watch duty, maintenance and repairs. Ashore: designing and inspecting ship systems.",
+"entryRoutes": [
+"B.E./B.Tech. Marine Engineering, with IMU-CET and medical fitness standards",
+"Mechanical engineering degree followed by a graduate marine course"
+],
+"progression": [
+"Junior engineer",
+"Fourth to second engineer after certificate exams",
+"Chief engineer",
+"Shore-based superintendent"
+],
+"subjects": [
+"physics",
+"maths"
+],
+"strengths": [
+"hands_on",
+"organising",
+"leadership"
+],
+"prefs": {
+"people": 0,
+"outdoors": 2,
+"structure": 1
+},
+"courses": [
+"be-marine-engineering",
+"be-mechanical-engineering"
+],
+"links": [
+{
+"label": "Indian Maritime University",
+"url": "https://imu.edu.in/"
+},
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+}
+],
+"riasec": {
+"R": 5.74,
+"I": 5.71,
+"A": 2.62,
+"S": 1.27,
+"E": 3.26,
+"C": 4.31
+},
+"onetTitle": "Marine Engineers and Naval Architects",
+"onetSkills": [
+"Critical Thinking",
+"Complex Problem Solving",
+"Reading Comprehension",
+"Writing",
+"Speaking",
+"Judgment and Decision Making",
+"Active Listening",
+"Mathematics"
+],
+"onetTasks": [
+"Perform monitoring activities to ensure that ships comply with international regulations and standards for life-saving equipment and pollution preventatives.",
+"Design complete hull and superstructure according to specifications and test data, in conformity with standards of safety, efficiency, and economy.",
+"Conduct analyses of ships, such as stability, structural, weight, and vibration analyses.",
+"Study design proposals and specifications to establish basic characteristics of craft, such as size, weight, speed, propulsion, displacement, and draft.",
+"Maintain contact with, and formulate reports for, contractors and clients to ensure completion of work at minimum cost.",
+"Coordinate activities with regulatory bodies to ensure repairs and alterations are at minimum cost and consistent with safety."
+]
+},
+{
+"slug": "industrial-engineer",
+"title": "Industrial engineer",
+"soc": "17-2112.00",
+"field": "Engineering",
+"summary": "Makes factories, hospitals and warehouses work better by cutting waste, cost and delay.",
+"dayToDay": "Watching how work is done, collecting timings, redesigning layouts and training teams.",
+"entryRoutes": [
+"B.E. Industrial Engineering and Management",
+"Mechanical or production engineering"
+],
+"progression": [
+"Industrial engineer",
+"Process improvement lead",
+"Operations manager",
+"Plant head"
+],
+"subjects": [
+"maths",
+"physics",
+"economics"
+],
+"strengths": [
+"organising",
+"analytical",
+"leadership"
+],
+"prefs": {
+"people": 1,
+"outdoors": 0,
+"structure": 2
+},
+"courses": [
+"be-industrial-engineering-management",
+"be-manufacturing-engineering",
+"be-mechanical-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 4.96,
+"I": 4.99,
+"A": 1.58,
+"S": 1.37,
+"E": 3.29,
+"C": 5.35
+},
+"onetTitle": "Industrial Engineers",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Active Listening",
+"Speaking",
+"Complex Problem Solving",
+"Writing",
+"Monitoring",
+"Systems Evaluation"
+],
+"onetTasks": [
+"Estimate production costs, cost saving methods, and the effects of product design changes on expenditures for management review, action, and control.",
+"Plan and establish sequence of operations to fabricate and assemble parts or products and to promote efficient utilization.",
+"Analyze statistical data and product specifications to determine standards and establish quality and reliability objectives of finished product.",
+"Confer with clients, vendors, staff, and management personnel regarding purchases, product and production specifications, manufacturing capabilities, or project status.",
+"Communicate with management and user personnel to develop production and design standards.",
+"Evaluate precision and accuracy of production and testing equipment and engineering drawings to formulate corrective action plan."
+]
+},
+{
+"slug": "agricultural-engineer",
+"title": "Agricultural engineer",
+"soc": "17-2021.00",
+"field": "Engineering",
+"summary": "Uses engineering to help farmers with irrigation, machinery, storage and food processing.",
+"dayToDay": "Visiting farms, designing equipment or irrigation, testing prototypes and advising users.",
+"entryRoutes": [
+"B.Tech./B.E. Agricultural Engineering",
+"Agricultural university engineering programmes"
+],
+"progression": [
+"Agricultural engineer",
+"Project engineer",
+"Senior officer",
+"Consultant or entrepreneur"
+],
+"subjects": [
+"physics",
+"biology",
+"maths"
+],
+"strengths": [
+"hands_on",
+"analytical",
+"communication"
+],
+"prefs": {
+"people": 1,
+"outdoors": 2,
+"structure": 0
+},
+"courses": [
+"btech-agricultural-engineering"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "Tamil Nadu Agricultural University",
+"url": "https://tnau.ac.in/"
+},
+{
+"label": "ICAR",
+"url": "https://icar.org.in/"
+}
+],
+"riasec": {
+"R": 6.65,
+"I": 6.29,
+"A": 2.19,
+"S": 1.73,
+"E": 2.31,
+"C": 3.77
+},
+"onetTitle": "Agricultural Engineers",
+"onetSkills": [
+"Writing",
+"Speaking",
+"Reading Comprehension",
+"Active Listening",
+"Systems Evaluation",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Prepare reports, sketches, working drawings, specifications, proposals, and budgets for proposed sites or systems.",
+"Visit sites to observe environmental problems, to consult with contractors, or to monitor construction activities.",
+"Meet with clients, such as district or regional councils, farmers, and developers, to discuss their needs.",
+"Discuss plans with clients, contractors, consultants, and other engineers so that they can be evaluated and necessary changes made.",
+"Test agricultural machinery and equipment to ensure adequate performance.",
+"Plan and direct construction of rural electric-power distribution systems, and irrigation, drainage, and flood control systems for soil and water conservation."
+]
+},
+{
+"slug": "food-technologist",
+"title": "Food technologist",
+"soc": "19-1012.00",
+"field": "Science",
+"summary": "Makes food safe, nutritious, tasty and able to last until it reaches people.",
+"dayToDay": "Developing recipes at scale, testing quality, checking hygiene and solving production problems.",
+"entryRoutes": [
+"B.Tech. Food Technology",
+"B.Sc. Food Science followed by a master's degree"
+],
+"progression": [
+"Quality or production executive",
+"Product developer",
+"Quality manager",
+"R&D head"
+],
+"subjects": [
+"chemistry",
+"biology"
+],
+"strengths": [
+"detail",
+"creative",
+"hands_on"
+],
+"prefs": {
+"people": 0,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"btech-food-technology",
+"btech-biotechnology"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "Tamil Nadu Agricultural University",
+"url": "https://tnau.ac.in/"
+}
+],
+"riasec": {
+"R": 5.05,
+"I": 5.71,
+"A": 2.45,
+"S": 2.16,
+"E": 2.58,
+"C": 3.95
+},
+"onetTitle": "Food Scientists and Technologists",
+"onetSkills": [
+"Reading Comprehension",
+"Critical Thinking",
+"Active Learning",
+"Writing",
+"Speaking",
+"Science",
+"Judgment and Decision Making",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Inspect food processing areas to ensure compliance with government regulations and standards for sanitation, safety, quality, and waste management.",
+"Check raw ingredients for maturity or stability for processing, and finished products for safety, quality, and nutritional value.",
+"Study methods to improve aspects of foods, such as chemical composition, flavor, color, texture, nutritional value, and convenience.",
+"Develop food standards and production specifications, safety and sanitary regulations, and waste management and water supply specifications.",
+"Stay up to date on new regulations and current events regarding food science by reviewing scientific literature.",
+"Study the structure and composition of food or the changes foods undergo in storage and processing."
+]
+},
+{
+"slug": "textile-technologist",
+"title": "Textile technologist",
+"soc": "17-2131.00",
+"field": "Engineering",
+"summary": "Develops fibres and fabrics, from everyday clothing to medical and protective textiles.",
+"dayToDay": "Selecting fibres, controlling spinning, weaving and dyeing, and testing fabric quality.",
+"entryRoutes": [
+"B.Tech. Textile or Handloom and Textile Technology",
+"Diploma in textiles with lateral entry"
+],
+"progression": [
+"Production or quality engineer",
+"Senior technologist",
+"Mill manager",
+"Technical consultant"
+],
+"subjects": [
+"chemistry",
+"physics"
+],
+"strengths": [
+"hands_on",
+"detail",
+"creative"
+],
+"prefs": {
+"people": 0,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"btech-textile-technology",
+"btech-handloom-textile-technology",
+"btech-fashion-technology"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "TNEA",
+"url": "https://www.tneaonline.org/"
+}
+],
+"riasec": {
+"R": 5.88,
+"I": 5.82,
+"A": 2.54,
+"S": 1.38,
+"E": 2.06,
+"C": 4.11
+},
+"onetTitle": "Materials Engineers",
+"onetSkills": [
+"Writing",
+"Speaking",
+"Science",
+"Reading Comprehension",
+"Mathematics",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening"
+],
+"onetTasks": [
+"Conduct or supervise tests on raw materials or finished products to ensure their quality.",
+"Review new product plans, and make recommendations for material selection, based on design objectives such as strength, weight, heat resistance, electrical conductivity, and cost.",
+"Evaluate technical specifications and economic factors relating to process or product design objectives.",
+"Solve problems in a number of engineering fields, such as mechanical, chemical, electrical, civil, nuclear, and aerospace.",
+"Plan and implement laboratory operations to develop material and fabrication procedures that meet cost, product specification, and performance standards.",
+"Analyze product failure data and laboratory test results to determine causes of problems and develop solutions."
+]
+},
+{
+"slug": "biotechnologist",
+"title": "Biotechnologist and bioinformatics scientist",
+"soc": "19-1029.01",
+"field": "Science",
+"summary": "Uses living cells and biological data to develop medicines, crops and tests.",
+"dayToDay": "Planning experiments, analysing genetic data, keeping careful records and writing up results.",
+"entryRoutes": [
+"B.Tech. Biotechnology",
+"B.Sc. Biology-related degree followed by a master's or PhD"
+],
+"progression": [
+"Research assistant",
+"Scientist",
+"Senior scientist",
+"R&D head or professor"
+],
+"subjects": [
+"biology",
+"chemistry",
+"computer"
+],
+"strengths": [
+"analytical",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"btech-biotechnology",
+"btech-pharmaceutical-technology"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+},
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 3.81,
+"I": 7.0,
+"A": 2.51,
+"S": 1.64,
+"E": 1.26,
+"C": 5.04
+},
+"onetTitle": "Bioinformatics Scientists",
+"onetSkills": [
+"Reading Comprehension",
+"Writing",
+"Speaking",
+"Science",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening",
+"Mathematics"
+],
+"onetTasks": [
+"Consult with researchers to analyze problems, recommend technology-based solutions, or determine computational strategies.",
+"Provide statistical and computational tools for biologically based activities, such as genetic analysis, measurement of gene expression, or gene function determination.",
+"Analyze large molecular datasets, such as raw microarray data, genomic sequence data, or proteomics data, for clinical or basic research purposes.",
+"Create novel computational approaches and analytical tools as required by research goals.",
+"Compile data for use in activities, such as gene expression profiling, genome annotation, or structural bioinformatics.",
+"Communicate research results through conference presentations, scientific publications, or project reports."
+]
+},
+{
+"slug": "research-scientist",
+"title": "Physicist or research scientist",
+"soc": "19-2012.00",
+"field": "Science",
+"summary": "Asks questions about how nature works and tests the answers with experiments and mathematics.",
+"dayToDay": "Reading research, designing experiments or models, analysing results, teaching and publishing.",
+"entryRoutes": [
+"B.Sc./BS-MS in a science followed by a master's and PhD",
+"Engineering physics degree"
+],
+"progression": [
+"PhD scholar",
+"Post-doctoral researcher",
+"Scientist or assistant professor",
+"Senior scientist or professor"
+],
+"subjects": [
+"physics",
+"maths",
+"chemistry"
+],
+"strengths": [
+"analytical",
+"creative",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -1,
+"structure": -1
+},
+"courses": [],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+},
+{
+"label": "ISRO",
+"url": "https://www.isro.gov.in/"
+}
+],
+"riasec": {
+"R": 4.94,
+"I": 7.0,
+"A": 2.75,
+"S": 2.12,
+"E": 1.77,
+"C": 4.8
+},
+"onetTitle": "Physicists",
+"onetSkills": [
+"Science",
+"Critical Thinking",
+"Speaking",
+"Reading Comprehension",
+"Mathematics",
+"Active Learning",
+"Writing",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Analyze data from research conducted to detect and measure physical phenomena.",
+"Report experimental results by writing papers for scientific journals or by presenting information at scientific conferences.",
+"Perform complex calculations as part of the analysis and evaluation of data, using computers.",
+"Describe and express observations and conclusions in mathematical terms.",
+"Collaborate with other scientists in the design, development, and testing of experimental, industrial, or medical equipment, instrumentation, and procedures.",
+"Observe the structure and properties of matter, and the transformation and propagation of energy, using equipment such as masers, lasers, and telescopes, to explore and identify the basic principles governing these phenomena."
+]
+},
+{
+"slug": "statistician",
+"title": "Statistician",
+"soc": "15-2041.00",
+"field": "Science",
+"summary": "Designs surveys and studies and works out what the results really mean.",
+"dayToDay": "Planning how data is collected, running analyses and explaining uncertainty clearly.",
+"entryRoutes": [
+"B.Sc. Statistics or Mathematics, usually followed by a master's degree"
+],
+"progression": [
+"Statistical assistant or analyst",
+"Statistician",
+"Senior statistician",
+"Adviser or professor"
+],
+"subjects": [
+"maths",
+"economics",
+"computer"
+],
+"strengths": [
+"analytical",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [
+"btech-artificial-intelligence-data-science"
+],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+},
+{
+"label": "UPSC",
+"url": "https://upsc.gov.in/"
+}
+],
+"riasec": {
+"R": 2.14,
+"I": 6.58,
+"A": 1.77,
+"S": 1.71,
+"E": 1.82,
+"C": 6.03
+},
+"onetTitle": "Statisticians",
+"onetSkills": [
+"Mathematics",
+"Reading Comprehension",
+"Critical Thinking",
+"Speaking",
+"Complex Problem Solving",
+"Active Listening",
+"Writing",
+"Active Learning"
+],
+"onetTasks": [
+"Analyze and interpret statistical data to identify significant differences in relationships among sources of information.",
+"Evaluate the statistical methods and procedures used to obtain data to ensure validity, applicability, efficiency, and accuracy.",
+"Report results of statistical analyses, including information in the form of graphs, charts, and tables.",
+"Determine whether statistical methods are appropriate, based on user needs or research questions of interest.",
+"Prepare data for processing by organizing information, checking for inaccuracies, and adjusting and weighting the raw data.",
+"Develop and test experimental designs, sampling techniques, and analytical methods."
+]
+},
+{
+"slug": "actuary",
+"title": "Actuary",
+"soc": "15-2011.00",
+"field": "Commerce",
+"summary": "Uses mathematics to measure financial risk for insurers and pension funds.",
+"dayToDay": "Building models, setting insurance prices and explaining risks to managers.",
+"entryRoutes": [
+"Any quantitative degree together with professional actuarial exams"
+],
+"progression": [
+"Actuarial trainee",
+"Analyst",
+"Associate",
+"Fellow or chief actuary"
+],
+"subjects": [
+"maths",
+"economics",
+"commerce"
+],
+"strengths": [
+"analytical",
+"detail"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [],
+"links": [
+{
+"label": "Institute of Actuaries of India",
+"url": "https://www.actuariesindia.org/"
+}
+],
+"riasec": {
+"R": 1.78,
+"I": 4.45,
+"A": 1.13,
+"S": 2.49,
+"E": 3.33,
+"C": 6.29
+},
+"onetTitle": "Actuaries",
+"onetSkills": [
+"Mathematics",
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening",
+"Writing",
+"Systems Evaluation"
+],
+"onetTasks": [
+"Analyze data to determine premium rates required and cash reserves and liabilities necessary to ensure payment of future benefits.",
+"Analyze statistical information to estimate mortality, accident, sickness, disability, and retirement rates.",
+"Design, review, and help administer insurance, annuity and pension plans, determining financial soundness and calculating premiums.",
+"Collaborate with programmers, underwriters, accounts, claims experts, and senior management to help companies develop plans for new lines of business or improvements to existing business.",
+"Provide advice to clients on a contract basis, working as a consultant.",
+"Determine, or help determine, company policy, and explain complex technical matters to company executives, government officials, shareholders, policyholders, or the public."
+]
+},
+{
+"slug": "agricultural-scientist",
+"title": "Agricultural scientist",
+"soc": "19-1013.00",
+"field": "Science",
+"summary": "Studies soil and plants to help farmers grow more with less water and fewer chemicals.",
+"dayToDay": "Field trials, soil and plant testing, analysing yields and advising farmers.",
+"entryRoutes": [
+"B.Sc. (Hons.) Agriculture followed by a master's degree",
+"Biology degree with plant science specialisation"
+],
+"progression": [
+"Agricultural officer or research fellow",
+"Scientist",
+"Senior scientist",
+"Research director"
+],
+"subjects": [
+"biology",
+"chemistry"
+],
+"strengths": [
+"analytical",
+"hands_on",
+"communication"
+],
+"prefs": {
+"people": 0,
+"outdoors": 2,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "Tamil Nadu Agricultural University",
+"url": "https://tnau.ac.in/"
+},
+{
+"label": "ICAR",
+"url": "https://icar.org.in/"
+}
+],
+"riasec": {
+"R": 6.43,
+"I": 6.71,
+"A": 2.11,
+"S": 1.67,
+"E": 1.71,
+"C": 3.41
+},
+"onetTitle": "Soil and Plant Scientists",
+"onetSkills": [
+"Speaking",
+"Science",
+"Reading Comprehension",
+"Critical Thinking",
+"Active Learning",
+"Writing",
+"Complex Problem Solving",
+"Active Listening"
+],
+"onetTasks": [
+"Communicate research or project results to other professionals or the public or teach related courses, seminars, or workshops.",
+"Develop methods of conserving or managing soil that can be applied by farmers or forestry companies.",
+"Provide information or recommendations to farmers or other landowners regarding ways in which they can best use land, promote plant growth, or avoid or correct problems such as erosion.",
+"Conduct experiments to develop new or improved varieties of field crops, focusing on characteristics such as yield, quality, disease resistance, nutritional value, or adaptation to specific soils or climates.",
+"Investigate soil problems or poor water quality to determine sources and effects.",
+"Investigate responses of soils to specific management practices to determine the use capabilities of soils and the effects of alternative practices on soil productivity."
+]
+},
+{
+"slug": "doctor",
+"title": "Doctor",
+"soc": "29-1215.00",
+"field": "Health",
+"summary": "Finds out what is making people ill, treats them, and helps them stay well.",
+"dayToDay": "Listening to and examining patients, ordering tests, treating, and working with nurses and specialists.",
+"entryRoutes": [
+"MBBS with admission through NEET UG",
+"Then a compulsory internship and registration with the medical council",
+"Postgraduate study to become a specialist"
+],
+"progression": [
+"House surgeon (intern)",
+"Medical officer",
+"Specialist after postgraduate study",
+"Senior consultant or professor"
+],
+"subjects": [
+"biology",
+"chemistry",
+"physics"
+],
+"strengths": [
+"empathy",
+"analytical",
+"communication"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "National Medical Commission",
+"url": "https://www.nmc.org.in/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 3.75,
+"I": 6.08,
+"A": 1.45,
+"S": 6.21,
+"E": 2.34,
+"C": 3.95
+},
+"onetTitle": "Family Medicine Physicians",
+"onetSkills": [
+"Critical Thinking",
+"Reading Comprehension",
+"Active Listening",
+"Writing",
+"Speaking",
+"Time Management",
+"Monitoring",
+"Judgment and Decision Making"
+],
+"onetTasks": [
+"Prescribe or administer treatment, therapy, medication, vaccination, and other specialized medical care to treat or prevent illness, disease, or injury.",
+"Order, perform, and interpret tests and analyze records, reports, and examination information to diagnose patients' condition.",
+"Collect, record, and maintain patient information, such as medical history, reports, or examination results.",
+"Monitor patients' conditions and progress and reevaluate treatments as necessary.",
+"Explain procedures and discuss test results or prescribed treatments with patients.",
+"Advise patients and community members concerning diet, activity, hygiene, and disease prevention."
+]
+},
+{
+"slug": "dentist",
+"title": "Dentist",
+"soc": "29-1021.00",
+"field": "Health",
+"summary": "Looks after teeth, gums and mouths, with careful work done by hand.",
+"dayToDay": "Examining patients, filling and removing teeth, planning treatment and teaching good care.",
+"entryRoutes": [
+"BDS with admission through NEET UG",
+"MDS for specialisation"
+],
+"progression": [
+"Associate dentist",
+"Independent practice",
+"Specialist",
+"Clinic owner or professor"
+],
+"subjects": [
+"biology",
+"chemistry",
+"physics"
+],
+"strengths": [
+"hands_on",
+"empathy",
+"detail"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [],
+"links": [
+{
+"label": "Dental Council of India",
+"url": "https://dciindia.gov.in/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 5.23,
+"I": 5.48,
+"A": 1.17,
+"S": 4.41,
+"E": 2.0,
+"C": 3.71
+},
+"onetTitle": "Dentists, General",
+"onetSkills": [
+"Judgment and Decision Making",
+"Critical Thinking",
+"Speaking",
+"Social Perceptiveness",
+"Service Orientation",
+"Reading Comprehension",
+"Monitoring",
+"Active Listening"
+],
+"onetTasks": [
+"Use masks, gloves, and safety glasses to protect patients and self from infectious diseases.",
+"Administer anesthetics to limit the amount of pain experienced by patients during procedures.",
+"Examine teeth, gums, and related tissues, using dental instruments, x-rays, or other diagnostic equipment, to evaluate dental health, diagnose diseases or abnormalities, and plan appropriate treatments.",
+"Formulate plan of treatment for patient's teeth and mouth tissue.",
+"Use dental air turbines, hand instruments, dental appliances, or surgical implements.",
+"Design, make, or fit prosthodontic appliances, such as space maintainers, bridges, or dentures, or write fabrication instructions or prescriptions for denturists or dental technicians."
+]
+},
+{
+"slug": "nurse",
+"title": "Registered nurse",
+"soc": "29-1141.00",
+"field": "Health",
+"summary": "Gives day-to-day care, notices changes early and supports patients and families.",
+"dayToDay": "Giving medicines, monitoring patients, recording care, comforting people and working in shifts.",
+"entryRoutes": [
+"B.Sc. Nursing",
+"General Nursing and Midwifery (GNM), then a post-basic degree"
+],
+"progression": [
+"Staff nurse",
+"Senior or specialist nurse",
+"Nursing superintendent",
+"Nurse educator"
+],
+"subjects": [
+"biology",
+"chemistry"
+],
+"strengths": [
+"empathy",
+"organising",
+"communication"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [],
+"links": [
+{
+"label": "Indian Nursing Council",
+"url": "https://www.indiannursingcouncil.org/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 3.46,
+"I": 4.71,
+"A": 1.34,
+"S": 5.57,
+"E": 2.38,
+"C": 4.75
+},
+"onetTitle": "Registered Nurses",
+"onetSkills": [
+"Social Perceptiveness",
+"Speaking",
+"Service Orientation",
+"Critical Thinking",
+"Coordination",
+"Active Listening",
+"Reading Comprehension",
+"Judgment and Decision Making"
+],
+"onetTasks": [
+"Record patients' medical information and vital signs.",
+"Administer medications to patients and monitor patients for reactions or side effects.",
+"Maintain accurate, detailed reports and records.",
+"Monitor, record, and report symptoms or changes in patients' conditions.",
+"Provide health care, first aid, immunizations, or assistance in convalescence or rehabilitation in locations such as schools, hospitals, or industry.",
+"Consult and coordinate with healthcare team members to assess, plan, implement, or evaluate patient care plans."
+]
+},
+{
+"slug": "pharmacist",
+"title": "Pharmacist",
+"soc": "29-1051.00",
+"field": "Health",
+"summary": "Makes sure people get the right medicine and understand how to use it safely.",
+"dayToDay": "Checking prescriptions, advising patients, managing stock, or testing and making medicines in industry.",
+"entryRoutes": [
+"B.Pharm. or Pharm.D.",
+"D.Pharm. followed by lateral entry to B.Pharm."
+],
+"progression": [
+"Pharmacist",
+"Senior or hospital pharmacist",
+"Quality or regulatory specialist",
+"Manager"
+],
+"subjects": [
+"chemistry",
+"biology"
+],
+"strengths": [
+"detail",
+"empathy",
+"organising"
+],
+"prefs": {
+"people": 1,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [
+"btech-pharmaceutical-technology"
+],
+"links": [
+{
+"label": "Pharmacy Council of India",
+"url": "https://www.pci.nic.in/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 2.82,
+"I": 5.67,
+"A": 1.48,
+"S": 4.88,
+"E": 2.62,
+"C": 4.56
+},
+"onetTitle": "Pharmacists",
+"onetSkills": [
+"Speaking",
+"Reading Comprehension",
+"Active Listening",
+"Writing",
+"Time Management",
+"Social Perceptiveness",
+"Service Orientation",
+"Monitoring"
+],
+"onetTasks": [
+"Review prescriptions to assure accuracy, to ascertain the needed ingredients, and to evaluate their suitability.",
+"Collaborate with other health care professionals to plan, monitor, review, or evaluate the quality or effectiveness of drugs or drug regimens, providing advice on drug applications or characteristics.",
+"Work in hospitals or clinics or for Health Management Organizations (HMOs), dispensing prescriptions, serving as a medical team consultant, or specializing in specific drug therapy areas, such as oncology or nuclear pharmacotherapy.",
+"Provide information and advice regarding drug interactions, side effects, dosage, and proper medication storage.",
+"Provide specialized services to help patients manage conditions, such as diabetes, asthma, smoking cessation, or high blood pressure.",
+"Analyze prescribing trends to monitor patient compliance and to prevent excessive usage or harmful interactions."
+]
+},
+{
+"slug": "physiotherapist",
+"title": "Physiotherapist",
+"soc": "29-1123.00",
+"field": "Health",
+"summary": "Helps people move again after injury, illness or surgery.",
+"dayToDay": "Assessing movement, guiding exercises, tracking progress and motivating patients.",
+"entryRoutes": [
+"Bachelor of Physiotherapy (BPT)",
+"Master's degree to specialise in sports, neurology or orthopaedics"
+],
+"progression": [
+"Junior physiotherapist",
+"Senior physiotherapist",
+"Specialist",
+"Clinic owner or lecturer"
+],
+"subjects": [
+"biology",
+"physics"
+],
+"strengths": [
+"empathy",
+"hands_on",
+"communication"
+],
+"prefs": {
+"people": 2,
+"outdoors": 0,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "National Commission for Allied and Healthcare Professions",
+"url": "https://ncahp.abdm.gov.in/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 4.33,
+"I": 4.87,
+"A": 2.17,
+"S": 5.91,
+"E": 2.49,
+"C": 3.07
+},
+"onetTitle": "Physical Therapists",
+"onetSkills": [
+"Speaking",
+"Social Perceptiveness",
+"Service Orientation",
+"Reading Comprehension",
+"Critical Thinking",
+"Active Listening",
+"Writing",
+"Monitoring"
+],
+"onetTasks": [
+"Plan, prepare, or carry out individually designed programs of physical treatment to maintain, improve, or restore physical functioning, alleviate pain, or prevent physical dysfunction in patients.",
+"Perform and document an initial exam, evaluating data to identify problems and determine a diagnosis prior to intervention.",
+"Record prognosis, treatment, response, and progress in patient's chart or enter information into computer.",
+"Instruct patient and family in treatment procedures to be continued at home.",
+"Evaluate effects of treatment at various stages and adjust treatments to achieve maximum benefit.",
+"Confer with the patient, medical practitioners, or appropriate others to plan, implement, or assess the intervention program."
+]
+},
+{
+"slug": "veterinarian",
+"title": "Veterinarian",
+"soc": "29-1131.00",
+"field": "Health",
+"summary": "Treats animals and protects public health, from pets to farm livestock.",
+"dayToDay": "Examining animals, vaccinating, operating and advising owners and farmers.",
+"entryRoutes": [
+"B.V.Sc. and A.H. degree at a recognised veterinary college"
+],
+"progression": [
+"Veterinary surgeon",
+"Specialist",
+"Government veterinary service",
+"Researcher or professor"
+],
+"subjects": [
+"biology",
+"chemistry"
+],
+"strengths": [
+"empathy",
+"hands_on",
+"analytical"
+],
+"prefs": {
+"people": 1,
+"outdoors": 1,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "Veterinary Council of India",
+"url": "https://vci.dahd.gov.in/"
+}
+],
+"riasec": {
+"R": 5.98,
+"I": 5.98,
+"A": 1.0,
+"S": 3.45,
+"E": 1.7,
+"C": 3.47
+},
+"onetTitle": "Veterinarians",
+"onetSkills": [
+"Reading Comprehension",
+"Active Listening",
+"Active Learning",
+"Speaking",
+"Science",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving"
+],
+"onetTasks": [
+"Treat sick or injured animals by prescribing medication, setting bones, dressing wounds, or performing surgery.",
+"Inoculate animals against various diseases, such as rabies or distemper.",
+"Examine animals to detect and determine the nature of diseases or injuries.",
+"Collect body tissue, feces, blood, urine, or other body fluids for examination and analysis.",
+"Operate diagnostic equipment, such as radiographic or ultrasound equipment, and interpret the resulting images.",
+"Educate the public about diseases that can be spread from animals to humans."
+]
+},
+{
+"slug": "psychologist",
+"title": "Clinical psychologist or counsellor",
+"soc": "19-3033.00",
+"field": "Health",
+"summary": "Helps people understand and manage thoughts, feelings and behaviour.",
+"dayToDay": "Talking with clients, using tests, planning therapy and keeping careful, private records.",
+"entryRoutes": [
+"Bachelor's in Psychology followed by a master's degree",
+"Recognised professional training for clinical practice"
+],
+"progression": [
+"Trainee",
+"Counsellor or psychologist",
+"Clinical specialist",
+"Senior practitioner or academic"
+],
+"subjects": [
+"biology",
+"english",
+"social"
+],
+"strengths": [
+"empathy",
+"communication",
+"analytical"
+],
+"prefs": {
+"people": 2,
+"outdoors": -2,
+"structure": -1
+},
+"courses": [],
+"links": [
+{
+"label": "Rehabilitation Council of India",
+"url": "https://rehabcouncil.nic.in/"
+},
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.05,
+"I": 5.58,
+"A": 3.06,
+"S": 6.57,
+"E": 2.65,
+"C": 3.49
+},
+"onetTitle": "Clinical and Counseling Psychologists",
+"onetSkills": [
+"Reading Comprehension",
+"Social Perceptiveness",
+"Writing",
+"Critical Thinking",
+"Active Listening",
+"Speaking",
+"Active Learning",
+"Service Orientation"
+],
+"onetTasks": [
+"Conduct assessments of patients' risk for harm to self or others.",
+"Document patient information including session notes, progress notes, recommendations, and treatment plans.",
+"Identify psychological, emotional, or behavioral issues and diagnose disorders, using information obtained from interviews, tests, records, or reference materials.",
+"Write reports on clients and maintain required paperwork.",
+"Counsel individuals, groups, or families to help them understand problems, deal with crisis situations, define goals, and develop realistic action plans.",
+"Interact with clients to assist them in gaining insight, defining goals, and planning action to achieve effective personal, social, educational, or vocational development and adjustment."
+]
+},
+{
+"slug": "lab-technologist",
+"title": "Medical laboratory technologist",
+"soc": "29-2011.00",
+"field": "Health",
+"summary": "Runs the tests that doctors rely on to make a diagnosis.",
+"dayToDay": "Preparing samples, operating analysers, checking quality and reporting results on time.",
+"entryRoutes": [
+"B.Sc. Medical Laboratory Technology",
+"Diploma in MLT with further study"
+],
+"progression": [
+"Technologist",
+"Senior technologist",
+"Laboratory supervisor",
+"Quality manager"
+],
+"subjects": [
+"biology",
+"chemistry"
+],
+"strengths": [
+"detail",
+"hands_on",
+"organising"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [
+"btech-biotechnology"
+],
+"links": [
+{
+"label": "National Commission for Allied and Healthcare Professions",
+"url": "https://ncahp.abdm.gov.in/"
+},
+{
+"label": "Tamil Nadu Dr. M.G.R. Medical University",
+"url": "https://www.tnmgrmu.ac.in/"
+}
+],
+"riasec": {
+"R": 5.81,
+"I": 6.15,
+"A": 1.13,
+"S": 2.77,
+"E": 1.51,
+"C": 4.99
+},
+"onetTitle": "Medical and Clinical Laboratory Technologists",
+"onetSkills": [
+"Science",
+"Critical Thinking",
+"Active Listening",
+"Reading Comprehension",
+"Quality Control Analysis",
+"Operations Monitoring",
+"Monitoring",
+"Time Management"
+],
+"onetTasks": [
+"Analyze samples of biological material for chemical content or reaction.",
+"Analyze laboratory findings to check the accuracy of the results.",
+"Conduct chemical analysis of body fluids, including blood, urine, or spinal fluid, to determine presence of normal or abnormal components.",
+"Enter data from analysis of medical tests or clinical results into computer for storage.",
+"Collect and study blood samples to determine the number of cells, their morphology, or their blood group, blood type, or compatibility for transfusion purposes, using microscopic techniques.",
+"Set up, clean, and maintain laboratory equipment."
+]
+},
+{
+"slug": "chartered-accountant",
+"title": "Chartered accountant",
+"soc": "13-2011.00",
+"field": "Commerce",
+"summary": "Checks and explains an organisation's money: accounts, audits and taxes.",
+"dayToDay": "Reviewing records, preparing accounts, advising on tax and meeting clients.",
+"entryRoutes": [
+"The Chartered Accountancy course: Foundation, Intermediate, practical training and Final",
+"Graduates may be able to enter directly at a later stage under ICAI rules"
+],
+"progression": [
+"Article trainee",
+"Qualified CA",
+"Manager",
+"Partner, finance head or own practice"
+],
+"subjects": [
+"commerce",
+"maths",
+"economics"
+],
+"strengths": [
+"detail",
+"analytical",
+"organising"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [
+"bba"
+],
+"links": [
+{
+"label": "Institute of Chartered Accountants of India",
+"url": "https://www.icai.org/"
+}
+],
+"riasec": {
+"R": 1.14,
+"I": 3.57,
+"A": 1.08,
+"S": 2.13,
+"E": 3.87,
+"C": 7.0
+},
+"onetTitle": "Accountants and Auditors",
+"onetSkills": [
+"Reading Comprehension",
+"Writing",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Complex Problem Solving",
+"Active Listening",
+"Speaking",
+"Mathematics"
+],
+"onetTasks": [
+"Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+"Process invoices for payment.",
+"Review accounts for discrepancies and reconcile differences.",
+"Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+"Prepare adjusting journal entries.",
+"Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions."
+]
+},
+{
+"slug": "financial-analyst",
+"title": "Financial analyst",
+"soc": "13-2051.00",
+"field": "Commerce",
+"summary": "Studies companies and markets to help people decide where to invest.",
+"dayToDay": "Reading company reports, building spreadsheets, following the news and presenting advice.",
+"entryRoutes": [
+"B.Com., BBA or Economics degree",
+"Engineering or mathematics degree followed by an MBA or finance qualification"
+],
+"progression": [
+"Analyst",
+"Senior analyst",
+"Portfolio or finance manager",
+"Chief financial officer"
+],
+"subjects": [
+"economics",
+"commerce",
+"maths"
+],
+"strengths": [
+"analytical",
+"communication",
+"detail"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": 1
+},
+"courses": [
+"bba",
+"btech-computer-science-business-systems"
+],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.0,
+"I": 5.06,
+"A": 1.78,
+"S": 2.25,
+"E": 5.09,
+"C": 5.54
+},
+"onetTitle": "Financial and Investment Analysts",
+"onetSkills": [],
+"onetTasks": []
+},
+{
+"slug": "bank-officer",
+"title": "Bank officer",
+"soc": "13-2072.00",
+"field": "Commerce",
+"summary": "Helps people and businesses save, borrow and manage money responsibly.",
+"dayToDay": "Meeting customers, checking loan applications, handling accounts and meeting branch targets.",
+"entryRoutes": [
+"Any degree, then bank recruitment examinations",
+"BBA or B.Com. for private banks"
+],
+"progression": [
+"Probationary or assistant officer",
+"Officer",
+"Branch manager",
+"Regional manager"
+],
+"subjects": [
+"commerce",
+"economics",
+"maths"
+],
+"strengths": [
+"communication",
+"organising",
+"detail"
+],
+"prefs": {
+"people": 2,
+"outdoors": -2,
+"structure": 2
+},
+"courses": [
+"bba"
+],
+"links": [
+{
+"label": "IBPS",
+"url": "https://ibps.in/"
+}
+],
+"riasec": {
+"R": 1.43,
+"I": 2.32,
+"A": 1.0,
+"S": 3.65,
+"E": 4.98,
+"C": 6.08
+},
+"onetTitle": "Loan Officers",
+"onetSkills": [
+"Speaking",
+"Active Listening",
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Critical Thinking",
+"Writing",
+"Social Perceptiveness",
+"Mathematics"
+],
+"onetTasks": [
+"Meet with applicants to obtain information for loan applications and to answer questions about the process.",
+"Analyze applicants' financial status, credit, and property evaluations to determine feasibility of granting loans.",
+"Approve loans within specified limits, and refer loan applications outside those limits to management for approval.",
+"Explain to customers the different types of loans and credit options that are available, as well as the terms of those services.",
+"Submit applications to credit analysts for verification and recommendation.",
+"Review loan agreements to ensure that they are complete and accurate according to policy."
+]
+},
+{
+"slug": "lawyer",
+"title": "Lawyer",
+"soc": "23-1011.00",
+"field": "Law and public service",
+"summary": "Advises people on the law and speaks for them in court or in negotiations.",
+"dayToDay": "Reading cases, drafting documents, meeting clients and arguing in court.",
+"entryRoutes": [
+"Five-year integrated law degree after Class 12, through CLAT or a state admission process",
+"Three-year LLB after any degree",
+"Enrolment with a State Bar Council and the Bar examination"
+],
+"progression": [
+"Junior advocate or associate",
+"Independent practice or senior associate",
+"Partner or senior advocate",
+"Judicial service through examinations"
+],
+"subjects": [
+"english",
+"social",
+"economics"
+],
+"strengths": [
+"communication",
+"analytical",
+"leadership"
+],
+"prefs": {
+"people": 1,
+"outdoors": -2,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "Bar Council of India",
+"url": "https://www.barcouncilofindia.org/"
+},
+{
+"label": "Consortium of NLUs",
+"url": "https://consortiumofnlus.ac.in/"
+},
+{
+"label": "Tamil Nadu Dr. Ambedkar Law University",
+"url": "https://tndalu.ac.in/"
+}
+],
+"riasec": {
+"R": 1.12,
+"I": 4.38,
+"A": 2.4,
+"S": 3.48,
+"E": 5.51,
+"C": 4.59
+},
+"onetTitle": "Lawyers",
+"onetSkills": [
+"Speaking",
+"Reading Comprehension",
+"Critical Thinking",
+"Active Listening",
+"Writing",
+"Judgment and Decision Making",
+"Complex Problem Solving",
+"Persuasion"
+],
+"onetTasks": [
+"Interpret laws, rulings and regulations for individuals and businesses.",
+"Analyze the probable outcomes of cases, using knowledge of legal precedents.",
+"Gather evidence to formulate defense or to initiate legal actions by such means as interviewing clients and witnesses to ascertain the facts of a case.",
+"Represent clients in court or before government agencies.",
+"Evaluate findings and develop strategies and arguments in preparation for presentation of cases.",
+"Advise clients concerning business transactions, claim liability, advisability of prosecuting or defending lawsuits, or legal rights and obligations."
+]
+},
+{
+"slug": "civil-servant",
+"title": "Civil servant",
+"soc": "11-3012.00",
+"field": "Law and public service",
+"summary": "Puts government policy into practice and runs public services for a district or department.",
+"dayToDay": "Meeting the public, taking decisions, coordinating departments and checking progress in the field.",
+"entryRoutes": [
+"Any recognised degree, then the UPSC Civil Services Examination",
+"TNPSC examinations for state services"
+],
+"progression": [
+"Probationer",
+"Sub-divisional or department officer",
+"District or department head",
+"Secretary to government"
+],
+"subjects": [
+"social",
+"economics",
+"english"
+],
+"strengths": [
+"leadership",
+"organising",
+"communication"
+],
+"prefs": {
+"people": 2,
+"outdoors": 1,
+"structure": 1
+},
+"courses": [],
+"links": [
+{
+"label": "UPSC",
+"url": "https://upsc.gov.in/"
+},
+{
+"label": "TNPSC",
+"url": "https://www.tnpsc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.42,
+"I": 2.12,
+"A": 1.11,
+"S": 3.74,
+"E": 6.47,
+"C": 6.27
+},
+"onetTitle": "Administrative Services Managers",
+"onetSkills": [
+"Time Management",
+"Reading Comprehension",
+"Active Listening",
+"Speaking",
+"Writing",
+"Critical Thinking",
+"Coordination",
+"Negotiation"
+],
+"onetTasks": [
+"Prepare and review operational reports and schedules to ensure accuracy and efficiency.",
+"Set goals and deadlines for the department.",
+"Acquire, distribute and store supplies.",
+"Analyze internal processes and recommend and implement procedural or policy changes to improve operations, such as supply changes or the disposal of records.",
+"Conduct classes to teach procedures to staff."
+]
+},
+{
+"slug": "police-officer",
+"title": "Police officer",
+"soc": "33-3051.00",
+"field": "Law and public service",
+"summary": "Keeps communities safe, prevents crime and helps people in trouble.",
+"dayToDay": "Patrolling, answering calls, investigating, writing reports and working with the community.",
+"entryRoutes": [
+"State police recruitment examinations",
+"UPSC Civil Services Examination for the Indian Police Service",
+"Physical fitness standards apply"
+],
+"progression": [
+"Constable or sub-inspector",
+"Inspector",
+"Deputy superintendent",
+"Senior officer"
+],
+"subjects": [
+"social",
+"english"
+],
+"strengths": [
+"leadership",
+"communication",
+"hands_on"
+],
+"prefs": {
+"people": 2,
+"outdoors": 2,
+"structure": 1
+},
+"courses": [],
+"links": [
+{
+"label": "TNPSC",
+"url": "https://www.tnpsc.gov.in/"
+},
+{
+"label": "UPSC",
+"url": "https://upsc.gov.in/"
+}
+],
+"riasec": {
+"R": 5.36,
+"I": 2.76,
+"A": 1.07,
+"S": 3.45,
+"E": 4.08,
+"C": 4.35
+},
+"onetTitle": "Police and Sheriff's Patrol Officers",
+"onetSkills": [
+"Active Listening",
+"Social Perceptiveness",
+"Speaking",
+"Critical Thinking",
+"Active Learning",
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Service Orientation"
+],
+"onetTasks": [
+"Provide for public safety by maintaining order, responding to emergencies, protecting people and property, enforcing motor vehicle and criminal laws, and promoting good community relations.",
+"Identify, pursue, and arrest suspects and perpetrators of criminal acts.",
+"Verify that the proper legal charges have been made against law offenders.",
+"Render aid to accident survivors and other persons requiring first aid for physical injuries.",
+"Record facts to prepare reports that document incidents and activities.",
+"Review facts of incidents to determine if criminal act or statute violations were involved."
+]
+},
+{
+"slug": "human-resources-manager",
+"title": "Human resources specialist",
+"soc": "13-1071.00",
+"field": "Commerce",
+"summary": "Finds the right people for an organisation and helps them do well there.",
+"dayToDay": "Interviewing, planning training, settling problems and keeping employment records.",
+"entryRoutes": [
+"BBA or any degree",
+"MBA or master's degree in human resources or social work"
+],
+"progression": [
+"HR executive",
+"HR generalist",
+"HR manager",
+"HR director"
+],
+"subjects": [
+"english",
+"social",
+"commerce"
+],
+"strengths": [
+"communication",
+"empathy",
+"organising"
+],
+"prefs": {
+"people": 2,
+"outdoors": -2,
+"structure": 1
+},
+"courses": [
+"bba"
+],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.03,
+"I": 2.52,
+"A": 1.35,
+"S": 3.78,
+"E": 5.67,
+"C": 5.52
+},
+"onetTitle": "Human Resources Specialists",
+"onetSkills": [
+"Speaking",
+"Reading Comprehension",
+"Active Listening",
+"Writing",
+"Critical Thinking",
+"Social Perceptiveness",
+"Service Orientation",
+"Judgment and Decision Making"
+],
+"onetTasks": [
+"Interpret and explain human resources policies, procedures, laws, standards, or regulations.",
+"Hire employees and process hiring-related paperwork.",
+"Maintain current knowledge of Equal Employment Opportunity (EEO) and affirmative action guidelines and laws, such as the Americans with Disabilities Act (ADA).",
+"Prepare or maintain employment records related to events, such as hiring, termination, leaves, transfers, or promotions, using human resources management system software.",
+"Address employee relations issues, such as harassment allegations, work complaints, or other employee concerns.",
+"Review employment applications and job orders to match applicants with job requirements."
+]
+},
+{
+"slug": "marketing-manager",
+"title": "Marketing manager",
+"soc": "11-2021.00",
+"field": "Commerce",
+"summary": "Works out what people need and how to tell them about it honestly and well.",
+"dayToDay": "Studying customers, planning campaigns, working with designers and measuring results.",
+"entryRoutes": [
+"BBA, media or any degree",
+"MBA in marketing"
+],
+"progression": [
+"Marketing executive",
+"Brand or digital specialist",
+"Marketing manager",
+"Marketing director"
+],
+"subjects": [
+"english",
+"economics",
+"commerce",
+"arts"
+],
+"strengths": [
+"creative",
+"communication",
+"leadership"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": -1
+},
+"courses": [
+"bba"
+],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.0,
+"I": 2.9,
+"A": 2.45,
+"S": 2.82,
+"E": 7.0,
+"C": 4.7
+},
+"onetTitle": "Marketing Managers",
+"onetSkills": [
+"Active Listening",
+"Speaking",
+"Systems Evaluation",
+"Reading Comprehension",
+"Persuasion",
+"Monitoring",
+"Judgment and Decision Making",
+"Critical Thinking"
+],
+"onetTasks": [
+"Formulate, direct, or coordinate marketing activities or policies to promote products or services, working with advertising or promotion managers.",
+"Use sales forecasting or strategic planning to ensure the sale and profitability of products, lines, or services, analyzing business developments and monitoring market trends.",
+"Identify, develop, or evaluate marketing strategy, based on knowledge of establishment objectives, market characteristics, and cost and markup factors.",
+"Direct the hiring, training, or performance evaluations of marketing or sales staff and oversee their daily activities.",
+"Evaluate the financial aspects of product development, such as budgets, expenditures, research and development appropriations, or return-on-investment and profit-loss projections.",
+"Develop pricing strategies, balancing firm objectives and customer satisfaction."
+]
+},
+{
+"slug": "entrepreneur",
+"title": "Entrepreneur or business manager",
+"soc": "11-1021.00",
+"field": "Commerce",
+"summary": "Starts or runs a business: spotting a need, building a team and managing risk.",
+"dayToDay": "Meeting customers, planning money, solving problems and making decisions with incomplete information.",
+"entryRoutes": [
+"No single qualification is required",
+"A degree in the field of the business helps",
+"BBA or MBA for management skills"
+],
+"progression": [
+"First venture or management trainee",
+"Growing a team",
+"Running an established business",
+"Investor or mentor"
+],
+"subjects": [
+"commerce",
+"economics",
+"english"
+],
+"strengths": [
+"leadership",
+"communication",
+"organising"
+],
+"prefs": {
+"people": 2,
+"outdoors": 0,
+"structure": -1
+},
+"courses": [
+"bba",
+"btech-computer-science-business-systems",
+"be-industrial-engineering-management"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+}
+],
+"riasec": {
+"R": 2.2,
+"I": 2.37,
+"A": 1.29,
+"S": 3.38,
+"E": 7.0,
+"C": 5.34
+},
+"onetTitle": "General and Operations Managers",
+"onetSkills": [
+"Speaking",
+"Reading Comprehension",
+"Monitoring",
+"Active Listening",
+"Critical Thinking",
+"Coordination",
+"Social Perceptiveness",
+"Management of Personnel Resources"
+],
+"onetTasks": [
+"Review financial statements, sales or activity reports, or other performance data to measure productivity or goal achievement or to identify areas needing cost reduction or program improvement.",
+"Direct and coordinate activities of businesses or departments concerned with the production, pricing, sales, or distribution of products.",
+"Direct administrative activities directly related to making products or providing services.",
+"Prepare staff work schedules and assign specific duties.",
+"Direct or coordinate financial or budget activities to fund operations, maximize investments, or increase efficiency.",
+"Plan or direct activities, such as sales promotions, that require coordination with other department managers."
+]
+},
+{
+"slug": "logistics-manager",
+"title": "Logistics and supply chain analyst",
+"soc": "13-1081.00",
+"field": "Commerce",
+"summary": "Gets goods to the right place, on time, at a sensible cost.",
+"dayToDay": "Tracking shipments, planning routes and stock, solving delays and talking to suppliers.",
+"entryRoutes": [
+"BBA (logistics) or any degree",
+"Industrial engineering degree",
+"MBA in supply chain"
+],
+"progression": [
+"Executive",
+"Analyst",
+"Manager",
+"Head of supply chain"
+],
+"subjects": [
+"maths",
+"economics",
+"commerce"
+],
+"strengths": [
+"organising",
+"analytical",
+"communication"
+],
+"prefs": {
+"people": 1,
+"outdoors": 0,
+"structure": 2
+},
+"courses": [
+"be-industrial-engineering-management",
+"bba"
+],
+"links": [
+{
+"label": "AICTE",
+"url": "https://www.aicte.gov.in/"
+}
+],
+"riasec": {
+"R": 2.35,
+"I": 3.81,
+"A": 1.1,
+"S": 2.33,
+"E": 5.02,
+"C": 5.44
+},
+"onetTitle": "Logisticians",
+"onetSkills": [
+"Critical Thinking",
+"Speaking",
+"Reading Comprehension",
+"Monitoring",
+"Coordination",
+"Active Listening",
+"Complex Problem Solving",
+"Social Perceptiveness"
+],
+"onetTasks": [
+"Maintain and develop positive business relationships with a customer's key personnel involved in, or directly relevant to, a logistics activity.",
+"Develop an understanding of customers' needs and take actions to ensure that such needs are met.",
+"Manage subcontractor activities, reviewing proposals, developing performance specifications, and serving as liaisons between subcontractors and organizations.",
+"Develop proposals that include documentation for estimates.",
+"Review logistics performance with customers against targets, benchmarks, and service agreements.",
+"Direct availability and allocation of materials, supplies, and finished products."
+]
+},
+{
+"slug": "architect",
+"title": "Architect",
+"soc": "17-1011.00",
+"field": "Design",
+"summary": "Designs buildings that are safe, useful, comfortable and good to look at.",
+"dayToDay": "Meeting clients, sketching, making models and drawings, and visiting construction sites.",
+"entryRoutes": [
+"Five-year B.Arch. with an aptitude test such as NATA",
+"Registration with the Council of Architecture"
+],
+"progression": [
+"Junior architect",
+"Project architect",
+"Senior architect",
+"Principal or own practice"
+],
+"subjects": [
+"arts",
+"maths",
+"physics"
+],
+"strengths": [
+"creative",
+"hands_on",
+"communication"
+],
+"prefs": {
+"people": 1,
+"outdoors": 1,
+"structure": -1
+},
+"courses": [
+"barch"
+],
+"links": [
+{
+"label": "Council of Architecture",
+"url": "https://www.coa.gov.in/"
+}
+],
+"riasec": {
+"R": 4.92,
+"I": 3.88,
+"A": 4.13,
+"S": 2.53,
+"E": 3.65,
+"C": 4.44
+},
+"onetTitle": "Architects, Except Landscape and Naval",
+"onetSkills": [
+"Critical Thinking",
+"Operations Analysis",
+"Speaking",
+"Reading Comprehension",
+"Complex Problem Solving",
+"Writing",
+"Monitoring",
+"Judgment and Decision Making"
+],
+"onetTasks": [
+"Prepare scale drawings or architectural designs, using computer-aided design or other tools.",
+"Plan or design structures such as residences, office buildings, theatres, factories, or other structural properties in accordance with environmental, safety, or other regulations.",
+"Meet with clients to review or discuss architectural drawings.",
+"Prepare contract documents for building contractors.",
+"Develop final construction plans that include aesthetic representations of the structure or details for its construction.",
+"Conduct periodic on-site observations of construction work to monitor compliance with plans."
+]
+},
+{
+"slug": "interior-designer",
+"title": "Interior designer",
+"soc": "27-1025.00",
+"field": "Design",
+"summary": "Plans indoor spaces so they work well and suit the people who use them.",
+"dayToDay": "Understanding the client, planning layouts, choosing materials and coordinating workers.",
+"entryRoutes": [
+"B.Des. in Interior Design",
+"B.Arch. or a diploma in interior design"
+],
+"progression": [
+"Assistant designer",
+"Designer",
+"Senior designer",
+"Studio owner"
+],
+"subjects": [
+"arts",
+"maths"
+],
+"strengths": [
+"creative",
+"communication",
+"organising"
+],
+"prefs": {
+"people": 2,
+"outdoors": 0,
+"structure": -1
+},
+"courses": [
+"bdes",
+"barch"
+],
+"links": [
+{
+"label": "National Institute of Design",
+"url": "https://www.nid.edu/"
+}
+],
+"riasec": {
+"R": 4.12,
+"I": 3.07,
+"A": 5.56,
+"S": 2.68,
+"E": 3.7,
+"C": 3.82
+},
+"onetTitle": "Interior Designers",
+"onetSkills": [
+"Speaking",
+"Reading Comprehension",
+"Critical Thinking",
+"Active Listening",
+"Social Perceptiveness",
+"Service Orientation",
+"Coordination",
+"Writing"
+],
+"onetTasks": [
+"Design plans to be safe and to be compliant with the American Disabilities Act (ADA).",
+"Use computer-aided drafting (CAD) and related software to produce construction documents.",
+"Research health and safety code requirements to inform design.",
+"Confer with client to determine factors affecting planning of interior environments, such as budget, architectural preferences, purpose, and function.",
+"Advise client on interior design factors, such as space planning, layout and use of furnishings or equipment, and color coordination.",
+"Coordinate with other professionals, such as contractors, architects, engineers, and plumbers, to ensure job success."
+]
+},
+{
+"slug": "graphic-designer",
+"title": "Graphic designer",
+"soc": "27-1024.00",
+"field": "Design",
+"summary": "Uses images, type and colour to explain, persuade and delight.",
+"dayToDay": "Discussing ideas, sketching, producing artwork on screen and revising after feedback.",
+"entryRoutes": [
+"B.Des. or Bachelor of Fine Arts",
+"A strong portfolio with a shorter course"
+],
+"progression": [
+"Junior designer",
+"Designer",
+"Art director",
+"Creative director"
+],
+"subjects": [
+"arts",
+"english",
+"computer"
+],
+"strengths": [
+"creative",
+"communication",
+"detail"
+],
+"prefs": {
+"people": 0,
+"outdoors": -2,
+"structure": -1
+},
+"courses": [
+"bdes"
+],
+"links": [
+{
+"label": "National Institute of Design",
+"url": "https://www.nid.edu/"
+}
+],
+"riasec": {
+"R": 3.38,
+"I": 2.86,
+"A": 7.0,
+"S": 2.16,
+"E": 3.43,
+"C": 3.92
+},
+"onetTitle": "Graphic Designers",
+"onetSkills": [
+"Active Listening",
+"Speaking",
+"Writing",
+"Critical Thinking",
+"Active Learning",
+"Time Management",
+"Social Perceptiveness",
+"Reading Comprehension"
+],
+"onetTasks": [
+"Key information into computer equipment to create layouts for client or supervisor.",
+"Review final layouts and suggest improvements, as needed.",
+"Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+"Develop graphics and layouts for product illustrations, company logos, and Web sites.",
+"Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts.",
+"Use computer software to generate new images."
+]
+},
+{
+"slug": "animator",
+"title": "Animator and visual effects artist",
+"soc": "27-1014.00",
+"field": "Design",
+"summary": "Makes drawings, characters and effects move for films, games and advertising.",
+"dayToDay": "Creating storyboards, animating scenes, adding effects and working to directors' notes.",
+"entryRoutes": [
+"Degree or diploma in animation or visual effects",
+"B.Des. or fine arts with an animation portfolio"
+],
+"progression": [
+"Junior animator",
+"Animator",
+"Lead animator",
+"Animation director"
+],
+"subjects": [
+"arts",
+"computer"
+],
+"strengths": [
+"creative",
+"detail",
+"hands_on"
+],
+"prefs": {
+"people": -1,
+"outdoors": -2,
+"structure": -1
+},
+"courses": [
+"bdes"
+],
+"links": [
+{
+"label": "National Institute of Design",
+"url": "https://www.nid.edu/"
+},
+{
+"label": "FTII",
+"url": "https://www.ftii.ac.in/"
+}
+],
+"riasec": {
+"R": 3.71,
+"I": 2.77,
+"A": 7.0,
+"S": 2.18,
+"E": 2.62,
+"C": 3.13
+},
+"onetTitle": "Special Effects Artists and Animators",
+"onetSkills": [
+"Active Listening",
+"Reading Comprehension",
+"Critical Thinking",
+"Speaking",
+"Writing",
+"Judgment and Decision Making",
+"Active Learning",
+"Time Management"
+],
+"onetTasks": [
+"Design complex graphics and animation, using independent judgment, creativity, and computer equipment.",
+"Create basic designs, drawings, and illustrations for product labels, cartons, direct mail, or television.",
+"Participate in design and production of multimedia campaigns, handling budgeting and scheduling, and assisting with such responsibilities as production coordination, background design, and progress tracking.",
+"Create two-dimensional and three-dimensional images depicting objects in motion or illustrating a process, using computer animation or modeling programs.",
+"Make objects or characters appear lifelike by manipulating light, color, texture, shadow, and transparency, or manipulating static images to give the illusion of motion.",
+"Apply story development, directing, cinematography, and editing to animation to create storyboards that show the flow of the animation and map out key scenes and characters."
+]
+},
+{
+"slug": "fashion-designer",
+"title": "Fashion designer",
+"soc": "27-1022.00",
+"field": "Design",
+"summary": "Creates clothes and accessories, from first sketch to finished garment.",
+"dayToDay": "Researching trends, sketching, choosing fabric, fitting samples and working with makers.",
+"entryRoutes": [
+"B.Des. Fashion Design or B.Tech. Fashion Technology",
+"NIFT entrance examination"
+],
+"progression": [
+"Assistant designer",
+"Designer",
+"Senior designer",
+"Label owner or creative head"
+],
+"subjects": [
+"arts",
+"commerce"
+],
+"strengths": [
+"creative",
+"hands_on",
+"communication"
+],
+"prefs": {
+"people": 1,
+"outdoors": -1,
+"structure": -1
+},
+"courses": [
+"btech-fashion-technology",
+"bdes",
+"btech-textile-technology"
+],
+"links": [
+{
+"label": "NIFT",
+"url": "https://www.nift.ac.in/"
+}
+],
+"riasec": {
+"R": 4.34,
+"I": 2.17,
+"A": 7.0,
+"S": 2.35,
+"E": 3.96,
+"C": 2.94
+},
+"onetTitle": "Fashion Designers",
+"onetSkills": [
+"Speaking",
+"Critical Thinking",
+"Active Listening",
+"Time Management",
+"Social Perceptiveness",
+"Judgment and Decision Making",
+"Coordination",
+"Active Learning"
+],
+"onetTasks": [
+"Sketch rough and detailed drawings of apparel or accessories, and write specifications such as color schemes, construction, material types, and accessory requirements.",
+"Examine sample garments on and off models, modifying designs to achieve desired effects.",
+"Confer with sales and management executives or with clients to discuss design ideas.",
+"Select materials and production techniques to be used for products.",
+"Provide sample garments to agents and sales representatives, and arrange for showings of sample garments at sales meetings or fashion shows.",
+"Direct and coordinate workers involved in drawing and cutting patterns and constructing samples or finished garments."
+]
+},
+{
+"slug": "journalist",
+"title": "Journalist",
+"soc": "27-3023.00",
+"field": "Media and education",
+"summary": "Finds out what is happening, checks it, and tells people clearly.",
+"dayToDay": "Interviewing, checking facts, writing or recording stories and meeting deadlines.",
+"entryRoutes": [
+"Degree in journalism, mass communication or any subject",
+"Internships and published work matter a great deal"
+],
+"progression": [
+"Trainee reporter",
+"Reporter or sub-editor",
+"Senior correspondent",
+"Editor"
+],
+"subjects": [
+"english",
+"tamil",
+"social"
+],
+"strengths": [
+"communication",
+"creative",
+"analytical"
+],
+"prefs": {
+"people": 2,
+"outdoors": 1,
+"structure": -1
+},
+"courses": [],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.47,
+"I": 4.16,
+"A": 5.09,
+"S": 2.8,
+"E": 3.95,
+"C": 3.64
+},
+"onetTitle": "News Analysts, Reporters, and Journalists",
+"onetSkills": [
+"Active Listening",
+"Reading Comprehension",
+"Speaking",
+"Critical Thinking",
+"Writing",
+"Social Perceptiveness",
+"Active Learning",
+"Time Management"
+],
+"onetTasks": [
+"Report news stories for publication or broadcast, describing the background and details of events.",
+"Gather information and develop perspectives about news subjects through research, interviews, observation, and experience.",
+"Research a story's background information to provide complete and accurate information.",
+"Arrange interviews with people who can provide information about a story.",
+"Establish and maintain relationships with individuals who are credible sources of information.",
+"Investigate breaking news developments, such as disasters, crimes, or human-interest stories."
+]
+},
+{
+"slug": "teacher",
+"title": "School teacher",
+"soc": "25-2031.00",
+"field": "Media and education",
+"summary": "Helps young people understand a subject and grow in confidence.",
+"dayToDay": "Planning and teaching lessons, marking work, supporting students and talking with parents.",
+"entryRoutes": [
+"A degree in the subject followed by B.Ed.",
+"Integrated teacher education programmes",
+"Teacher eligibility tests for many schools"
+],
+"progression": [
+"Teacher",
+"Senior teacher",
+"Head of department",
+"Head teacher or education officer"
+],
+"subjects": [
+"english",
+"tamil",
+"social",
+"maths",
+"biology"
+],
+"strengths": [
+"communication",
+"empathy",
+"organising"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [],
+"links": [
+{
+"label": "NCTE",
+"url": "https://ncte.gov.in/"
+},
+{
+"label": "Tamil Nadu Teachers Education University",
+"url": "https://www.tnteu.ac.in/"
+}
+],
+"riasec": {
+"R": 2.73,
+"I": 3.19,
+"A": 3.77,
+"S": 7.0,
+"E": 2.9,
+"C": 3.61
+},
+"onetTitle": "Secondary School Teachers, Except Special and Career/Technical Education",
+"onetSkills": [
+"Instructing",
+"Speaking",
+"Reading Comprehension",
+"Learning Strategies",
+"Active Listening",
+"Social Perceptiveness",
+"Monitoring",
+"Critical Thinking"
+],
+"onetTasks": [
+"Prepare students for later grades by encouraging them to explore learning opportunities and to persevere with challenging tasks.",
+"Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies.",
+"Establish and enforce rules for behavior and procedures for maintaining order among students.",
+"Prepare materials and classrooms for class activities.",
+"Adapt teaching methods and instructional materials to meet students' varying needs and interests.",
+"Prepare, administer, and grade tests and assignments to evaluate students' progress."
+]
+},
+{
+"slug": "social-worker",
+"title": "Social worker",
+"soc": "21-1021.00",
+"field": "Media and education",
+"summary": "Stands beside children and families in difficulty and connects them to help.",
+"dayToDay": "Visiting families, listening, arranging services, keeping records and speaking up for people.",
+"entryRoutes": [
+"Bachelor of Social Work or any degree",
+"Master of Social Work for professional positions"
+],
+"progression": [
+"Case worker",
+"Senior social worker",
+"Programme manager",
+"Director of an organisation"
+],
+"subjects": [
+"social",
+"english",
+"tamil"
+],
+"strengths": [
+"empathy",
+"communication",
+"organising"
+],
+"prefs": {
+"people": 2,
+"outdoors": 1,
+"structure": -1
+},
+"courses": [],
+"links": [
+{
+"label": "UGC",
+"url": "https://www.ugc.gov.in/"
+}
+],
+"riasec": {
+"R": 1.7,
+"I": 3.32,
+"A": 2.9,
+"S": 6.85,
+"E": 2.94,
+"C": 3.57
+},
+"onetTitle": "Child, Family, and School Social Workers",
+"onetSkills": [
+"Active Listening",
+"Speaking",
+"Social Perceptiveness",
+"Critical Thinking",
+"Service Orientation",
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Monitoring"
+],
+"onetTasks": [
+"Maintain case history records and prepare reports.",
+"Interview clients individually, in families, or in groups, assessing their situations, capabilities, and problems to determine what services are required to meet their needs.",
+"Serve as liaisons between students, homes, schools, family services, child guidance clinics, courts, protective services, doctors, and other contacts to help children who face problems, such as disabilities, abuse, or poverty.",
+"Develop and review service plans in consultation with clients and perform follow-ups assessing the quantity and quality of services provided.",
+"Address legal issues, such as child abuse and discipline, assisting with hearings and providing testimony to inform custody arrangements.",
+"Counsel parents with child rearing problems, interviewing the child and family to determine whether further action is required."
+]
+},
+{
+"slug": "hotel-manager",
+"title": "Hotel manager",
+"soc": "11-9081.00",
+"field": "Hospitality and sport",
+"summary": "Runs hotels and restaurants so that guests feel looked after and staff work well together.",
+"dayToDay": "Planning staff, handling guests, checking standards and controlling costs.",
+"entryRoutes": [
+"Degree in hotel management and catering technology",
+"NCHMCT-affiliated institutes admit through a national examination"
+],
+"progression": [
+"Trainee",
+"Supervisor",
+"Department manager",
+"General manager"
+],
+"subjects": [
+"english",
+"commerce"
+],
+"strengths": [
+"communication",
+"organising",
+"leadership"
+],
+"prefs": {
+"people": 2,
+"outdoors": -1,
+"structure": 1
+},
+"courses": [
+"bba"
+],
+"links": [
+{
+"label": "NCHMCT",
+"url": "https://nchm.gov.in/"
+}
+],
+"riasec": {
+"R": 2.69,
+"I": 1.1,
+"A": 1.43,
+"S": 4.31,
+"E": 6.21,
+"C": 5.22
+},
+"onetTitle": "Lodging Managers",
+"onetSkills": [
+"Service Orientation",
+"Active Listening",
+"Speaking",
+"Social Perceptiveness",
+"Management of Personnel Resources",
+"Writing",
+"Reading Comprehension",
+"Negotiation"
+],
+"onetTasks": [
+"Answer inquiries pertaining to hotel policies and services, and resolve occupants' complaints.",
+"Participate in financial activities, such as the setting of room rates, the establishment of budgets, and the allocation of funds to departments.",
+"Confer and cooperate with other managers to ensure coordination of hotel activities.",
+"Greet and register guests.",
+"Monitor the revenue activity of the hotel or facility.",
+"Manage and maintain temporary or permanent lodging facilities."
+]
+},
+{
+"slug": "chef",
+"title": "Chef",
+"soc": "35-1011.00",
+"field": "Hospitality and sport",
+"summary": "Creates menus and leads a kitchen that serves good, safe food at speed.",
+"dayToDay": "Preparing and tasting food, training cooks, ordering stock and keeping hygiene standards.",
+"entryRoutes": [
+"Degree or diploma in culinary arts or hotel management",
+"Working up from kitchen training positions"
+],
+"progression": [
+"Commis chef",
+"Chef de partie",
+"Sous chef",
+"Head chef or restaurant owner"
+],
+"subjects": [
+"chemistry",
+"arts"
+],
+"strengths": [
+"creative",
+"hands_on",
+"organising"
+],
+"prefs": {
+"people": 1,
+"outdoors": -1,
+"structure": 0
+},
+"courses": [
+"btech-food-technology"
+],
+"links": [
+{
+"label": "NCHMCT",
+"url": "https://nchm.gov.in/"
+}
+],
+"riasec": {
+"R": 4.84,
+"I": 1.68,
+"A": 2.72,
+"S": 2.95,
+"E": 5.13,
+"C": 4.35
+},
+"onetTitle": "Chefs and Head Cooks",
+"onetSkills": [
+"Coordination",
+"Monitoring",
+"Time Management",
+"Speaking",
+"Social Perceptiveness",
+"Management of Personnel Resources",
+"Service Orientation",
+"Critical Thinking"
+],
+"onetTasks": [
+"Monitor sanitation practices to ensure that employees follow standards and regulations.",
+"Instruct cooks or other workers in the preparation, cooking, garnishing, or presentation of food.",
+"Supervise or coordinate activities of cooks or workers engaged in food preparation.",
+"Order or requisition food or other supplies needed to ensure efficient operation.",
+"Inspect supplies, equipment, or work areas to ensure conformance to established standards.",
+"Check the quantity and quality of received products."
+]
+},
+{
+"slug": "pilot",
+"title": "Commercial pilot",
+"soc": "53-2011.00",
+"field": "Transport and defence",
+"summary": "Flies aircraft safely, following strict procedures in every kind of weather.",
+"dayToDay": "Planning flights, checking the aircraft, flying, talking to controllers and keeping records.",
+"entryRoutes": [
+"Class 12 with Physics and Mathematics, then DGCA-approved flight training for a Commercial Pilot Licence",
+"Air Force entry through defence examinations"
+],
+"progression": [
+"Trainee pilot",
+"First officer",
+"Captain",
+"Instructor or fleet manager"
+],
+"subjects": [
+"physics",
+"maths",
+"english"
+],
+"strengths": [
+"hands_on",
+"organising",
+"detail"
+],
+"prefs": {
+"people": 0,
+"outdoors": 1,
+"structure": 2
+},
+"courses": [
+"be-aeronautical-engineering"
+],
+"links": [
+{
+"label": "DGCA",
+"url": "https://www.dgca.gov.in/"
+}
+],
+"riasec": {
+"R": 4.74,
+"I": 3.15,
+"A": 1.44,
+"S": 2.5,
+"E": 3.81,
+"C": 4.7
+},
+"onetTitle": "Airline Pilots, Copilots, and Flight Engineers",
+"onetSkills": [
+"Operation and Control",
+"Operations Monitoring",
+"Monitoring",
+"Critical Thinking",
+"Active Listening",
+"Judgment and Decision Making",
+"Time Management",
+"Reading Comprehension"
+],
+"onetTasks": [
+"Use instrumentation to guide flights when visibility is poor.",
+"Start engines, operate controls, and pilot airplanes to transport passengers, mail, or freight, adhering to flight plans, regulations, and procedures.",
+"Work as part of a flight team with other crew members, especially during takeoffs and landings.",
+"Respond to and report in-flight emergencies and malfunctions.",
+"Inspect aircraft for defects and malfunctions, according to pre-flight checklists.",
+"Contact control towers for takeoff clearances, arrival instructions, and other information, using radio equipment."
+]
+},
+{
+"slug": "defence-officer",
+"title": "Defence officer",
+"soc": "33-1012.00",
+"field": "Transport and defence",
+"summary": "Leads and looks after a team that protects the country.",
+"dayToDay": "Training, planning operations, looking after equipment and people, and serving in different places.",
+"entryRoutes": [
+"National Defence Academy examination after Class 12",
+"Combined Defence Services examination or technical entries after a degree"
+],
+"progression": [
+"Officer cadet",
+"Lieutenant or equivalent",
+"Company or squadron command",
+"Senior command"
+],
+"subjects": [
+"physics",
+"maths",
+"english"
+],
+"strengths": [
+"leadership",
+"organising",
+"hands_on"
+],
+"prefs": {
+"people": 2,
+"outdoors": 2,
+"structure": 2
+},
+"courses": [],
+"links": [
+{
+"label": "UPSC",
+"url": "https://upsc.gov.in/"
+},
+{
+"label": "Join Indian Army",
+"url": "https://joinindianarmy.nic.in/"
+}
+],
+"riasec": {
+"R": 3.45,
+"I": 2.34,
+"A": 1.01,
+"S": 3.78,
+"E": 6.88,
+"C": 5.09
+},
+"onetTitle": "First-Line Supervisors of Police and Detectives",
+"onetSkills": [
+"Speaking",
+"Social Perceptiveness",
+"Reading Comprehension",
+"Monitoring",
+"Management of Personnel Resources",
+"Critical Thinking",
+"Active Listening",
+"Persuasion"
+],
+"onetTasks": [
+"Supervise and coordinate the investigation of criminal cases, offering guidance and expertise to investigators, and ensuring that procedures are conducted in accordance with laws and regulations.",
+"Prepare work schedules and assign duties to subordinates.",
+"Direct collection, preparation, and handling of evidence and personal property of prisoners.",
+"Investigate and resolve personnel problems within organization and charges of misconduct against staff.",
+"Explain police operations to subordinates to assist them in performing their job duties.",
+"Maintain logs, prepare reports, and direct the preparation, handling, and maintenance of departmental records."
+]
+},
+{
+"slug": "sports-coach",
+"title": "Sports coach",
+"soc": "27-2022.00",
+"field": "Hospitality and sport",
+"summary": "Develops players' skill, fitness and confidence.",
+"dayToDay": "Planning training, demonstrating technique, watching matches and supporting athletes.",
+"entryRoutes": [
+"Degree in physical education",
+"Sport-specific coaching certificates"
+],
+"progression": [
+"Assistant coach",
+"Coach",
+"Head coach",
+"Academy director"
+],
+"subjects": [
+"biology",
+"english"
+],
+"strengths": [
+"leadership",
+"communication",
+"hands_on"
+],
+"prefs": {
+"people": 2,
+"outdoors": 2,
+"structure": 0
+},
+"courses": [],
+"links": [
+{
+"label": "NCTE",
+"url": "https://ncte.gov.in/"
+}
+],
+"riasec": {
+"R": 4.25,
+"I": 2.15,
+"A": 2.43,
+"S": 5.31,
+"E": 5.15,
+"C": 3.45
+},
+"onetTitle": "Coaches and Scouts",
+"onetSkills": [
+"Instructing",
+"Speaking",
+"Monitoring",
+"Learning Strategies",
+"Social Perceptiveness",
+"Reading Comprehension",
+"Judgment and Decision Making",
+"Critical Thinking"
+],
+"onetTasks": [
+"Plan, organize, and conduct practice sessions.",
+"Provide training direction, encouragement, motivation, and nutritional advice to prepare athletes for games, competitive events, or tours.",
+"Adjust coaching techniques, based on the strengths and weaknesses of athletes.",
+"Instruct individuals or groups in sports rules, game strategies, and performance principles, such as specific ways of moving the body, hands, or feet, to achieve desired results.",
+"Plan strategies and choose team members for individual games or sports seasons.",
+"Monitor the academic eligibility of student athletes."
+]
+}
+]

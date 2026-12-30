@@ -1,0 +1,3159 @@
+{
+ "version": "2026-12-30",
+ "sources": [
+  {
+   "slug": "mha-pmss",
+   "title": "Prime Minister’s Scholarship Scheme guidelines (police forces)",
+   "publisher": "Ministry of Home Affairs",
+   "url": "https://scholarships.gov.in/public/schemeGuidelines/warb/PMSS_Guidelines_1197_3001-2023-24.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "rail-pmss",
+   "title": "Prime Minister’s Scholarship Scheme, Ministry of Railways",
+   "publisher": "Ministry of Railways",
+   "url": "https://scholarships.gov.in/public/schemeGuidelines/MORB_GL.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "labour-wards",
+   "title": "Education help for children of beedi, cine and mine workers",
+   "publisher": "Ministry of Labour and Employment",
+   "url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "ksb-pmss",
+   "title": "Prime Minister’s Scholarship Scheme for ex-servicemen",
+   "publisher": "Kendriya Sainik Board",
+   "url": "https://ksb.gov.in/introduction-pmss.htm",
+   "kind": "web page"
+  },
+  {
+   "slug": "ksb-education",
+   "title": "Education grant for children and widows of ex-servicemen",
+   "publisher": "Kendriya Sainik Board",
+   "url": "https://ksb.gov.in/education-of-Children-Widows-of-esm.htm",
+   "kind": "web page"
+  },
+  {
+   "slug": "yashasvi-notice",
+   "title": "AICTE YASHASVI notice 2026–27",
+   "publisher": "AICTE",
+   "url": "https://aicte.gov.in/downloads/schemes/Yashasvi%20Notification%202026-27.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "yashasvi-guide",
+   "title": "AICTE YASHASVI guidelines",
+   "publisher": "AICTE",
+   "url": "https://yashasvi.aicte.gov.in/uploads/AICTE%20YASHASVI%20Scheme%20Guidelines.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "saraswati-notice",
+   "title": "AICTE SARSWATI notice 2026–27",
+   "publisher": "AICTE",
+   "url": "https://aicte.gov.in/downloads/schemes/Sarswati%20Notification%202026-27.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "inspire-faq",
+   "title": "INSPIRE Scholarship for Higher Education: questions and answers",
+   "publisher": "Department of Science and Technology",
+   "url": "https://www.online-inspire.gov.in/Content/SHEFAQs2024.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "bc-welfare",
+   "title": "Schemes of the Backward Classes Welfare Department",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://www.bcw.tn.gov.in/sub_page/8",
+   "kind": "web page"
+  },
+  {
+   "slug": "umis-news",
+   "title": "News report on the 2026–27 BC and MBC scholarship dates",
+   "publisher": "dtnext",
+   "url": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-bc-mbc-minority-scholarship-portal-open-till-oct-21",
+   "kind": "news report"
+  },
+  {
+   "slug": "premier-news",
+   "title": "Listing of the BC and MBC scholarship for IITs and NITs",
+   "publisher": "Internshala",
+   "url": "https://internshala.com/competitions/tamil-nadu-bc-mbc-dnc-scholarship-2026-27/",
+   "kind": "listing"
+  },
+  {
+   "slug": "tn-lwb",
+   "title": "Tamil Nadu Labour Welfare Board: education scholarship",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://www.lwb.tn.gov.in/sub_page_content.php?menu_id=NDU2&submenu_id=ODU4&dept_id=205&lang=MQ==",
+   "kind": "web page"
+  },
+  {
+   "slug": "tn-construction",
+   "title": "Construction workers’ board: help for higher education",
+   "publisher": "Labour Department, Government of Tamil Nadu",
+   "url": "https://labour.tn.gov.in/For-Higher-Education.php",
+   "kind": "web page"
+  },
+  {
+   "slug": "tn-nrt",
+   "title": "Non-Resident Tamils: education scholarship",
+   "publisher": "Government of Tamil Nadu",
+   "url": "https://nrtamils.tn.gov.in/en/education-scholarship-board/",
+   "kind": "web page"
+  },
+  {
+   "slug": "b4s-tn",
+   "title": "Guide to Tamil Nadu scholarships",
+   "publisher": "Buddy4Study",
+   "url": "https://www.buddy4study.com/article/top-scholarships-of-tamil-nadu",
+   "kind": "guide"
+  },
+  {
+   "slug": "lic-2026",
+   "title": "LIC Golden Jubilee Scholarship Scheme 2026",
+   "publisher": "LIC Golden Jubilee Foundation",
+   "url": "https://licindia.in/documents/d/guest/golden-jubilee-scholarship-scheme-2026",
+   "kind": "PDF"
+  },
+  {
+   "slug": "kotak-kanya",
+   "title": "Kotak Kanya Scholarship 2026–27",
+   "publisher": "Kotak Education Foundation, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/kotak-kanya-scholarship",
+   "kind": "web page"
+  },
+  {
+   "slug": "hdfc-ecss",
+   "title": "Parivartan ECSS Programme 2026–27",
+   "publisher": "HDFC Bank, on Buddy4Study",
+   "url": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+   "kind": "web page"
+  },
+  {
+   "slug": "reliance-ug",
+   "title": "Reliance Foundation Scholarships",
+   "publisher": "Reliance Foundation",
+   "url": "https://www.scholarships.reliancefoundation.org/",
+   "kind": "web page"
+  },
+  {
+   "slug": "sbi-asha",
+   "title": "SBI Platinum Jubilee Asha Scholarship 2026",
+   "publisher": "SBI Foundation",
+   "url": "https://www.sbiashascholarship.co.in/",
+   "kind": "web page"
+  },
+  {
+   "slug": "ffe-scholarship",
+   "title": "FFE scholarships: who can apply",
+   "publisher": "Foundation For Excellence",
+   "url": "https://ffe.org/scholarships/",
+   "kind": "web page"
+  },
+  {
+   "slug": "agaram-vidhai",
+   "title": "Vidhai programme",
+   "publisher": "Agaram Foundation",
+   "url": "https://www.agaram.in/vidhai",
+   "kind": "web page"
+  },
+  {
+   "slug": "vidyadhan",
+   "title": "Vidyadhan scholarship programmes",
+   "publisher": "Sarojini Damodaran Foundation",
+   "url": "https://www.vidyadhan.org/apply",
+   "kind": "web page"
+  },
+  {
+   "slug": "pm-vidyalaxmi",
+   "title": "PM-Vidyalaxmi scheme",
+   "publisher": "Department of Higher Education, Government of India",
+   "url": "https://pmvidyalaxmi.co.in/",
+   "kind": "web page"
+  },
+  {
+   "slug": "nsp-icar",
+   "title": "National Scholarship Portal: ICAR National Talent Scholarship (UG)",
+   "publisher": "ICAR, on the National Scholarship Portal",
+   "url": "https://scholarships.gov.in/All-Scholarships#icar",
+   "kind": "web page"
+  },
+  {
+   "slug": "nsp-isi",
+   "title": "National Scholarship Portal: Indian Statistical Institute stipend",
+   "publisher": "Indian Statistical Institute, on the National Scholarship Portal",
+   "url": "https://scholarships.gov.in/All-Scholarships#isi",
+   "kind": "web page"
+  }
+ ],
+ "scholarships": [
+  {
+   "slug": "pmss-capf-assam-rifles",
+   "name": "Prime Minister’s Scholarship: Central Armed Police Forces and Assam Rifles",
+   "provider": "Ministry of Home Affairs",
+   "kind": "central",
+   "source": "mha-pmss",
+   "reader": {
+    "type": "nsp",
+    "title": "Prime Minister'S Scholarship Scheme For Central Armed Police Forces And Assam Rifles (Merit Based Scheme)"
+   },
+   "summary": "Monthly support for children and widows of serving, retired or deceased CAPF and Assam Rifles personnel.",
+   "benefit": "₹3,000 a month for girls and ₹2,500 a month for boys, during a professional degree. 2,000 new awards a year, half for girls.",
+   "eligibility": [
+    "Child or widow of CAPF or Assam Rifles personnel (serving and retired: below officer rank)",
+    "First professional degree such as B.E., B.Tech., MBBS, BDS, B.Pharm., B.Sc. Nursing or Agriculture, BBA or BCA",
+    "At least 60% in Class 12"
+   ],
+   "rules": {
+    "other": [
+     "A parent served in the CAPF or Assam Rifles"
+    ],
+    "minPercent": 60
+   },
+   "documents": [
+    "Service or discharge certificate of the parent, in the format on the portal",
+    "Class 12 mark sheet",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "It thanks the families of police forces by paying part of a professional degree every month, so a transfer, retirement or loss at home does not stop your studies.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Upload the parent’s service certificate in the exact format given there.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "mode": "window",
+   "streams": [],
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "pmss-police-martyrs",
+   "name": "Prime Minister’s Scholarship: families of State police martyrs",
+   "provider": "Ministry of Home Affairs",
+   "kind": "central",
+   "source": "mha-pmss",
+   "reader": {
+    "type": "nsp",
+    "title": "Prime Minister'S Scholarship Scheme For Wards Of States/UTs Police Personnel Martyred During Terror/Naxal Attacks (Merit Based Scheme)"
+   },
+   "summary": "Monthly support for children of State police personnel who died in terror or Naxal attacks.",
+   "benefit": "₹3,000 a month for girls and ₹2,500 a month for boys. 500 awards a year, half for girls.",
+   "eligibility": [
+    "Dependent child of State police personnel who died in a terror or Naxal attack",
+    "First professional degree such as B.E., B.Tech., MBBS, BDS, B.Pharm., B.Sc. Nursing or Agriculture, BBA or BCA",
+    "At least 60% in Class 12"
+   ],
+   "rules": {
+    "other": [
+     "A parent in the State police died in a terror or Naxal attack"
+    ],
+    "minPercent": 60
+   },
+   "documents": [
+    "Certificate from the police department",
+    "Class 12 mark sheet",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "It makes sure that the child of a police martyr can still finish a professional degree.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Upload the certificate from the police department.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "mode": "window",
+   "streams": [],
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "pmss-railway-protection",
+   "name": "Prime Minister’s Scholarship: Railway Protection Force",
+   "provider": "Ministry of Railways",
+   "kind": "central",
+   "source": "rail-pmss",
+   "reader": {
+    "type": "nsp",
+    "title": "Prime Minister'S Scholarship Scheme For Ministry Of Railways (Merit Based Scheme)"
+   },
+   "summary": "Monthly support for children and widows of RPF and RPSF personnel.",
+   "benefit": "₹3,000 a month for girls and ₹2,500 a month for boys, for 2 to 5 years. 150 awards a year, half for girls.",
+   "eligibility": [
+    "Child or widow of RPF or RPSF personnel; at most two children in a family",
+    "Professional degree such as B.E., B.Tech., MBBS, BDS, B.Pharm., BBA or BCA",
+    "At least 60% in Class 12"
+   ],
+   "rules": {
+    "other": [
+     "A parent served in the RPF or RPSF"
+    ],
+    "minPercent": 60
+   },
+   "documents": [
+    "Service certificate, or pension order or discharge certificate",
+    "Class 12 mark sheet",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "It helps Railway Protection Force families pay the monthly cost of a professional degree.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Upload the service certificate, pension order or discharge certificate.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "mode": "window",
+   "streams": [],
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "pmss-ex-servicemen",
+   "name": "Prime Minister’s Scholarship: ex-servicemen and Coast Guard",
+   "provider": "Kendriya Sainik Board, Ministry of Defence",
+   "kind": "central",
+   "source": "ksb-pmss",
+   "reader": {
+    "type": "phrase",
+    "url": "https://ksb.gov.in/introduction-pmss.htm",
+    "phrase": "Last date to apply is"
+   },
+   "summary": "Monthly support for children and widows of ex-servicemen and ex-Coast Guard personnel.",
+   "benefit": "₹3,000 a month for girls and ₹2,500 a month for boys, during a professional degree.",
+   "eligibility": [
+    "Dependent child or widow of ex-servicemen or ex-Coast Guard personnel",
+    "First year of a professional degree. Read the list of eligible courses on the official site",
+    "One application for one course only"
+   ],
+   "rules": {
+    "other": [
+     "A parent is an ex-serviceman or served in the Coast Guard"
+    ]
+   },
+   "documents": [
+    "Ex-serviceman identity card, and PPO or discharge book",
+    "Class 12 mark sheet",
+    "Papers listed under “List of documents to be uploaded” on the official site"
+   ],
+   "opensOn": null,
+   "closesOn": "2026-12-31",
+   "purpose": "It helps families of people who served in the forces to pay for a technical or professional degree.",
+   "steps": [
+    "Open ksb.gov.in and register with the ex-serviceman’s details. Paper forms are not accepted.",
+    "Under PMSS, read “Eligible courses” and “List of documents to be uploaded”.",
+    "Fill the new application for one course only and upload the papers.",
+    "The Zila Sainik Welfare Office checks the form. Keep the originals ready and answer any question by e-mail.",
+    "Watch the site for the merit list, then send the acknowledgement when you are paid.",
+    "Renew it each year under “Renewal application”."
+   ],
+   "stepsSource": "ksb-pmss",
+   "applyUrl": "https://ksb.gov.in/introduction-pmss.htm",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "ksb-education-grant",
+   "name": "Education grant for children of ex-servicemen (RMEWF)",
+   "provider": "Kendriya Sainik Board, Ministry of Defence",
+   "kind": "central",
+   "source": "ksb-education",
+   "summary": "A monthly grant for ordinary degree courses, for children of ex-servicemen up to Havildar rank.",
+   "benefit": "₹2,000 a month for each child, for up to two children, until graduation.",
+   "eligibility": [
+    "Child of an ex-serviceman of Havildar rank or equivalent, or below; widows can also apply",
+    "School up to a normal degree. Professional and technical courses are not covered: see the Prime Minister’s Scholarship for those"
+   ],
+   "rules": {
+    "other": [
+     "A parent is an ex-serviceman up to Havildar rank"
+    ]
+   },
+   "streams": [
+    "arts"
+   ],
+   "documents": [
+    "Ex-serviceman identity card and discharge book",
+    "Mark sheet of the class passed",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "It covers ordinary B.A., B.Sc. and B.Com. students from forces families, who cannot use the Prime Minister’s Scholarship.",
+   "steps": [
+    "Register at ksb.gov.in with the ex-serviceman’s details.",
+    "Choose the education grant under “Welfare grants” and read its conditions and time limit.",
+    "Upload the mark sheet of the class passed and the service papers.",
+    "The Zila Sainik Welfare Office in your district checks the form. Visit it if you need help.",
+    "Check the status on the site until the amount is paid."
+   ],
+   "stepsSource": "ksb-education",
+   "applyUrl": "https://ksb.gov.in/education-of-Children-Widows-of-esm.htm",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "labour-beedi-cine-mine",
+   "name": "Scholarship for children of beedi, cine and mine workers",
+   "provider": "Ministry of Labour and Employment",
+   "kind": "central",
+   "source": "labour-wards",
+   "reader": {
+    "type": "nsp",
+    "title": "Financial Assistance For Education To The Wards Of Beedi/Cine/Iomc/Lsdm- Post Matric (Welfare Based Scheme)"
+   },
+   "summary": "Yearly help for children of beedi workers, cine workers, and iron ore, limestone and dolomite mine workers.",
+   "benefit": "A yearly amount that rises with the class, up to ₹25,000 for professional degrees.",
+   "eligibility": [
+    "Child of a registered beedi, cine or mine worker",
+    "The worker’s family income must be under the limit in the guideline (₹21,000 a month for beedi workers)",
+    "Regular course in a recognised institution"
+   ],
+   "rules": {
+    "other": [
+     "A parent is a registered beedi, cine or mine worker"
+    ]
+   },
+   "documents": [
+    "Worker’s identity card",
+    "Income certificate",
+    "Last mark sheet",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "Many beedi and mine workers earn little. This helps their children stay in college.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Enter the worker’s identity card details. The form also goes to the labour welfare office.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college and the labour welfare office to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "mode": "window",
+   "streams": [],
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "icar-national-talent-ug",
+   "name": "ICAR National Talent Scholarship (UG)",
+   "provider": "Indian Council of Agricultural Research",
+   "kind": "central",
+   "source": "nsp-icar",
+   "reader": {
+    "type": "nsp",
+    "title": "Icar National Talent Scholarship(Nts-Ug) (Merit Based Scheme)"
+   },
+   "summary": "Monthly support for students who study agriculture in another state through the ICAR seats.",
+   "benefit": "₹2,000 a month during the degree.",
+   "eligibility": [
+    "Bachelor’s degree in agriculture or an allied subject at an agricultural university",
+    "Admitted through the ICAR all-India seats, outside your home state",
+    "Keep the grade average set in the guideline"
+   ],
+   "rules": {
+    "other": [
+     "Admitted through ICAR seats outside Tamil Nadu"
+    ]
+   },
+   "streams": [
+    "arts"
+   ],
+   "documents": [
+    "ICAR allotment letter",
+    "Class 12 mark sheet",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "It rewards students who move to another state to study farming sciences.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Enter your ICAR admission details.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your agricultural university to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "mode": "window",
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "isi-stipend",
+   "name": "Indian Statistical Institute student stipend",
+   "provider": "Indian Statistical Institute",
+   "kind": "central",
+   "source": "nsp-isi",
+   "reader": {
+    "type": "nsp",
+    "title": "Stipend Scheme For Under Graduate And Post Graduate Studies In Indian Statistical Institute-Kolkata (Merit Based Scheme)"
+   },
+   "summary": "A monthly stipend for students admitted to the Indian Statistical Institute.",
+   "benefit": "A monthly stipend. The amount for each course is in the official guideline.",
+   "eligibility": [
+    "Admitted to a degree at the Indian Statistical Institute, such as B.Stat. or B.Math.",
+    "Keep the marks the institute asks for"
+   ],
+   "rules": {
+    "other": [
+     "Admitted to the Indian Statistical Institute"
+    ],
+    "notifiedInstitution": true
+   },
+   "streams": [
+    "arts",
+    "engineering"
+   ],
+   "documents": [
+    "Admission letter",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-06-01",
+   "closesOn": "2026-12-31",
+   "purpose": "It lets strong mathematics students study at a national institute without worrying about monthly costs.",
+   "steps": [
+    "First win admission through the institute’s own entrance test. Watch isical.ac.in for the notice.",
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Choose the Indian Statistical Institute as your institution.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask the institute to verify the form. An unverified form is not paid."
+   ],
+   "mode": "window",
+   "applyUrl": "https://scholarships.gov.in/All-Scholarships"
+  },
+  {
+   "slug": "aicte-yashasvi",
+   "name": "AICTE YASHASVI Scholarship",
+   "provider": "AICTE",
+   "kind": "central",
+   "source": "yashasvi-guide",
+   "datesSource": "yashasvi-notice",
+   "summary": "For students who choose a core engineering branch in an AICTE-approved college.",
+   "benefit": "₹50,000 a year for up to 4 years for a degree.",
+   "eligibility": [
+    "First year of a core branch (Civil, Chemical, Electrical, Electronics, Mechanical, Agriculture or Textile), or second year by lateral entry",
+    "Family income up to ₹8 lakh a year",
+    "Not more than a two-year gap between Class 12 and admission",
+    "No other scholarship at the same time. Chosen on Class 12 marks"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "aicte": true,
+    "other": [
+     "You chose a core engineering branch"
+    ]
+   },
+   "streams": [
+    "engineering"
+   ],
+   "documents": [
+    "Income certificate",
+    "Class 10 and 12 mark sheets",
+    "Admission letter and fee receipt",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-10-15",
+   "closesOn": "2027-01-31",
+   "dateNote": "31 January 2027 is the last date for your college to approve the form, so apply well before it. AICTE calls these dates tentative.",
+   "purpose": "Many students leave core branches for computing. AICTE uses this to support people who choose civil, mechanical, electrical and similar branches.",
+   "steps": [
+    "Read the guideline and check that your branch is on the list.",
+    "Register on the YASHASVI portal and fill the form with your admission details.",
+    "Upload the papers and submit. Note the application number.",
+    "Tell your college’s scholarship officer at once. The college must approve it by 31 January 2027.",
+    "If the form comes back with a query, correct it before the portal closes on 28 February 2027.",
+    "Renew it every year."
+   ],
+   "stepsSource": "yashasvi-notice",
+   "applyUrl": "https://yashasvi.aicte.gov.in/login.php",
+   "mode": "window"
+  },
+  {
+   "slug": "aicte-saraswati",
+   "name": "AICTE SARSWATI Scholarship for girls",
+   "provider": "AICTE",
+   "kind": "central",
+   "source": "saraswati-notice",
+   "summary": "For girls studying BBA, BCA or BMS in AICTE-approved colleges.",
+   "benefit": "A yearly scholarship. The notice we read does not print the amount, so check it on the portal.",
+   "eligibility": [
+    "Girl studying BBA, BCA or BMS",
+    "The college must be approved by AICTE",
+    "Read the portal for the income rule"
+   ],
+   "rules": {
+    "gender": "female",
+    "aicte": true
+   },
+   "streams": [
+    "engineering",
+    "arts"
+   ],
+   "documents": [
+    "Income certificate",
+    "Class 12 mark sheet",
+    "Admission letter",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-10-15",
+   "closesOn": "2027-01-31",
+   "dateNote": "31 January 2027 is the last date for your college to approve the form, so apply well before it. AICTE calls these dates tentative.",
+   "purpose": "It encourages girls to take management and computer application degrees.",
+   "steps": [
+    "Ask your college whether its BBA or BCA is AICTE-approved.",
+    "Register on the SARSWATI portal and fill the form.",
+    "Upload the papers, submit, and note the application number.",
+    "Ask the college to approve it by 31 January 2027.",
+    "Answer any query before the portal closes on 28 February 2027."
+   ],
+   "stepsSource": "saraswati-notice",
+   "applyUrl": "https://sarswati.aicte.gov.in/login.php",
+   "mode": "window"
+  },
+  {
+   "slug": "inspire-she",
+   "name": "INSPIRE Scholarship for Higher Education (SHE)",
+   "provider": "Department of Science and Technology",
+   "kind": "central",
+   "source": "inspire-faq",
+   "summary": "A large scholarship for top students who choose a basic science degree.",
+   "benefit": "₹80,000 a year for up to 5 years: ₹60,000 as scholarship and ₹20,000 for a research project with a mentor.",
+   "eligibility": [
+    "Among the top 1% in your Class 12 board, or a high rank in JEE or NEET (within 10,000)",
+    "First year of B.Sc., B.S. or integrated M.Sc. in a basic science on the official list, such as physics, chemistry, mathematics or a life science",
+    "Not for engineering, medicine, computer science or biotechnology"
+   ],
+   "rules": {
+    "other": [
+     "Top 1% in your board, or a high JEE or NEET rank",
+     "You chose a basic science on the official list"
+    ]
+   },
+   "streams": [
+    "arts"
+   ],
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Endorsement certificate signed by the college",
+    "Eligibility note from the board, if it issued one",
+    "JEE or NEET rank proof, if you use a rank"
+   ],
+   "mode": "ongoing",
+   "dateNote": "It opens once a year after Class 12 results. We have not found the date of the next call, so watch the official site.",
+   "purpose": "India needs researchers. This pays strong students to study pure science and try real research early.",
+   "steps": [
+    "Join a basic science course from the official list.",
+    "Watch online-inspire.gov.in for the yearly call.",
+    "Register and upload both mark sheets and the endorsement certificate signed by your principal.",
+    "If you are selected, open the bank account the offer letter asks for and send the joining papers.",
+    "Do a summer research project each year with a mentor, and send marks and the report to renew."
+   ],
+   "stepsSource": "inspire-faq",
+   "applyUrl": "https://www.online-inspire.gov.in",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "tn-bc-mbc-free-arts",
+   "name": "Free education for BC, MBC and DNC students: arts and science",
+   "provider": "Backward Classes Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "bc-welfare",
+   "summary": "Fees are paid for three-year degrees in government and aided arts and science colleges.",
+   "benefit": "Tuition fee waived, and special and examination fees paid as fixed by the government.",
+   "eligibility": [
+    "BC, MBC or DNC student from Tamil Nadu",
+    "Three-year degree in a government or government-aided arts and science college",
+    "No income limit"
+   ],
+   "rules": {
+    "communities": [
+     "BC",
+     "BCM",
+     "MBC",
+     "DNC"
+    ],
+    "other": [
+     "A government or aided arts and science college"
+    ]
+   },
+   "streams": [
+    "arts"
+   ],
+   "documents": [
+    "Community certificate",
+    "Aadhaar",
+    "Bank passbook linked to Aadhaar",
+    "Fee receipt or admission letter"
+   ],
+   "mode": "admission",
+   "purpose": "It means that cost alone should not stop a BC, MBC or DNC student from taking a first degree.",
+   "steps": [
+    "Tell the college office during admission that you are applying under this scheme.",
+    "Get your UMIS number from the college. You need it for every state scholarship.",
+    "Link your bank account to Aadhaar at your bank.",
+    "Apply at umis.tn.gov.in, or give the form to the college if it asks for paper.",
+    "Check with the college office that it has forwarded your name."
+   ],
+   "stepsSource": "bc-welfare",
+   "applyUrl": "https://www.bcw.tn.gov.in/sub_page/8",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "tn-bc-mbc-free-professional",
+   "name": "Free education for BC, MBC and DNC first graduates: professional degrees",
+   "provider": "Backward Classes Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "bc-welfare",
+   "summary": "Fee support for first graduates in professional degrees, on government-quota seats.",
+   "benefit": "Tuition, special, examination and other compulsory fees, as fixed by the government.",
+   "eligibility": [
+    "BC, MBC or DNC student from Tamil Nadu",
+    "First graduate in the family",
+    "Government-quota seat in a government, aided or self-financing college",
+    "Parents’ income up to ₹2.5 lakh a year"
+   ],
+   "rules": {
+    "communities": [
+     "BC",
+     "BCM",
+     "MBC",
+     "DNC"
+    ],
+    "firstGraduate": true,
+    "incomeMax": 250000
+   },
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "documents": [
+    "Community certificate",
+    "Income certificate",
+    "First graduate certificate",
+    "Allotment order",
+    "Aadhaar",
+    "Bank passbook linked to Aadhaar"
+   ],
+   "mode": "admission",
+   "purpose": "It helps the first person in a family to take an engineering, medical or other professional degree.",
+   "steps": [
+    "Get the community, income and first graduate certificates before counselling. Your e-Sevai centre can help.",
+    "Take a government-quota seat through counselling. Management seats are not covered.",
+    "Give copies to the college scholarship office when you join.",
+    "Apply at umis.tn.gov.in with your UMIS number and an Aadhaar-linked account.",
+    "Apply again each year."
+   ],
+   "stepsSource": "bc-welfare",
+   "applyUrl": "https://www.bcw.tn.gov.in/sub_page/8",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "tn-post-matric-bc-mbc",
+   "name": "Post-matric scholarship for BC, MBC and DNC students (PM-YASASVI)",
+   "provider": "Backward Classes Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "bc-welfare",
+   "datesSource": "umis-news",
+   "datesUnverified": true,
+   "summary": "Fee support for diploma, professional and postgraduate students, paid to the student’s own account.",
+   "benefit": "Tuition and special fees as fixed for government colleges, and book money at the government rate.",
+   "eligibility": [
+    "BC, MBC or DNC student from Tamil Nadu",
+    "Diploma, professional or postgraduate course on a government-quota seat",
+    "Parents’ income up to ₹2.5 lakh a year"
+   ],
+   "rules": {
+    "communities": [
+     "BC",
+     "BCM",
+     "MBC",
+     "DNC"
+    ],
+    "incomeMax": 250000
+   },
+   "documents": [
+    "Community certificate",
+    "Income certificate",
+    "Aadhaar",
+    "Fee receipt or allotment order",
+    "Bank passbook linked to Aadhaar"
+   ],
+   "opensOn": null,
+   "closesOn": "2026-10-21",
+   "dateNote": "The last date comes from news reports, not from an official notice.",
+   "purpose": "It covers BC, MBC and DNC students who are not first graduates, so they can still get help with fees.",
+   "steps": [
+    "Ask your college for your UMIS number.",
+    "Link your bank account to Aadhaar.",
+    "Sign in at umis.tn.gov.in and fill the scholarship form.",
+    "Upload the certificates and submit.",
+    "Ask the scholarship officer at the college to verify it. The money comes to your own account."
+   ],
+   "stepsSource": "bc-welfare",
+   "applyUrl": "https://umis.tn.gov.in",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "tn-bc-mbc-iit-nit",
+   "name": "Tamil Nadu scholarship for BC, MBC and DNC students in IITs, NITs and central universities",
+   "provider": "Backward Classes Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "bc-welfare",
+   "datesSource": "premier-news",
+   "datesUnverified": true,
+   "summary": "Pays fees for Tamil Nadu students who join national institutes.",
+   "benefit": "The fees of the institute, up to ₹2 lakh a year, for the whole course.",
+   "eligibility": [
+    "BC, MBC or DNC student who is a native of Tamil Nadu",
+    "UG or PG course in an IIT, IIM, IIIT, NIT or central university",
+    "Family income up to ₹2.5 lakh a year",
+    "If there are too many forms, Class 12 marks decide"
+   ],
+   "rules": {
+    "communities": [
+     "BC",
+     "BCM",
+     "MBC",
+     "DNC"
+    ],
+    "incomeMax": 250000,
+    "other": [
+     "Admitted to an IIT, NIT, IIIT, IIM or central university"
+    ]
+   },
+   "documents": [
+    "Community, income and nativity certificates",
+    "Class 12 mark sheet",
+    "Fee receipt and admission letter",
+    "Bank passbook"
+   ],
+   "opensOn": null,
+   "closesOn": "2026-11-30",
+   "dateNote": "The last date comes from a listing website, not from an official notice.",
+   "purpose": "National institutes cost more. This lets a student from a low-income family accept the seat they earned.",
+   "steps": [
+    "Download the fresh application form from the Backward Classes Welfare Department website.",
+    "Fill it and attach the certificates and fee receipt.",
+    "Get it signed by the head of your institute.",
+    "Post it to the Commissioner of Backward Classes Welfare, Chepauk, Chennai 600005, and keep a copy.",
+    "Send a renewal form every year."
+   ],
+   "stepsSource": "bc-welfare",
+   "applyUrl": "https://www.bcw.tn.gov.in/files/2026-2027-IIT-NIT-FreshApplication.pdf",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "tn-bc-mbc-hostels",
+   "name": "Free college hostels for BC, MBC and DNC students",
+   "provider": "Backward Classes Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "bc-welfare",
+   "summary": "Free stay and food in government hostels while you study.",
+   "benefit": "Free accommodation and food in a government college hostel.",
+   "eligibility": [
+    "Mainly for BC, MBC and DNC students in college",
+    "Parents’ income up to ₹2 lakh a year",
+    "For boys, home must be more than 8 km from the college"
+   ],
+   "rules": {
+    "communities": [
+     "BC",
+     "BCM",
+     "MBC",
+     "DNC"
+    ],
+    "incomeMax": 200000
+   },
+   "documents": [
+    "Community certificate",
+    "Income certificate",
+    "Admission proof",
+    "Photographs"
+   ],
+   "mode": "admission",
+   "purpose": "Room and food often cost more than government college fees. A free hostel can decide whether you can study in another town.",
+   "steps": [
+    "Ask your college or the District Backward Classes Welfare Office for the nearest hostel.",
+    "Collect the form from the hostel warden as soon as you have a college seat.",
+    "Attach the certificates and hand it to the warden or the district office.",
+    "Places are limited, so apply in the first weeks of the year."
+   ],
+   "stepsSource": "bc-welfare",
+   "applyUrl": "https://www.bcw.tn.gov.in/sub_page/8",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-cm-relief-engineering",
+   "name": "Chief Minister’s Public Relief Fund: engineering students",
+   "provider": "Government of Tamil Nadu",
+   "kind": "state",
+   "source": "dte-schemes",
+   "summary": "One-time help for engineering students from families with very little money.",
+   "benefit": "₹50,000 for a B.E. or B.Tech. student.",
+   "eligibility": [
+    "B.E. or B.Tech. student from an economically weaker family",
+    "First graduate students can also get it"
+   ],
+   "rules": {
+    "other": [
+     "Your family is economically weaker"
+    ]
+   },
+   "streams": [
+    "engineering"
+   ],
+   "documents": [
+    "Income certificate",
+    "Allotment order and fee receipt",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "It helps when other scholarships do not cover the full engineering fee.",
+   "steps": [
+    "Ask your college’s scholarship officer how the college sends these requests.",
+    "Write a letter that explains your family’s situation and the fee that is still due.",
+    "Attach the income certificate, allotment order and fee receipt.",
+    "Send it through the college, and keep a copy with the date."
+   ],
+   "applyUrl": "https://dte.tn.gov.in/schemes-engineering-students",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "tn-sri-lankan-tamil",
+   "name": "Fee concession for Sri Lankan Tamil students in camps",
+   "provider": "Directorate of Technical Education, Tamil Nadu",
+   "kind": "state",
+   "source": "dte-schemes",
+   "summary": "The first graduate tuition concession, extended to Sri Lankan Tamil refugee students.",
+   "benefit": "The same tuition concession as the first graduate scheme.",
+   "eligibility": [
+    "Sri Lankan Tamil refugee student",
+    "First graduate in the family",
+    "Professional course through counselling"
+   ],
+   "rules": {
+    "firstGraduate": true,
+    "other": [
+     "You are a Sri Lankan Tamil refugee"
+    ]
+   },
+   "streams": [
+    "engineering"
+   ],
+   "documents": [
+    "Camp identity papers",
+    "First graduate certificate",
+    "Allotment order"
+   ],
+   "mode": "admission",
+   "purpose": "It gives young people from refugee families a fair chance at a professional degree.",
+   "steps": [
+    "Get the first graduate certificate from the revenue office.",
+    "Upload it with your camp identity papers during counselling.",
+    "Give the originals to the college when you join, and check that the fee was reduced."
+   ],
+   "applyUrl": "https://dte.tn.gov.in/schemes-engineering-students",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "tn-labour-welfare-board",
+   "name": "Labour Welfare Board scholarship",
+   "provider": "Tamil Nadu Labour Welfare Board",
+   "kind": "state",
+   "source": "tn-lwb",
+   "summary": "For children of workers in factories, shops and companies that pay into the Labour Welfare Fund.",
+   "benefit": "₹8,000 a year for a professional degree, ₹12,000 for postgraduate and ₹5,000 for a diploma.",
+   "eligibility": [
+    "Child of a worker whose employer pays the Labour Welfare Fund",
+    "Engineering, medicine, law, agriculture, teacher training or physical education"
+   ],
+   "rules": {
+    "other": [
+     "A parent’s employer pays the Labour Welfare Fund"
+    ]
+   },
+   "documents": [
+    "Certificate from the employer",
+    "Last mark sheet",
+    "Bonafide certificate from the college",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "dateNote": "The page we read does not print a last date. Ask the board.",
+   "purpose": "Many company and factory workers pay into this fund but never use it. It returns some of that money to their children’s education.",
+   "steps": [
+    "Ask your parent’s office whether it pays the Tamil Nadu Labour Welfare Fund.",
+    "Download the form from the Labour Welfare Board website.",
+    "Get it signed by the employer and by your college.",
+    "Attach the mark sheet and bank details, and send it to the board."
+   ],
+   "applyUrl": "https://www.lwb.tn.gov.in/sub_page_content.php?menu_id=NDU2&submenu_id=ODU4&dept_id=205&lang=MQ==",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-construction-workers",
+   "name": "Education help for children of construction workers",
+   "provider": "Tamil Nadu Construction Workers Welfare Board",
+   "kind": "state",
+   "source": "tn-construction",
+   "summary": "Yearly help for children of workers registered with the board.",
+   "benefit": "₹1,500 a year for a regular degree (₹1,750 in a hostel), and ₹2,000 for a professional degree (₹4,000 in a hostel).",
+   "eligibility": [
+    "Child of a registered construction worker",
+    "At most two children in a family"
+   ],
+   "rules": {
+    "other": [
+     "A parent is registered with the construction workers’ board"
+    ]
+   },
+   "documents": [
+    "Worker’s registration card",
+    "Bonafide certificate from the college",
+    "Last mark sheet",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "The amount is small, but it can be claimed every year and pays for books or travel.",
+   "steps": [
+    "Check that your parent’s registration is active. Renew it first if it has ended.",
+    "Get a bonafide certificate from your college.",
+    "Apply at tnuwwb.tn.gov.in, or at the district labour office.",
+    "Upload the card, certificate and bank details, and save the number.",
+    "Apply again every year."
+   ],
+   "applyUrl": "https://tnuwwb.tn.gov.in",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-nrt-education",
+   "name": "Non-Resident Tamils education scholarship",
+   "provider": "Commissionerate of Non-Resident Tamils, Tamil Nadu",
+   "kind": "state",
+   "source": "tn-nrt",
+   "summary": "For children of a Non-Resident Tamil who has died.",
+   "benefit": "₹8,000 a year for a professional degree and ₹12,000 for a professional postgraduate degree.",
+   "eligibility": [
+    "Child of a Non-Resident Tamil who held a valid NRT ID card when they died",
+    "Family income up to ₹1.2 lakh a year",
+    "You live in India; at most two children in a family"
+   ],
+   "rules": {
+    "incomeMax": 120000,
+    "other": [
+     "A parent was a Non-Resident Tamil with an NRT ID card and has died"
+    ]
+   },
+   "documents": [
+    "NRT ID card",
+    "Death certificate",
+    "Income certificate",
+    "Bonafide certificate",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "It protects the education of children whose parent died while working away from Tamil Nadu.",
+   "steps": [
+    "Find the parent’s NRT ID card and check that it was valid.",
+    "Open the education scholarship page and choose “Apply now”.",
+    "Fill the form, upload the papers and note the number.",
+    "Call the toll-free number 1800 309 3793 if you need help."
+   ],
+   "stepsSource": "tn-nrt",
+   "applyUrl": "https://nrtamils.tn.gov.in/en/education-scholarship-board/",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-disability-scholarship",
+   "name": "Tamil Nadu scholarship for students with disabilities",
+   "provider": "Commissionerate for Welfare of the Differently Abled, Tamil Nadu",
+   "kind": "state",
+   "source": "b4s-tn",
+   "unverified": true,
+   "summary": "Yearly help for students with disabilities, from Class 9 to a postgraduate degree.",
+   "benefit": "Up to ₹7,000 a year.",
+   "eligibility": [
+    "Student with a disability certificate, in Class 9 or above",
+    "At least 40% marks in the last examination"
+   ],
+   "rules": {
+    "disability": true,
+    "minPercent": 40
+   },
+   "documents": [
+    "Disability certificate or identity card",
+    "Last mark sheet",
+    "Bonafide certificate",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "It helps with the extra costs a student with a disability has at school and college.",
+   "steps": [
+    "Visit the District Differently Abled Welfare Office, in most districts at the Collectorate.",
+    "Ask for the scholarship form and the last date.",
+    "Attach the certificate, mark sheet and bonafide certificate.",
+    "Hand it in and keep the receipt."
+   ],
+   "applyUrl": "https://www.scd.tn.gov.in/",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-children-of-disabled",
+   "name": "Scholarship for children of persons with disabilities",
+   "provider": "Commissionerate for Welfare of the Differently Abled, Tamil Nadu",
+   "kind": "state",
+   "source": "b4s-tn",
+   "unverified": true,
+   "summary": "Yearly help for students whose parent has a disability.",
+   "benefit": "Up to ₹6,000 a year.",
+   "eligibility": [
+    "Son or daughter of a person with a valid disability identity card",
+    "Class 11 up to postgraduate, ITI or diploma"
+   ],
+   "rules": {
+    "other": [
+     "A parent has a disability identity card"
+    ]
+   },
+   "documents": [
+    "Parent’s disability identity card",
+    "Last mark sheet",
+    "Bonafide certificate",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "A disability in the family can reduce income. This keeps the children studying.",
+   "steps": [
+    "Visit the District Differently Abled Welfare Office with your parent’s identity card.",
+    "Ask for the form for children of persons with disabilities and the last date.",
+    "Attach your mark sheet and bonafide certificate.",
+    "Hand it in and keep the receipt."
+   ],
+   "applyUrl": "https://www.scd.tn.gov.in/",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "tn-cm-merit-award",
+   "name": "Chief Minister’s Merit Award for SC and ST students",
+   "provider": "Adi Dravidar and Tribal Welfare Department, Tamil Nadu",
+   "kind": "state",
+   "source": "b4s-tn",
+   "unverified": true,
+   "summary": "An award for the top 1,000 boys and 1,000 girls from these communities in Class 12.",
+   "benefit": "₹3,000 a year for five years while you study.",
+   "eligibility": [
+    "SC or ST student, or Adi Dravidar converted to Christianity",
+    "Among the top 1,000 boys or 1,000 girls in the Class 12 public examination",
+    "Continuing in higher education"
+   ],
+   "rules": {
+    "communities": [
+     "SC",
+     "SCA",
+     "ST"
+    ],
+    "other": [
+     "In the top 1,000 in Class 12"
+    ]
+   },
+   "documents": [
+    "Class 12 mark sheet",
+    "Community certificate",
+    "Admission proof",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "purpose": "It honours strong results and encourages the next step in study.",
+   "steps": [
+    "After the results, ask your school whether your name is on the list.",
+    "Give the college your mark sheet and community certificate.",
+    "The college and the District Adi Dravidar Welfare Officer send your claim.",
+    "Ask again each year so that all five years are paid."
+   ],
+   "applyUrl": "https://www.tn.gov.in/department/1",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "lic-golden-jubilee",
+   "name": "LIC Golden Jubilee Scholarship",
+   "provider": "LIC Golden Jubilee Foundation",
+   "kind": "trust",
+   "source": "lic-2026",
+   "summary": "Yearly support for students from low-income families, in any degree.",
+   "benefit": "₹50,000 a year for medicine, ₹40,000 for engineering and ₹20,000 for other degrees.",
+   "eligibility": [
+    "At least 60% in Class 12, passed in 2023–24, 2024–25 or 2025–26",
+    "Joined the first year in 2026–27",
+    "Family income up to ₹4.5 lakh a year"
+   ],
+   "rules": {
+    "incomeMax": 450000,
+    "minPercent": 60
+   },
+   "documents": [
+    "Class 12 mark sheet",
+    "Income certificate from the revenue office",
+    "Admission proof",
+    "Bank account in your own name"
+   ],
+   "opensOn": null,
+   "closesOn": "2026-09-30",
+   "purpose": "It is one of the larger company scholarships open to every degree, and it lasts for the whole course.",
+   "steps": [
+    "Get your income certificate from the revenue office in June.",
+    "Open the scholarship page on licindia.in and apply online. There is no paper form.",
+    "Save the acknowledgement e-mail. It names the LIC division office for your district.",
+    "If you are chosen, send the papers that office asks for.",
+    "Send your marks or attendance certificate for the second payment."
+   ],
+   "stepsSource": "lic-2026",
+   "applyUrl": "https://licindia.in/documents/d/guest/golden-jubilee-scholarship-scheme-2026",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "kotak-kanya",
+   "name": "Kotak Kanya Scholarship",
+   "provider": "Kotak Education Foundation",
+   "kind": "trust",
+   "source": "kotak-kanya",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/kotak-kanya-scholarship",
+    "match": "Kotak Kanya Scholarship"
+   },
+   "summary": "For girls with strong marks who join a professional degree in a well-rated college.",
+   "benefit": "₹1.5 lakh a year until the degree is complete.",
+   "eligibility": [
+    "Girl with at least 75% in Class 12",
+    "First year of a professional degree such as engineering, MBBS, architecture or design",
+    "College must be NIRF ranked or NAAC accredited",
+    "Family income up to ₹6 lakh a year"
+   ],
+   "rules": {
+    "gender": "female",
+    "incomeMax": 600000,
+    "minPercent": 75,
+    "notifiedInstitution": true
+   },
+   "documents": [
+    "Class 12 mark sheet",
+    "Income proof",
+    "Admission letter and fee structure",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-07-14",
+   "closesOn": "2026-12-31",
+   "purpose": "It can pay most of the fee in many colleges, so a girl with good marks need not choose a cheaper course.",
+   "steps": [
+    "Open the Kotak Kanya page and choose “Apply now”.",
+    "Register with your e-mail or mobile number.",
+    "Fill in your marks, college and family income, then upload the papers.",
+    "Submit and note the application number.",
+    "If you are shortlisted, attend the interviews by phone or video.",
+    "Send your marks each year to continue."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/kotak-kanya-scholarship",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "hdfc-parivartan-ecss",
+   "name": "HDFC Bank Parivartan ECSS Scholarship (UG)",
+   "provider": "HDFC Bank",
+   "kind": "trust",
+   "source": "hdfc-ecss",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+    "match": "Undergraduate"
+   },
+   "summary": "One-year support for students in need, including families in a crisis.",
+   "benefit": "Up to ₹50,000, depending on the course.",
+   "eligibility": [
+    "At least 55% in the last examination",
+    "Family income up to ₹2.5 lakh a year",
+    "Students whose family had a crisis in the last three years are given priority"
+   ],
+   "rules": {
+    "incomeMax": 250000,
+    "minPercent": 55
+   },
+   "documents": [
+    "Last mark sheet",
+    "Income proof",
+    "Admission proof and fee receipt",
+    "Aadhaar",
+    "Bank passbook",
+    "Proof of the crisis, if there was one"
+   ],
+   "opensOn": "2026-08-05",
+   "closesOn": "2026-12-15",
+   "purpose": "It helps students who might drop out because of a death, illness or job loss in the family.",
+   "steps": [
+    "Open the programme page and choose the undergraduate scholarship.",
+    "Register, then fill in marks, income and college details.",
+    "Explain any family crisis honestly and upload proof.",
+    "Submit, and answer the phone interview if you are shortlisted.",
+    "Apply again next year. It does not continue by itself."
+   ],
+   "applyUrl": "https://www.buddy4study.com/page/hdfc-bank-parivartans-ecss-programme",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "reliance-foundation-ug",
+   "name": "Reliance Foundation Undergraduate Scholarship",
+   "provider": "Reliance Foundation",
+   "kind": "trust",
+   "source": "reliance-ug",
+   "reader": {
+    "type": "b4s",
+    "url": "https://www.buddy4study.com/page/reliance-foundation-scholarships",
+    "match": "Reliance Foundation Undergraduate Scholarships"
+   },
+   "summary": "For first-year students in any stream, chosen through an aptitude test and need.",
+   "benefit": "Up to ₹2 lakh over the degree.",
+   "eligibility": [
+    "First year of a full-time degree in any stream",
+    "At least 60% in Class 12",
+    "Family income below ₹15 lakh a year. Lower incomes get priority"
+   ],
+   "rules": {
+    "incomeMax": 1500000,
+    "minPercent": 60,
+    "other": [
+     "You do well in their aptitude test"
+    ]
+   },
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Income proof",
+    "Bonafide certificate",
+    "Photograph and address proof"
+   ],
+   "opensOn": "2026-08-14",
+   "closesOn": "2026-10-05",
+   "purpose": "It is one of the largest private programmes, and it also gives mentoring and a network.",
+   "steps": [
+    "Register on the Reliance Foundation scholarships site after you join college.",
+    "Fill in the form and upload the papers.",
+    "Practise sample aptitude questions: words, numbers and reasoning.",
+    "Take the online test in the time given. A form without the test is not considered.",
+    "Watch your e-mail for the result."
+   ],
+   "applyUrl": "https://www.scholarships.reliancefoundation.org/",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "sbi-asha",
+   "name": "SBI Platinum Jubilee Asha Scholarship",
+   "provider": "SBI Foundation",
+   "kind": "trust",
+   "source": "sbi-asha",
+   "summary": "For strong students from low-income families in well-rated colleges, IITs and top medical colleges.",
+   "benefit": "Up to ₹75,000 a year for most degrees, and more for IIT and MBBS students. The site lists the amount for each group.",
+   "eligibility": [
+    "At least 75% or 7 CGPA in the last year (10% less for SC and ST)",
+    "Family income up to ₹6 lakh a year",
+    "College with NAAC grade A or above, or in the NIRF top 300"
+   ],
+   "rules": {
+    "incomeMax": 600000,
+    "minPercent": 75,
+    "notifiedInstitution": true
+   },
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Income certificate",
+    "Admission letter, bonafide certificate and fee receipt",
+    "Aadhaar",
+    "Bank passbook"
+   ],
+   "opensOn": "2026-07-23",
+   "closesOn": "2026-09-19",
+   "purpose": "It supports good students in good colleges when family income is low.",
+   "steps": [
+    "Check that your college has NAAC grade A or is in the NIRF top 300.",
+    "Open the SBI Asha site and choose the group that matches your course.",
+    "Register, fill in the form and upload the papers.",
+    "Submit before the last date and note the number.",
+    "Answer the interview call if you are shortlisted."
+   ],
+   "stepsSource": "sbi-asha",
+   "applyUrl": "https://www.sbiashascholarship.co.in/",
+   "mode": "window",
+   "streams": []
+  },
+  {
+   "slug": "ffe-scholarship",
+   "name": "Foundation For Excellence Scholarship",
+   "provider": "Foundation For Excellence",
+   "kind": "trust",
+   "source": "ffe-scholarship",
+   "summary": "For first-year engineering, MBBS and law students with a good counselling rank and low income.",
+   "benefit": "Yearly support towards fees, with training and mentoring. The foundation decides the amount.",
+   "eligibility": [
+    "First year of B.E., B.Tech., integrated M.Tech., MBBS or LLB",
+    "General merit rank within the limit. For engineering in Tamil Nadu it is 10,000",
+    "Passed Class 12 after 2024",
+    "Not for B.Arch., BDS or lateral entry"
+   ],
+   "rules": {
+    "other": [
+     "Your counselling rank is within their limit",
+     "Your family needs financial support"
+    ]
+   },
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "documents": [
+    "Class 12 mark sheet",
+    "Rank certificate",
+    "Counselling allotment letter",
+    "Income certificate or salary slips",
+    "Aadhaar",
+    "Fee receipts and fee structure",
+    "Bonafide certificate",
+    "Parent’s declaration",
+    "Bank passbook"
+   ],
+   "mode": "ongoing",
+   "dateNote": "The 2026 season began on 1 August. The page does not print a last date, so check before you apply.",
+   "purpose": "It backs students with a high rank whose family cannot pay, and trains them for jobs too.",
+   "steps": [
+    "Check your general merit rank against the table on ffe.org.",
+    "Keep every paper on the list ready, including the fee structure from the college.",
+    "Choose “Apply now” on ffe.org and fill in the fresh application.",
+    "A volunteer facilitator contacts you to check your family’s need. Answer honestly.",
+    "Renew each year with your marks."
+   ],
+   "stepsSource": "ffe-scholarship",
+   "applyUrl": "https://ffe.org/scholarships/",
+   "opensOn": null,
+   "closesOn": null
+  },
+  {
+   "slug": "agaram-vidhai",
+   "name": "Agaram Foundation: Vidhai",
+   "provider": "Agaram Foundation",
+   "kind": "trust",
+   "source": "agaram-vidhai",
+   "summary": "Full support through college for first-generation learners from rural government schools in Tamil Nadu.",
+   "benefit": "Help with college fees, a mentor, and guidance until you are ready for work. Some students get a hostel place.",
+   "eligibility": [
+    "Mostly for first-generation learners from rural government schools",
+    "Volunteers visit your home and score your need, including distance and family situation"
+   ],
+   "rules": {
+    "firstGraduate": true,
+    "govtSchool": true
+   },
+   "documents": [
+    "Class 10 and 12 mark sheets",
+    "Income details",
+    "School certificate"
+   ],
+   "mode": "ongoing",
+   "dateNote": "Applications open once a year. Ask your school or the foundation for the date.",
+   "purpose": "It gives more than money. A mentor stays with you through the years when many first-generation students leave college.",
+   "steps": [
+    "In Class 12, ask your headteacher about Vidhai, or contact Agaram through agaram.in.",
+    "Send the application when the yearly call opens.",
+    "Volunteers visit your home and talk with your family.",
+    "Attend the personal interview.",
+    "If you are chosen, the team helps you pick a course and college."
+   ],
+   "stepsSource": "agaram-vidhai",
+   "applyUrl": "https://www.agaram.in/vidhai",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "vidyadhan",
+   "name": "Vidyadhan Scholarship",
+   "provider": "Sarojini Damodaran Foundation",
+   "kind": "trust",
+   "source": "vidyadhan",
+   "summary": "Starts in Class 11 for good students from low-income families, and can continue through a degree.",
+   "benefit": "Up to ₹10,000 a year in Classes 11 and 12, then help for a degree if you continue to do well.",
+   "eligibility": [
+    "Tamil Nadu student who has just passed Class 10 with high marks",
+    "Family income below ₹2 lakh a year",
+    "Lower marks are accepted for students with disabilities"
+   ],
+   "rules": {
+    "incomeMax": 200000,
+    "other": [
+     "You have just passed Class 10"
+    ]
+   },
+   "documents": [
+    "Class 10 mark sheet",
+    "Income certificate (a ration card is not accepted)",
+    "Photograph"
+   ],
+   "mode": "ongoing",
+   "dateNote": "The Tamil Nadu programme usually opens after Class 10 results. It is not on the open list today.",
+   "purpose": "It supports you early, so you can plan for college from Class 11. Tell younger brothers and sisters about it.",
+   "steps": [
+    "Watch vidyadhan.org after the Class 10 results.",
+    "Register free with your own e-mail address. No agent is allowed to apply for you.",
+    "Upload the mark sheet, income certificate and photograph.",
+    "Take the short online test and attend the interview if you are called.",
+    "Keep up your marks to get help for your degree."
+   ],
+   "stepsSource": "vidyadhan",
+   "applyUrl": "https://www.vidyadhan.org/apply",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  },
+  {
+   "slug": "pm-vidyalaxmi-loan",
+   "name": "PM-Vidyalaxmi education loan",
+   "provider": "Department of Higher Education, Government of India",
+   "kind": "loan",
+   "source": "pm-vidyalaxmi",
+   "summary": "A bank loan with no security for good colleges, with lower interest for many families. It must be paid back.",
+   "benefit": "A loan for fees and living costs. The government pays 3% of the interest on loans up to ₹10 lakh if family income is up to ₹8 lakh, while you study.",
+   "eligibility": [
+    "Admitted on merit to a college on the scheme’s list",
+    "Family income up to ₹8 lakh a year for the 3% interest support",
+    "Up to ₹4.5 lakh a year for full interest support on technical and professional courses"
+   ],
+   "rules": {
+    "incomeMax": 800000,
+    "notifiedInstitution": true
+   },
+   "documents": [
+    "Admission letter and fee structure",
+    "Income certificate",
+    "Mark sheets",
+    "Aadhaar and PAN of student and parent",
+    "Bank statements"
+   ],
+   "mode": "ongoing",
+   "dateNote": "You can apply for the loan at any time. The interest support has its own window: 1 September to 31 December 2026.",
+   "purpose": "Use it only for the part that scholarships do not cover. Compare the monthly repayment with a realistic first salary before you sign.",
+   "steps": [
+    "Apply for scholarships first, then work out what is still missing.",
+    "Check that your college is on the list at pmvidyalaxmi.co.in.",
+    "Register, fill in the form and choose a bank.",
+    "Give the bank the papers and read the repayment terms with a parent.",
+    "After the loan is approved, claim the interest support on the same portal in its window."
+   ],
+   "stepsSource": "pm-vidyalaxmi",
+   "applyUrl": "https://pmvidyalaxmi.co.in/",
+   "opensOn": null,
+   "closesOn": null,
+   "streams": []
+  }
+ ],
+ "existing": {
+  "aicte-pragati-degree": {
+   "kind": "central",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It pays part of the cost of a technical degree every year, so that more girls can become engineers.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. The full name has “Technical Degree” in it. Do not choose the diploma one.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "AICTE - Pragati Scholarship Scheme For Girl Students ( Technical Degree) (Merit Based Scheme)"
+   }
+  },
+  "aicte-saksham-degree": {
+   "kind": "central",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "It helps students with disabilities pay for a technical degree and the equipment they need.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. The full name has “Technical Degree” in it. Upload the disability certificate.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "AICTE - Saksham Scholarship Scheme For Specially Abled Student ( Technical Degree) (Welfare Based Scheme)"
+   }
+  },
+  "aicte-swanath-degree": {
+   "kind": "central",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "Losing a parent should not end your education. This supports orphans and other students in hardship through a technical degree.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. The full name has “Technical Degree” in it. Upload the proof of hardship listed in the guideline.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "AICTE - Swanath Scholarship Scheme ( Technical Degree) (Welfare Based Scheme)"
+   }
+  },
+  "central-sector-scheme": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It rewards strong Class 12 results and helps with daily costs in any regular degree: engineering, medical, or arts and science.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Enter your Class 12 roll number exactly as it is on the mark sheet.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "PM-USP Central Sector Scheme Of Scholarship For College And University Students (CSSS) (Merit Based Scheme)"
+   }
+  },
+  "sc-top-class": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It pays for a seat in one of the country’s leading institutions, so that cost does not stop an SC student who has won it.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Choose your institution from the scheme’s list.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "Central Sector Scholarship Of Top Class Education For SC Students (Merit Based Scheme)"
+   }
+  },
+  "pm-yasasvi-college": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It supports OBC, EBC and DNT students who win a seat in a leading institution.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Choose your institution from the scheme’s list.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "PM YASASVI Central Sector Scheme Of Top Class Education In College For OBC, EBC And DNT Students (Merit Based Scheme)"
+   }
+  },
+  "st-national-scholarship": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It helps ST students study in leading institutions, where there are still too few of them.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Choose your institution from the Ministry’s list.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "National Fellowship And Scholarship For Higher Education Of ST Students - Scholarship (Formally Top Class Education For Schedule Tribe Students) (Merit Based Scheme)"
+   }
+  },
+  "post-matric-disabilities": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It covers part of the fees, books and extra help a student with a disability needs after Class 10.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Upload the disability certificate or UDID card.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "Post Matric Scholarship For Students With Disabilities (Welfare Based Scheme)"
+   }
+  },
+  "top-class-disabilities": {
+   "kind": "central",
+   "streams": [],
+   "purpose": "It gives larger support to students with disabilities in leading institutions, including help with devices and readers.",
+   "steps": [
+    "Open the National Scholarship Portal and make your one-time registration (OTR) with your Aadhaar and mobile number. You use the same OTR every year.",
+    "Sign in, choose “Apply” and pick this scheme by its full name. Choose your institution from the scheme’s list and upload the disability certificate.",
+    "Upload clear copies of your papers. Check that your bank account is in your own name and linked to Aadhaar.",
+    "Submit, save the application number, then ask your college to verify the form. An unverified form is not paid.",
+    "Sign in every week to see the status. If the form is sent back, correct it before the last date.",
+    "Apply again as a renewal each year, with your latest marks."
+   ],
+   "reader": {
+    "type": "nsp",
+    "title": "Scholarship For Top Class Education For Students With Disabilities (Welfare Based Scheme)"
+   }
+  },
+  "tn-first-graduate": {
+   "kind": "state",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "The first person in a family to go to college has no one at home to follow. The state lowers their tuition fee.",
+   "steps": [
+    "Ask for the first graduate certificate at an e-Sevai centre as soon as Class 12 ends. The revenue office checks it.",
+    "Fill in the joint declaration with your parent.",
+    "Tick “First graduate” in the TNEA application and upload both papers.",
+    "Take the originals to verification, and again to the college.",
+    "Check that the reduced fee is printed in your allotment order."
+   ],
+   "reader": null,
+   "stepsSource": "dte-schemes"
+  },
+  "tn-govt-school-75": {
+   "kind": "state",
+   "streams": [
+    "engineering",
+    "medical"
+   ],
+   "purpose": "It gives government-school students their own share of professional seats, and the state pays the fees.",
+   "steps": [
+    "Ask your headteacher for a certificate that you studied Classes 6 to 12 in government schools.",
+    "Tick the 7.5% reservation in the TNEA or medical counselling application.",
+    "Upload the certificate and take the original to verification.",
+    "Take part in both rounds: the 7.5% round and the general one.",
+    "Do not pay the college. The state pays the fees for this seat."
+   ],
+   "reader": null
+  },
+  "aicte-tfw": {
+   "kind": "central",
+   "streams": [
+    "engineering"
+   ],
+   "purpose": "A few seats in each approved college have no tuition fee. They go to students with good marks and lower income.",
+   "steps": [
+    "Get an income certificate from the revenue office.",
+    "Say in the TNEA application that you want a tuition fee waiver seat.",
+    "In choice filling, look for the branches marked TFW and put them where you want them.",
+    "Decide carefully. You cannot change college or branch after taking a TFW seat."
+   ],
+   "reader": null
+  },
+  "tn-post-matric-sc-st": {
+   "kind": "state",
+   "streams": [],
+   "purpose": "It pays the fees of SC, SCA and ST students after Class 10, so that a family pays little or nothing for a degree.",
+   "steps": [
+    "Get the community and income certificates before admission.",
+    "Give them to the college when you join and ask not to be charged the fees this scheme covers.",
+    "Link your bank account to Aadhaar.",
+    "Apply on the state scholarship portal with your UMIS number.",
+    "Ask the college to verify it, and renew every year."
+   ],
+   "reader": null
+  },
+  "pudhumai-penn": {
+   "kind": "state",
+   "streams": [],
+   "purpose": "Many girls stop after school for lack of money. A monthly amount in her own account helps her stay in college.",
+   "steps": [
+    "Join any recognised higher-education course.",
+    "Give the college nodal officer your school certificates for Classes 6 to 12, Aadhaar and bank details.",
+    "The college enters your details on the state portal and checks your school record through EMIS.",
+    "The amount is paid to your account every month. Ask the nodal officer if it stops."
+   ],
+   "reader": null,
+   "stepsSource": "tn-pudhumai",
+   "documents": [
+    "School certificates for Classes 6 to 12",
+    "Aadhaar",
+    "Bank passbook in the student’s own name"
+   ]
+  },
+  "tamil-pudhalvan": {
+   "kind": "state",
+   "streams": [],
+   "purpose": "A monthly amount for books, travel and food helps boys from government schools finish their degree.",
+   "steps": [
+    "Join any recognised higher-education course.",
+    "Give the college nodal officer your school certificates for Classes 6 to 12, Aadhaar and bank details.",
+    "The college enters your details on the state portal and checks your school record through EMIS.",
+    "The amount is paid to your account every month. Ask the nodal officer if it stops."
+   ],
+   "reader": null,
+   "stepsSource": "tn-pudhalvan",
+   "documents": [
+    "School certificates for Classes 6 to 12",
+    "Aadhaar",
+    "Bank passbook in the student’s own name"
+   ]
+  }
+ },
+ "exams": {
+  "tnea": "One application gives you a chance at seats in most engineering colleges in Tamil Nadu. There is no entrance exam: your Class 12 marks in Mathematics, Physics and Chemistry decide your rank.",
+  "jee-main": "One exam opens B.E. and B.Tech. seats in the NITs, IIITs and many central institutes across India. A good score also lets you try for the IITs.",
+  "jee-advanced": "It is the only way into a B.Tech. at an IIT. You can take it only after doing well in JEE (Main).",
+  "viteee": "It decides B.Tech. admission and the fee group at the VIT campuses. Take it if you want VIT as well as your TNEA choices.",
+  "nata": "Architects need drawing and a sense of space, which board exams do not test. You need this score, or the JEE architecture paper, for B.Arch.",
+  "neet-ug": "It is the one exam for MBBS, BDS and most AYUSH degrees in India. The same score is used for state and all-India seats.",
+  "cuet-ug": "One test lets you apply to central universities such as the Central University of Tamil Nadu, and to many others across India.",
+  "clat": "It is the way into the five-year law degrees at the National Law Universities, including the one in Tiruchirappalli.",
+  "tn-medical-counselling": "This is where your NEET score becomes a real MBBS or BDS seat in Tamil Nadu. You must apply separately, even with a high NEET score.",
+  "tn-ayush-admission": "It gives seats in Siddha, Ayurveda, Homoeopathy, Unani and Naturopathy. BNYS does not need NEET.",
+  "tn-nursing-allied-health-admission": "One application covers nursing, pharmacy, physiotherapy and the allied health degrees. You do not need NEET, so it is a strong health route for many students.",
+  "tngasa": "One low-cost form lets you apply to many government arts and science colleges together, where fees are low.",
+  "tn-class-12": "Your Class 12 marks decide your rank for engineering, nursing, and arts and science seats in Tamil Nadu, so this is the most important exam for many students."
+ },
+ "courses": {
+  "be-civil-engineering": {
+   "purpose": "Everything people build stands on this work: homes, roads, bridges, dams and drinking-water systems. You learn to make them strong, safe and affordable.",
+   "workplaces": [
+    "Construction companies",
+    "Public works, highways and water departments",
+    "Structural design offices",
+    "Railways and metro projects"
+   ],
+   "further": "M.E. in structures, transport or water, an MBA in construction management, or government engineering service exams."
+  },
+  "btech-agricultural-engineering": {
+   "purpose": "Farms need better machines, less wasted water and safer storage after harvest. This degree uses engineering to help farmers grow more with less.",
+   "workplaces": [
+    "Tractor and farm machinery makers",
+    "Irrigation and drip system companies",
+    "Agricultural engineering departments",
+    "Food storage and processing units"
+   ],
+   "further": "M.Tech. in soil and water or farm machinery, banking and agriculture officer exams, or your own farm service business."
+  },
+  "be-geoinformatics-engineering": {
+   "purpose": "Maps now guide flood warnings, city planning, delivery routes and farming. You learn to collect that location data and turn it into decisions.",
+   "workplaces": [
+    "Mapping and GIS companies",
+    "Survey and town planning offices",
+    "Space and remote sensing centres",
+    "Drone survey firms"
+   ],
+   "further": "M.E. or M.Tech. in remote sensing and GIS, or data science with a focus on location data."
+  },
+  "be-environmental-engineering": {
+   "purpose": "Clean water, clean air and safe waste do not happen by themselves. This degree trains you to design and run the systems behind them.",
+   "workplaces": [
+    "Water and sewage treatment plants",
+    "Pollution control boards",
+    "Environmental consultancies",
+    "Safety and environment teams in factories"
+   ],
+   "further": "M.E. in environmental engineering, or specialist study in climate, water or industrial safety."
+  },
+  "be-civil-environmental-engineering": {
+   "purpose": "You keep the full base of civil engineering and add deeper skill in water, waste water and pollution. That suits a country building new cities and cleaning old rivers.",
+   "workplaces": [
+    "Construction companies",
+    "Water supply and drainage boards",
+    "Environmental consultancies",
+    "Treatment plant builders"
+   ],
+   "further": "M.E. in environmental, water resources or structural engineering."
+  },
+  "be-environmental-science-technology": {
+   "purpose": "You learn to measure pollution properly and choose the technology that reduces it. Companies need this to follow environmental law.",
+   "workplaces": [
+    "Environmental testing laboratories",
+    "Pollution control boards",
+    "Environment teams in factories",
+    "Research and policy organisations"
+   ],
+   "further": "M.E. or M.Sc. in environmental fields, or study in climate and sustainability."
+  },
+  "be-computer-science-engineering": {
+   "purpose": "Software runs banks, hospitals, shops and phones. This degree teaches how computers really work, so you can build new tools and keep learning as technology changes.",
+   "workplaces": [
+    "Software and product companies",
+    "Banks and online services",
+    "Start-ups",
+    "Technology teams in government and research"
+   ],
+   "further": "M.E., M.Tech. or MS in computing, an MBA, or specialist work in AI, security or cloud systems."
+  },
+  "btech-information-technology": {
+   "purpose": "Every organisation needs its websites, networks and data to work each day. You learn to build those systems and keep them running.",
+   "workplaces": [
+    "IT service companies",
+    "Web and mobile app teams",
+    "Network and cloud support",
+    "Technology teams in banks and hospitals"
+   ],
+   "further": "M.Tech. or MCA-level study, cloud and network certificates, or an MBA."
+  },
+  "be-computer-communication-engineering": {
+   "purpose": "Phones, apps and the internet need both software and the networks that carry data. You learn the two sides together.",
+   "workplaces": [
+    "Telecom and network companies",
+    "Software companies",
+    "Cloud and data centre teams",
+    "Companies that make connected devices"
+   ],
+   "further": "M.E. in networks, communication or computer science."
+  },
+  "btech-artificial-intelligence-data-science": {
+   "purpose": "Shops, hospitals and factories collect more data than people can read. You learn to find useful patterns in it and to build systems that learn from it.",
+   "workplaces": [
+    "Data and analytics teams",
+    "Software and AI companies",
+    "Banks and insurance",
+    "Health and research projects"
+   ],
+   "further": "M.Tech. or MS in AI, statistics or data science."
+  },
+  "btech-computer-science-business-systems": {
+   "purpose": "Good software must solve a business problem. This degree mixes coding with money, management and communication, so you can speak to both sides.",
+   "workplaces": [
+    "IT service and consulting companies",
+    "Business analyst roles",
+    "Product teams",
+    "Banking and retail technology"
+   ],
+   "further": "An MBA, or an M.Tech. in computing."
+  },
+  "be-cse-data-science": {
+   "purpose": "You learn full computer science, then go deeper into storing, cleaning and reading large amounts of data.",
+   "workplaces": [
+    "Data and analytics teams",
+    "Software companies",
+    "Banks, retail and health companies",
+    "Research groups"
+   ],
+   "further": "M.Tech. or MS in data science, AI or statistics."
+  },
+  "be-cse-internet-of-things": {
+   "purpose": "Water meters, vehicles, farm sensors and machines now send data by themselves. You learn to build the device, its software and its connection.",
+   "workplaces": [
+    "Connected device makers",
+    "Factory automation companies",
+    "Smart city and energy projects",
+    "Embedded software teams"
+   ],
+   "further": "M.E. in embedded systems, IoT or communication."
+  },
+  "be-cse-cyber-security": {
+   "purpose": "Money, health records and identity now live online, and people try to steal them. You learn to protect systems and respond when something goes wrong.",
+   "workplaces": [
+    "Security teams in banks and IT companies",
+    "Security testing firms",
+    "Cyber cells and government agencies",
+    "Cloud companies"
+   ],
+   "further": "M.Tech. in cyber security, digital forensics, or security certificates."
+  },
+  "be-cse-artificial-intelligence-machine-learning": {
+   "purpose": "Machine learning powers translation, medical image reading and fraud alerts. You learn the mathematics and programming behind it.",
+   "workplaces": [
+    "AI and software companies",
+    "Data teams",
+    "Robotics and vision companies",
+    "Research laboratories"
+   ],
+   "further": "M.Tech., MS or research in AI and machine learning."
+  },
+  "be-cse-artificial-intelligence": {
+   "purpose": "You learn how to make computers see, understand language and make decisions, on top of a full computer science base.",
+   "workplaces": [
+    "AI and software companies",
+    "Product start-ups",
+    "Automation teams",
+    "Research laboratories"
+   ],
+   "further": "M.Tech., MS or research in artificial intelligence."
+  },
+  "be-computer-science-design": {
+   "purpose": "An app is useful only when people can use it easily. You learn to code and also to plan how a product looks, feels and works.",
+   "workplaces": [
+    "App and product design teams",
+    "Game and media companies",
+    "Web companies",
+    "Start-ups"
+   ],
+   "further": "M.Des. in interaction design, or an M.Tech. in computing."
+  },
+  "be-aeronautical-engineering": {
+   "purpose": "Aircraft must be light, strong and extremely safe. You learn how they fly, how engines push them and how they are kept airworthy.",
+   "workplaces": [
+    "Aircraft design and parts companies",
+    "Aircraft maintenance organisations",
+    "Defence and aerospace research",
+    "Drone companies"
+   ],
+   "further": "M.E. in aeronautical or aerospace engineering, or aircraft maintenance licence training."
+  },
+  "be-automobile-engineering": {
+   "purpose": "Vehicles are changing fast, from fuel engines to electric power. You learn how they are designed, tested, made and repaired.",
+   "workplaces": [
+    "Car, bus and two-wheeler makers",
+    "Parts suppliers",
+    "Electric vehicle companies",
+    "Service and testing centres"
+   ],
+   "further": "M.E. in automotive or electric vehicle engineering, or an MBA."
+  },
+  "be-mechanical-engineering": {
+   "purpose": "Almost everything made in a factory needs machines. This broad degree teaches how to design them, run them and save energy, and it fits many industries.",
+   "workplaces": [
+    "Machine and vehicle makers",
+    "Power plants",
+    "Railways and public sector companies",
+    "Design and maintenance teams"
+   ],
+   "further": "M.E. in design, thermal or manufacturing, government engineering exams, or an MBA."
+  },
+  "be-manufacturing-engineering": {
+   "purpose": "You learn how to make things well: faster, cheaper, with less waste and fewer faults. Factories depend on this skill.",
+   "workplaces": [
+    "Vehicle and machine factories",
+    "Tool and mould makers",
+    "Quality and production teams",
+    "Automation companies"
+   ],
+   "further": "M.E. in manufacturing or industrial engineering, or an MBA in operations."
+  },
+  "be-industrial-engineering-management": {
+   "purpose": "Factories, hospitals and warehouses all lose time and money when work is badly planned. You learn to find the waste and fix the system.",
+   "workplaces": [
+    "Production planning teams",
+    "Logistics and supply companies",
+    "Quality teams",
+    "Consulting companies"
+   ],
+   "further": "An MBA in operations, or M.E. in industrial engineering."
+  },
+  "be-marine-engineering": {
+   "purpose": "Most of world trade moves by ship, and each ship is a floating power plant. You learn to run and repair its engines at sea.",
+   "workplaces": [
+    "Merchant ships as an engineer officer",
+    "Shipyards",
+    "Ship management companies",
+    "Port and offshore companies"
+   ],
+   "further": "Officer competency exams for higher ranks at sea, or M.Tech. in marine fields."
+  },
+  "be-mechatronics-engineering": {
+   "purpose": "Modern machines mix metal parts, electronics and software. You learn all three so you can build and repair automatic machines.",
+   "workplaces": [
+    "Factory automation companies",
+    "Robot makers",
+    "Vehicle electronics",
+    "Medical and packaging machine makers"
+   ],
+   "further": "M.E. in mechatronics, robotics or control."
+  },
+  "be-mechanical-automation-engineering": {
+   "purpose": "You start with mechanical engineering and add the controls that let machines run by themselves.",
+   "workplaces": [
+    "Automated factories",
+    "Machine builders",
+    "Maintenance teams",
+    "Robot system companies"
+   ],
+   "further": "M.E. in automation, robotics or manufacturing."
+  },
+  "be-robotics-automation": {
+   "purpose": "Robots weld cars, move parcels and help in surgery. You learn to design them, program them and make them safe around people.",
+   "workplaces": [
+    "Robot and automation companies",
+    "Vehicle factories",
+    "Warehouses",
+    "Research laboratories"
+   ],
+   "further": "M.E. or MS in robotics, control or AI."
+  },
+  "be-aerospace-engineering": {
+   "purpose": "This covers both aircraft and spacecraft: rockets, satellites and high-speed flight.",
+   "workplaces": [
+    "Space and defence research",
+    "Rocket and satellite start-ups",
+    "Aircraft parts companies",
+    "Simulation and testing teams"
+   ],
+   "further": "M.Tech. or MS in aerospace, propulsion or structures."
+  },
+  "be-mechanical-automobile": {
+   "purpose": "A mechanical degree with extra depth in vehicles, so you can work with cars and still move to other industries.",
+   "workplaces": [
+    "Vehicle makers",
+    "Parts suppliers",
+    "Testing centres",
+    "General engineering companies"
+   ],
+   "further": "M.E. in automotive or design engineering."
+  },
+  "be-mechanical-smart-manufacturing": {
+   "purpose": "Factories now use sensors, 3D printing and data to make better products. You learn mechanical engineering together with these tools.",
+   "workplaces": [
+    "Modern factories",
+    "3D printing companies",
+    "Automation teams",
+    "Production planning"
+   ],
+   "further": "M.E. in manufacturing, or data and automation courses."
+  },
+  "be-robotics-artificial-intelligence": {
+   "purpose": "A robot needs a body and a brain. You learn to build the machine and the software that helps it sense and decide.",
+   "workplaces": [
+    "Robot companies",
+    "Drone and vehicle automation",
+    "AI product teams",
+    "Research laboratories"
+   ],
+   "further": "M.Tech. or MS in robotics or AI."
+  },
+  "be-electronics-communication-engineering": {
+   "purpose": "Phones, satellites, televisions and medical devices all depend on circuits and signals. You learn to design both.",
+   "workplaces": [
+    "Electronics and chip companies",
+    "Telecom companies",
+    "Space and defence organisations",
+    "Software companies"
+   ],
+   "further": "M.E. in VLSI, communication or embedded systems, or government engineering exams."
+  },
+  "be-electronics-vlsi-design": {
+   "purpose": "Every phone and car needs chips, and India is investing in making them. You learn to design and test those tiny circuits.",
+   "workplaces": [
+    "Chip design companies",
+    "Semiconductor factories",
+    "Testing teams",
+    "Electronics product companies"
+   ],
+   "further": "M.E. or M.Tech. in VLSI design."
+  },
+  "be-electronics-computer-engineering": {
+   "purpose": "You learn the circuit and the code that runs on it, which suits products that mix hardware and software.",
+   "workplaces": [
+    "Embedded system companies",
+    "Software companies",
+    "Vehicle electronics",
+    "Device makers"
+   ],
+   "further": "M.E. in embedded systems, or an M.Tech. in computing."
+  },
+  "be-biomedical-engineering": {
+   "purpose": "Hospitals depend on scanners, monitors and artificial limbs. You learn to design, test and look after the machines that help doctors treat people.",
+   "workplaces": [
+    "Medical device companies",
+    "Hospital equipment departments",
+    "Diagnostic companies",
+    "Research laboratories"
+   ],
+   "further": "M.E. in biomedical engineering, or hospital management."
+  },
+  "be-medical-electronics": {
+   "purpose": "You learn the electronics inside heart monitors, ventilators and imaging machines, and how to keep them safe for patients.",
+   "workplaces": [
+    "Medical equipment makers",
+    "Hospital equipment teams",
+    "Service companies",
+    "Testing laboratories"
+   ],
+   "further": "M.E. in medical electronics or embedded systems."
+  },
+  "be-electrical-electronics-engineering": {
+   "purpose": "Homes, trains and factories stop without electric power. You learn to make it, move it safely and control machines with it.",
+   "workplaces": [
+    "Electricity boards and power plants",
+    "Solar and wind companies",
+    "Machine and motor makers",
+    "Railways and factories"
+   ],
+   "further": "M.E. in power systems or power electronics, or government engineering exams."
+  },
+  "be-electronics-instrumentation-engineering": {
+   "purpose": "A factory cannot control what it cannot measure. You learn the sensors and controls that keep processes safe and steady.",
+   "workplaces": [
+    "Oil, power and chemical plants",
+    "Automation companies",
+    "Medicine and food factories",
+    "Instrument makers"
+   ],
+   "further": "M.E. in instrumentation or control."
+  },
+  "be-instrumentation-control-engineering": {
+   "purpose": "You learn to measure heat, pressure and flow, then make a system correct itself automatically. Large plants cannot run without this.",
+   "workplaces": [
+    "Process plants",
+    "Automation companies",
+    "Power stations",
+    "Robotics and vehicle control teams"
+   ],
+   "further": "M.E. in control systems, instrumentation or robotics."
+  },
+  "be-electrical-computer-engineering": {
+   "purpose": "Power systems and machines are now run by software. You learn electrical engineering with enough computing to work on both.",
+   "workplaces": [
+    "Smart grid and energy companies",
+    "Electric vehicle companies",
+    "Software companies",
+    "Automation teams"
+   ],
+   "further": "M.E. in power systems, embedded systems or computing."
+  },
+  "be-eee-training-integrated": {
+   "purpose": "This is electrical engineering with practical training inside the course, so you see real equipment while you study.",
+   "workplaces": [
+    "Electricity and power companies",
+    "Electrical equipment makers",
+    "Maintenance teams",
+    "Industries that offer the training"
+   ],
+   "further": "M.E. in power systems, or government engineering exams."
+  },
+  "btech-chemical-engineering": {
+   "purpose": "Fuel, medicine, fertiliser, paint and soap all start in a reactor. You learn to make them safely, in large amounts, with less waste.",
+   "workplaces": [
+    "Refineries and chemical plants",
+    "Medicine makers",
+    "Food and fertiliser companies",
+    "Process design offices"
+   ],
+   "further": "M.Tech. in chemical, process or environmental engineering, or an MBA."
+  },
+  "btech-chemical-electrochemical-engineering": {
+   "purpose": "Batteries, fuel cells and rust protection all use electrochemistry. You learn this along with full chemical engineering.",
+   "workplaces": [
+    "Battery and electric vehicle companies",
+    "Metal finishing and corrosion control",
+    "Chemical plants",
+    "Energy research"
+   ],
+   "further": "M.Tech. or research in electrochemistry, energy or materials."
+  },
+  "btech-petroleum-engineering": {
+   "purpose": "You learn how oil and gas are found and brought up safely. The field is specialised, so check current hiring before you choose it.",
+   "workplaces": [
+    "Oil and gas companies",
+    "Drilling service companies",
+    "Gas supply companies",
+    "Energy consultancies"
+   ],
+   "further": "M.Tech. in petroleum or energy, or an MBA in energy."
+  },
+  "btech-petrochemical-technology": {
+   "purpose": "Plastics, fuels and many chemicals come from oil and gas. You learn the processes that make them.",
+   "workplaces": [
+    "Refineries",
+    "Plastic and polymer plants",
+    "Chemical companies",
+    "Quality laboratories"
+   ],
+   "further": "M.Tech. in petrochemical, chemical or polymer fields."
+  },
+  "btech-biotechnology": {
+   "purpose": "Vaccines, insulin and better crops come from working with living cells. You learn biology together with the engineering to produce at scale.",
+   "workplaces": [
+    "Medicine and vaccine companies",
+    "Food and enzyme companies",
+    "Research laboratories",
+    "Quality and testing teams"
+   ],
+   "further": "M.Tech., M.Sc. or research, which many laboratory jobs ask for."
+  },
+  "btech-pharmaceutical-technology": {
+   "purpose": "You learn how a medicine goes from a formula to millions of safe tablets, including machines, quality and rules.",
+   "workplaces": [
+    "Medicine factories",
+    "Quality control laboratories",
+    "Process development teams",
+    "Packaging and equipment companies"
+   ],
+   "further": "M.Tech. in pharmaceutical technology, or an MBA in the medicine industry."
+  },
+  "btech-food-technology": {
+   "purpose": "Food must stay safe and tasty from farm to plate. You learn to process, pack and test it.",
+   "workplaces": [
+    "Food and drink companies",
+    "Dairies",
+    "Quality and food safety laboratories",
+    "Your own food business"
+   ],
+   "further": "M.Tech. in food technology, or food safety officer exams."
+  },
+  "btech-plastics-technology": {
+   "purpose": "Plastics are in phones, cars and hospitals. You learn to choose, shape and recycle them well.",
+   "workplaces": [
+    "Moulding and packaging companies",
+    "Vehicle parts makers",
+    "Mould design",
+    "Recycling companies"
+   ],
+   "further": "M.Tech. in polymer or plastics engineering."
+  },
+  "btech-textile-technology": {
+   "purpose": "Tamil Nadu is a major textile centre. You learn how fibre becomes yarn and cloth, and how to keep quality high.",
+   "workplaces": [
+    "Spinning and weaving mills",
+    "Knitwear and garment companies",
+    "Testing laboratories",
+    "Technical textile makers"
+   ],
+   "further": "M.Tech. in textile technology, or an MBA in textiles."
+  },
+  "btech-textile-chemistry": {
+   "purpose": "Colour that does not fade, cloth that repels water, dyeing that wastes less: this is the chemistry behind fabric.",
+   "workplaces": [
+    "Dyeing and finishing units",
+    "Dye and chemical companies",
+    "Testing laboratories",
+    "Environment teams in mills"
+   ],
+   "further": "M.Tech. in textile chemistry."
+  },
+  "btech-fashion-technology": {
+   "purpose": "You learn design together with how clothes are really made, costed and sold in large numbers.",
+   "workplaces": [
+    "Garment export companies",
+    "Fashion brands",
+    "Merchandising offices",
+    "Your own label"
+   ],
+   "further": "M.F.Tech., M.Des. or an MBA in fashion."
+  },
+  "btech-handloom-textile-technology": {
+   "purpose": "Handloom supports many weaving families in Tamil Nadu. You learn its craft and the modern technology that helps it earn more.",
+   "workplaces": [
+    "Handloom societies and departments",
+    "Textile mills",
+    "Design and export houses",
+    "Your own weaving brand"
+   ],
+   "further": "M.Tech. in textiles, or design study."
+  },
+  "barch": {
+   "purpose": "You learn to design buildings that are useful, safe and good to be in, suited to the climate and to people. You need this degree to register as an architect in India.",
+   "workplaces": [
+    "Architecture studios",
+    "Construction companies",
+    "Town planning offices",
+    "Your own practice after registration"
+   ],
+   "further": "M.Arch., urban design, landscape or planning."
+  },
+  "bdes": {
+   "purpose": "Design decides whether a product, app or poster works for real people. You learn to study a problem, sketch ideas, build models and improve them.",
+   "workplaces": [
+    "Product and app design teams",
+    "Advertising and branding",
+    "Animation and games",
+    "Your own studio"
+   ],
+   "further": "M.Des. in the area you enjoy."
+  },
+  "bba": {
+   "purpose": "You learn how a business runs: money, people, selling and planning. It is useful for a job, a family business or an MBA later.",
+   "workplaces": [
+    "Sales and marketing teams",
+    "Banks",
+    "Human resources and operations",
+    "Your own business"
+   ],
+   "further": "An MBA, or professional courses in finance or people management."
+  },
+  "bca": {
+   "purpose": "You learn programming and practical computing in a shorter, less mathematical course than engineering.",
+   "workplaces": [
+    "Software and app companies",
+    "Web development",
+    "Technical support",
+    "Database teams"
+   ],
+   "further": "MCA, an M.Sc. in computing, or cloud and security certificates."
+  },
+  "mbbs": {
+   "purpose": "You learn to find out what is wrong with a patient and treat it. It is the only degree in this list that leads to registration as a doctor of modern medicine.",
+   "workplaces": [
+    "Government and private hospitals",
+    "Primary health centres",
+    "Your own clinic after registration",
+    "Public health programmes"
+   ],
+   "further": "MD or MS through a national entrance exam, to become a specialist."
+  },
+  "bds": {
+   "purpose": "Tooth and gum disease is very common, and it affects eating, speech and confidence. You learn to treat it and to do surgery inside the mouth.",
+   "workplaces": [
+    "Dental clinics",
+    "Hospitals",
+    "Your own practice after registration",
+    "Dental colleges"
+   ],
+   "further": "MDS in a speciality such as orthodontics or oral surgery."
+  },
+  "bsms": {
+   "purpose": "Siddha is part of Tamil heritage, and the state runs Siddha hospitals. You learn to treat patients with it and to know when they need other care.",
+   "workplaces": [
+    "Government Siddha hospitals",
+    "Siddha clinics",
+    "Medicine makers",
+    "Research councils"
+   ],
+   "further": "MD (Siddha)."
+  },
+  "bams": {
+   "purpose": "You learn to treat patients with Ayurveda and to understand the body through modern science too.",
+   "workplaces": [
+    "Ayurveda hospitals and clinics",
+    "Wellness centres",
+    "Medicine makers",
+    "Research councils"
+   ],
+   "further": "MD or MS (Ayurveda)."
+  },
+  "bhms": {
+   "purpose": "You learn homoeopathic practice along with anatomy, disease and patient care.",
+   "workplaces": [
+    "Homoeopathy clinics",
+    "Government AYUSH centres",
+    "Medicine makers",
+    "Teaching"
+   ],
+   "further": "MD (Homoeopathy)."
+  },
+  "bums": {
+   "purpose": "You learn Unani treatment, its medicines and its approach to diet and daily life.",
+   "workplaces": [
+    "Unani hospitals and clinics",
+    "Government AYUSH centres",
+    "Medicine makers",
+    "Research councils"
+   ],
+   "further": "MD or MS (Unani)."
+  },
+  "bnys": {
+   "purpose": "Many illnesses are linked with food, stress and lack of movement. You learn to help people change these, using yoga, diet and natural therapies.",
+   "workplaces": [
+    "Yoga and naturopathy hospitals",
+    "Wellness centres",
+    "Government lifestyle clinics",
+    "Your own centre"
+   ],
+   "further": "MD in yoga or naturopathy."
+  },
+  "bsc-nursing": {
+   "purpose": "Nurses are with patients day and night, and hospitals cannot run without them. The training can also lead to work in other countries.",
+   "workplaces": [
+    "Hospitals and intensive care",
+    "Community health centres",
+    "Schools and industries",
+    "Hospitals abroad after their own exams"
+   ],
+   "further": "M.Sc. Nursing, nurse practitioner or teaching."
+  },
+  "bpharm": {
+   "purpose": "You learn how medicines work and how to make, check and give them safely. You need a pharmacy qualification to register as a pharmacist.",
+   "workplaces": [
+    "Medicine companies",
+    "Hospital and community pharmacies",
+    "Drug control departments",
+    "Your own pharmacy"
+   ],
+   "further": "M.Pharm., or a Pharm.D. entry route."
+  },
+  "pharmd": {
+   "purpose": "You learn to work beside doctors, checking that each patient gets the right medicine, dose and advice.",
+   "workplaces": [
+    "Hospitals",
+    "Clinical research",
+    "Medicine safety teams",
+    "Hospitals abroad after their own exams"
+   ],
+   "further": "Research, residency or specialist clinical pharmacy."
+  },
+  "bpt": {
+   "purpose": "After an accident, stroke or surgery, many people must learn to move again. You learn to guide that recovery.",
+   "workplaces": [
+    "Hospitals",
+    "Rehabilitation centres",
+    "Sports teams",
+    "Your own clinic"
+   ],
+   "further": "MPT in bones, nerves, heart or sports."
+  },
+  "bot": {
+   "purpose": "You help people dress, eat, write or go back to work after illness or with a disability.",
+   "workplaces": [
+    "Hospitals",
+    "Special schools and child centres",
+    "Rehabilitation and mental health centres",
+    "Home care"
+   ],
+   "further": "MOT, or study in child or hand therapy."
+  },
+  "boptom": {
+   "purpose": "Poor sight affects learning and work, yet a pair of glasses often fixes it. You learn to test eyes and spot disease early.",
+   "workplaces": [
+    "Eye hospitals",
+    "Optical shops",
+    "Community eye camps",
+    "Your own practice"
+   ],
+   "further": "M.Optom., or study in vision science."
+  },
+  "baslp": {
+   "purpose": "You help a child hear and speak, or an adult talk again after a stroke. Trained people are few, so the work matters.",
+   "workplaces": [
+    "Hospitals",
+    "Special schools",
+    "Hearing aid centres",
+    "Your own clinic after registration"
+   ],
+   "further": "M.Sc. in audiology or speech-language pathology."
+  },
+  "bsc-medical-laboratory": {
+   "purpose": "Doctors depend on test results to choose treatment. You learn to run those tests correctly and quickly.",
+   "workplaces": [
+    "Hospital laboratories",
+    "Diagnostic companies",
+    "Blood banks",
+    "Research laboratories"
+   ],
+   "further": "M.Sc. in medical laboratory science, microbiology or biochemistry."
+  },
+  "bsc-radiography-imaging": {
+   "purpose": "Scans show what cannot be seen from outside. You learn to take them clearly and keep radiation low.",
+   "workplaces": [
+    "Hospitals",
+    "Scan centres",
+    "Imaging equipment companies",
+    "Teaching"
+   ],
+   "further": "M.Sc. in imaging technology, or CT and MRI specialisation."
+  },
+  "bsc-operation-theatre-anaesthesia": {
+   "purpose": "Surgery is safe only when machines, tools and the team are ready. You prepare them and support the anaesthetist.",
+   "workplaces": [
+    "Operating theatres",
+    "Surgical centres",
+    "Intensive care units",
+    "Equipment companies"
+   ],
+   "further": "M.Sc. in anaesthesia or operation theatre technology."
+  },
+  "bsc-cardiac-technology": {
+   "purpose": "Heart disease is a leading cause of death. You learn the tests that show how a heart is working.",
+   "workplaces": [
+    "Heart hospitals",
+    "Catheterisation laboratories",
+    "Scan centres",
+    "Equipment companies"
+   ],
+   "further": "M.Sc. in cardiac technology or echocardiography."
+  },
+  "bsc-dialysis-technology": {
+   "purpose": "People with kidney failure need dialysis several times a week. You run the machine and care for them through it.",
+   "workplaces": [
+    "Dialysis centres",
+    "Hospitals",
+    "Home dialysis services",
+    "Equipment companies"
+   ],
+   "further": "M.Sc. in renal or dialysis technology."
+  },
+  "bsc-physician-assistant": {
+   "purpose": "You extend what a doctor can do: seeing patients first, helping in procedures and following up after treatment.",
+   "workplaces": [
+    "Hospitals",
+    "Speciality clinics",
+    "Surgical teams",
+    "Emergency departments"
+   ],
+   "further": "M.Sc. as a physician associate, or hospital management."
+  },
+  "bsc-emergency-care-technology": {
+   "purpose": "In an emergency the first minutes decide a lot. You learn to keep a person alive on the way to hospital and inside it.",
+   "workplaces": [
+    "Ambulance services",
+    "Emergency rooms",
+    "Disaster response teams",
+    "Industrial health centres"
+   ],
+   "further": "M.Sc. in emergency care, or teaching life support."
+  },
+  "bsc-critical-care-technology": {
+   "purpose": "The sickest patients depend on ventilators and monitors. You learn to run them and notice changes early.",
+   "workplaces": [
+    "Intensive care units",
+    "Hospitals",
+    "Patient transport teams",
+    "Equipment companies"
+   ],
+   "further": "M.Sc. in critical care technology."
+  },
+  "bsc-respiratory-therapy": {
+   "purpose": "You help people with asthma, lung infection or premature lungs to breathe better.",
+   "workplaces": [
+    "Intensive care units",
+    "Lung clinics",
+    "Newborn units",
+    "Home oxygen services"
+   ],
+   "further": "M.Sc. in respiratory therapy."
+  },
+  "bsc-perfusion-technology": {
+   "purpose": "During open-heart surgery a machine does the work of the heart and lungs. You run that machine.",
+   "workplaces": [
+    "Heart surgery hospitals",
+    "Transplant centres",
+    "Equipment companies",
+    "Teaching hospitals"
+   ],
+   "further": "M.Sc. in perfusion technology."
+  },
+  "bsc-radiotherapy-technology": {
+   "purpose": "Radiation can destroy cancer when it is aimed exactly. You deliver it safely and support patients through weeks of treatment.",
+   "workplaces": [
+    "Cancer hospitals",
+    "Radiation centres",
+    "Equipment companies",
+    "Teaching hospitals"
+   ],
+   "further": "M.Sc. in radiotherapy, or medical dosimetry."
+  },
+  "bsc-neuro-electrophysiology": {
+   "purpose": "Tests of the brain and nerves help doctors understand fits, weakness and sleep problems. You carry out those tests.",
+   "workplaces": [
+    "Neurology hospitals",
+    "Epilepsy and sleep centres",
+    "Operating theatres",
+    "Equipment companies"
+   ],
+   "further": "M.Sc. in neurophysiology."
+  },
+  "bsc-nuclear-medicine": {
+   "purpose": "Small amounts of radioactive medicine can show how an organ works or treat a tumour. You prepare and use them safely.",
+   "workplaces": [
+    "Cancer and heart hospitals",
+    "PET scan centres",
+    "Medicine makers",
+    "Research centres"
+   ],
+   "further": "M.Sc. in nuclear medicine technology."
+  },
+  "bsc-health-information": {
+   "purpose": "A lost record can harm a patient. You learn to organise health data, code it correctly and keep it private.",
+   "workplaces": [
+    "Hospital records departments",
+    "Medical coding companies",
+    "Health insurance",
+    "Health software companies"
+   ],
+   "further": "M.Sc. in health information, or hospital administration."
+  },
+  "bsc-clinical-nutrition": {
+   "purpose": "Food is part of treatment for diabetes, kidney disease and recovery after surgery. You plan it for each patient.",
+   "workplaces": [
+    "Hospitals",
+    "Clinics and wellness centres",
+    "Food companies",
+    "Sports teams"
+   ],
+   "further": "M.Sc. in nutrition and dietetics, then registered dietitian exams."
+  },
+  "ba-tamil": {
+   "purpose": "You gain deep skill in a classical language and its literature. Teaching, media, translation and government exams all use it.",
+   "workplaces": [
+    "Schools and colleges after further study",
+    "Newspapers, television and publishing",
+    "Translation",
+    "Government service"
+   ],
+   "further": "M.A. and B.Ed. for teaching, or TNPSC and UPSC exams."
+  },
+  "ba-english": {
+   "purpose": "You learn to read closely, think clearly and write well. Employers in many fields need these skills.",
+   "workplaces": [
+    "Teaching after further study",
+    "Content and publishing",
+    "Communication and customer teams",
+    "Media"
+   ],
+   "further": "M.A., B.Ed., journalism, law or an MBA."
+  },
+  "ba-history": {
+   "purpose": "You learn to weigh evidence and see how today came from the past. It is a useful base for government exams and law.",
+   "workplaces": [
+    "Museums and archaeology",
+    "Teaching after further study",
+    "Tourism and heritage",
+    "Government service"
+   ],
+   "further": "M.A., B.Ed., law, archaeology, or TNPSC and UPSC exams."
+  },
+  "ba-economics": {
+   "purpose": "You learn how prices, jobs and policy work, and how to use data to argue a point.",
+   "workplaces": [
+    "Banks and finance companies",
+    "Research and survey groups",
+    "Government departments",
+    "Business analysis"
+   ],
+   "further": "M.A. in economics, an MBA, or Indian Economic Service and bank exams."
+  },
+  "ba-political-science": {
+   "purpose": "You learn how laws are made and power is used. That helps in public service, law and journalism.",
+   "workplaces": [
+    "Government service",
+    "Policy and civil society groups",
+    "Journalism",
+    "Law after an LLB"
+   ],
+   "further": "M.A., LLB, or TNPSC and UPSC exams."
+  },
+  "ba-public-administration": {
+   "purpose": "You study how government offices plan, spend and serve people, which matches many public service exams.",
+   "workplaces": [
+    "Government departments",
+    "Local bodies",
+    "Non-profit organisations",
+    "Public relations"
+   ],
+   "further": "M.A., or TNPSC and UPSC exams."
+  },
+  "ba-sociology": {
+   "purpose": "You learn to understand communities and inequality through research. It helps wherever people are served.",
+   "workplaces": [
+    "Non-profit organisations",
+    "Social research groups",
+    "Human resources",
+    "Government welfare departments"
+   ],
+   "further": "M.A. in sociology, a master’s in social work, or public service exams."
+  },
+  "ba-philosophy": {
+   "purpose": "You learn to reason carefully and question ideas. It is strong preparation for law, writing and public service.",
+   "workplaces": [
+    "Teaching after further study",
+    "Law after an LLB",
+    "Publishing",
+    "Ethics and policy work"
+   ],
+   "further": "M.A., LLB, or UPSC exams."
+  },
+  "ba-journalism": {
+   "purpose": "People need true information to make choices. You learn to find it, check it and tell it well.",
+   "workplaces": [
+    "Newspapers and television",
+    "Online media",
+    "Public relations",
+    "Documentary and video teams"
+   ],
+   "further": "M.A. in journalism, or specialist reporting courses."
+  },
+  "ba-tourism": {
+   "purpose": "Temples, hills and beaches bring many visitors to Tamil Nadu. You learn to plan trips and look after them well.",
+   "workplaces": [
+    "Travel companies",
+    "Airlines and airports",
+    "Hotels",
+    "Tourism departments"
+   ],
+   "further": "A master’s in tourism, or an MBA."
+  },
+  "ba-criminology": {
+   "purpose": "You study why crime happens and what truly prevents it, which helps in policing and in helping victims.",
+   "workplaces": [
+    "Police and prisons through exams",
+    "Private security and investigation",
+    "Victim support groups",
+    "Cybercrime teams"
+   ],
+   "further": "M.A. or M.Sc. in criminology, law or forensic science."
+  },
+  "ba-defence-studies": {
+   "purpose": "You learn how a country protects itself and deals with others. It suits students who want the forces or security work.",
+   "workplaces": [
+    "Armed forces through selection exams",
+    "Security analysis",
+    "Journalism",
+    "Government service"
+   ],
+   "further": "M.A. in defence studies, or CDS and UPSC exams."
+  },
+  "bsw": {
+   "purpose": "You learn to help people through real problems such as poverty, addiction or violence, with field training from the start.",
+   "workplaces": [
+    "Non-profit organisations",
+    "Hospitals and schools",
+    "Child protection units",
+    "Company social responsibility teams"
+   ],
+   "further": "A master’s in social work, which many senior posts ask for."
+  },
+  "bsc-mathematics": {
+   "purpose": "Mathematics trains careful thinking. It opens teaching, data, finance and computing.",
+   "workplaces": [
+    "Teaching after further study",
+    "Banks and insurance",
+    "Data analysis",
+    "Software companies"
+   ],
+   "further": "M.Sc., B.Ed., MCA, data science or actuarial exams."
+  },
+  "bsc-physics": {
+   "purpose": "You learn how nature works and how to measure it. The skill is useful in research, technology and teaching.",
+   "workplaces": [
+    "Laboratories",
+    "Teaching after further study",
+    "Electronics and instrument companies",
+    "Space and energy research"
+   ],
+   "further": "M.Sc., B.Ed., or M.Tech. entry after an M.Sc.."
+  },
+  "bsc-chemistry": {
+   "purpose": "Medicine, food, paint and fuel all need chemists to make and test them.",
+   "workplaces": [
+    "Medicine and chemical companies",
+    "Testing laboratories",
+    "Quality control",
+    "Teaching after further study"
+   ],
+   "further": "M.Sc. in chemistry or a related field, or B.Ed.."
+  },
+  "bsc-statistics": {
+   "purpose": "Good decisions in health, business and government need someone who can read numbers honestly. You learn to be that person.",
+   "workplaces": [
+    "Data and analytics teams",
+    "Banks and insurance",
+    "Survey and research groups",
+    "Government statistics"
+   ],
+   "further": "M.Sc. in statistics or data science, or Indian Statistical Service exams."
+  },
+  "bsc-geography": {
+   "purpose": "You learn how land, weather and people affect each other, and how to show it on digital maps.",
+   "workplaces": [
+    "Mapping and GIS companies",
+    "Planning and disaster teams",
+    "Teaching after further study",
+    "Environment groups"
+   ],
+   "further": "M.Sc. in geography or GIS, B.Ed., or public service exams."
+  },
+  "bsc-geology": {
+   "purpose": "Water, minerals and safe foundations all depend on knowing what lies underground.",
+   "workplaces": [
+    "Mining and cement companies",
+    "Groundwater departments",
+    "Construction and tunnel projects",
+    "Survey organisations"
+   ],
+   "further": "M.Sc. in geology, then geologist exams."
+  },
+  "bsc-electronics": {
+   "purpose": "You learn how circuits and microprocessors work, with practical skill to build and repair them.",
+   "workplaces": [
+    "Electronics makers",
+    "Service and testing teams",
+    "Embedded device companies",
+    "Telecom"
+   ],
+   "further": "M.Sc. in electronics, or MCA."
+  },
+  "bsc-botany": {
+   "purpose": "Plants give us food, medicine and clean air. You learn to identify, grow and study them.",
+   "workplaces": [
+    "Seed and plant nurseries",
+    "Forest and environment groups",
+    "Herbal medicine companies",
+    "Teaching after further study"
+   ],
+   "further": "M.Sc. in botany or plant biotechnology, B.Ed., or forest service exams."
+  },
+  "bsc-zoology": {
+   "purpose": "You learn how animals live and what harms them, which matters for health, fisheries and wildlife.",
+   "workplaces": [
+    "Wildlife and conservation groups",
+    "Fisheries and aquaculture",
+    "Laboratories",
+    "Teaching after further study"
+   ],
+   "further": "M.Sc. in zoology, wildlife or fisheries, or B.Ed.."
+  },
+  "bsc-biotechnology": {
+   "purpose": "You learn to use cells and genes to make medicines, crops and enzymes, from the science side.",
+   "workplaces": [
+    "Medicine and vaccine companies",
+    "Diagnostic laboratories",
+    "Food companies",
+    "Research projects"
+   ],
+   "further": "M.Sc. in biotechnology, which most research jobs ask for."
+  },
+  "bsc-biochemistry": {
+   "purpose": "Blood tests, medicines and nutrition all rest on the chemistry of the body.",
+   "workplaces": [
+    "Hospital and diagnostic laboratories",
+    "Medicine companies",
+    "Food testing",
+    "Research projects"
+   ],
+   "further": "M.Sc. in biochemistry or clinical research."
+  },
+  "bsc-microbiology": {
+   "purpose": "Microbes cause disease, but they also make medicine, curd and clean water. You learn to study and control them.",
+   "workplaces": [
+    "Diagnostic laboratories",
+    "Food and dairy companies",
+    "Medicine companies",
+    "Water testing"
+   ],
+   "further": "M.Sc. in microbiology or medical laboratory fields."
+  },
+  "bsc-nutrition-dietetics": {
+   "purpose": "Many illnesses begin with what we eat. You learn to plan healthy, affordable food for different people.",
+   "workplaces": [
+    "Hospitals after further training",
+    "Food companies",
+    "School and community nutrition programmes",
+    "Fitness centres"
+   ],
+   "further": "M.Sc. in nutrition, then registered dietitian exams."
+  },
+  "bsc-psychology": {
+   "purpose": "You learn how people think and feel, using evidence and not guesswork. To treat patients you need further study and a licence.",
+   "workplaces": [
+    "Schools and support centres as an assistant",
+    "Human resources",
+    "Research groups",
+    "Non-profit organisations"
+   ],
+   "further": "M.Sc. or M.A. in psychology, then clinical training."
+  },
+  "bsc-computer-science": {
+   "purpose": "You get a strong base in programming and software in three years, without an engineering entrance.",
+   "workplaces": [
+    "Software companies",
+    "App and web teams",
+    "Technical support",
+    "Data teams"
+   ],
+   "further": "M.Sc. in computing, MCA or data science."
+  },
+  "bsc-information-technology": {
+   "purpose": "You learn to run the networks, websites and databases an organisation uses each day.",
+   "workplaces": [
+    "IT service companies",
+    "Network and cloud support",
+    "Web teams",
+    "Technology teams in offices"
+   ],
+   "further": "MCA, an M.Sc. in IT, or cloud certificates."
+  },
+  "bsc-data-science-ai": {
+   "purpose": "You learn programming and statistics together, so you can turn raw data into useful answers.",
+   "workplaces": [
+    "Data and analytics teams",
+    "Software companies",
+    "Banks and retail",
+    "Research groups"
+   ],
+   "further": "M.Sc. in data science, statistics or AI."
+  },
+  "bsc-cyber-security": {
+   "purpose": "You learn to protect computers and to follow the traces an attacker leaves.",
+   "workplaces": [
+    "Security teams",
+    "Digital forensic laboratories",
+    "IT companies",
+    "Cybercrime units"
+   ],
+   "further": "M.Sc. in cyber security, or security certificates."
+  },
+  "bsc-forensic-science": {
+   "purpose": "Courts need evidence that can be trusted. You learn to collect it, test it and explain it.",
+   "workplaces": [
+    "Forensic laboratories",
+    "Police and investigation support",
+    "Private investigation companies",
+    "Medicine testing"
+   ],
+   "further": "M.Sc. in forensic science, which most laboratory posts ask for."
+  },
+  "bsc-visual-communication": {
+   "purpose": "Films, posters and social media all tell stories with pictures. You learn to plan, shoot, design and edit them.",
+   "workplaces": [
+    "Film and television",
+    "Advertising agencies",
+    "Photography and video studios",
+    "Design teams"
+   ],
+   "further": "M.Sc. or M.A. in media, or animation and film courses."
+  },
+  "bsc-fashion-design": {
+   "purpose": "You learn to turn an idea into a garment that fits, sells and can be made.",
+   "workplaces": [
+    "Garment companies",
+    "Fashion and costume design",
+    "Boutiques",
+    "Your own label"
+   ],
+   "further": "M.Sc. in fashion design, or an MBA in fashion."
+  },
+  "bsc-hotel-management": {
+   "purpose": "You learn cooking, service and running a hotel, with real kitchen practice.",
+   "workplaces": [
+    "Hotels and restaurants",
+    "Airlines and cruise ships",
+    "Hospital and company catering",
+    "Your own food business"
+   ],
+   "further": "A master’s in hotel management, or an MBA."
+  },
+  "bsc-interior-design": {
+   "purpose": "A well-planned room saves space, money and effort. You learn to design it and get it built.",
+   "workplaces": [
+    "Interior design studios",
+    "Furniture companies",
+    "Builders",
+    "Your own practice"
+   ],
+   "further": "M.Sc. or M.Des. in interior design."
+  },
+  "bsc-physical-education": {
+   "purpose": "You learn to train the body safely and to coach others, using sports science.",
+   "workplaces": [
+    "Schools after further study",
+    "Sports academies",
+    "Fitness centres",
+    "Sports departments"
+   ],
+   "further": "B.P.Ed. and M.P.Ed. for teaching, or sports science."
+  },
+  "bcom": {
+   "purpose": "Every organisation must keep accounts and follow tax and company law. This is the usual base for finance careers.",
+   "workplaces": [
+    "Accounts and audit offices",
+    "Banks and insurance",
+    "Tax practices",
+    "Your family business"
+   ],
+   "further": "CA, CMA or CS exams, M.Com. or an MBA."
+  },
+  "bcom-computer-applications": {
+   "purpose": "You learn commerce with the software that offices use, so you can handle accounts and data together.",
+   "workplaces": [
+    "Accounts offices",
+    "Banks",
+    "IT support for finance",
+    "Billing and business services"
+   ],
+   "further": "M.Com., MCA, an MBA, or CA and CMA exams."
+  },
+  "bcom-corporate-secretaryship": {
+   "purpose": "Companies must follow the law and keep correct records. You learn how that office works.",
+   "workplaces": [
+    "Company secretarial offices",
+    "Legal and compliance teams",
+    "Banks",
+    "Office administration"
+   ],
+   "further": "Company Secretary (CS) exams, LLB or M.Com.."
+  },
+  "bcom-accounting-finance": {
+   "purpose": "You go deeper into accounts, audit, tax and markets, which helps if you plan to take professional finance exams.",
+   "workplaces": [
+    "Audit and tax offices",
+    "Finance teams",
+    "Banks",
+    "Investment companies"
+   ],
+   "further": "CA, CMA, ACCA or CFA exams, M.Com. or an MBA."
+  },
+  "bcom-banking-insurance": {
+   "purpose": "You learn how loans, payments and insurance work, and how to explain them to customers.",
+   "workplaces": [
+    "Banks",
+    "Insurance companies",
+    "Loan and finance companies",
+    "Digital payment companies"
+   ],
+   "further": "Bank exams, insurance exams, M.Com. or an MBA."
+  }
+ },
+ "nspNotForUs": [
+  "PM USP Special Scholarship Scheme For Jammu Kashmir And Ladakh",
+  "Pragati Scholarship Scheme For Girl Students ( Technical Diploma)",
+  "Saksham Scholarship Scheme For Specially Abled Student ( Technical Diploma)",
+  "Swanath Scholarship Scheme (Technical Diploma)",
+  "Ishan Uday Special Scholarship Scheme For NER",
+  "National Scholarship For Post Graduate Studies",
+  "Wards Of Beedi/Cine/Iomc/Lsdm- Pre Matric",
+  "Top Class Education In Schools For OBC",
+  "National Renewable Energy Fellowship",
+  "Icar Post Graduate Scholarship",
+  "Icar National Talent Scholarship(Nts-Pg)",
+  "Icar Junior Research Fellowships",
+  "Free Coaching For Scs OBCs",
+  "Pre Matric Scholarship For Students With Disabilities",
+  "National Means Cum Merit Scholarship",
+  "Financial Support To The Students Of NER"
+ ]
+}

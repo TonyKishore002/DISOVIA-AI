@@ -1,0 +1,505 @@
+{
+ "version": "2026-12-30",
+ "sources": [
+  {
+   "slug": "dge-timetable",
+   "title": "Higher Secondary Second Year public examination timetable, 2026–27",
+   "publisher": "Directorate of Government Examinations, Tamil Nadu",
+   "url": "https://dge.tn.gov.in/docs/hsesslc/2027/2026-27_public_exam_time_table.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "tngasa-news",
+   "title": "TNGASA 2026: applications open (news report)",
+   "publisher": "Careers360",
+   "url": "https://news.careers360.com/tngasa-2026-tamil-nadu-ug-admissions-opens-25-937-seats-at-181-govt-arts-science-colleges-engineering-undergraduate-programmes",
+   "kind": "news report"
+  },
+  {
+   "slug": "neet-bulletin",
+   "title": "NEET (UG) 2026 information bulletin",
+   "publisher": "National Testing Agency",
+   "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "cuet-bulletin",
+   "title": "CUET (UG) 2026 information bulletin",
+   "publisher": "National Testing Agency",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "nata-brochure",
+   "title": "NATA 2026 brochure",
+   "publisher": "Council of Architecture",
+   "url": "https://www.nata.in/assets/pdf/Final-NATA-BROCHURE-2026.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "tnea-schedule",
+   "title": "TNEA 2026 schedule (Directorate of Technical Education notice, copy hosted by Daily Thanthi)",
+   "publisher": "Directorate of Technical Education, Chennai",
+   "url": "https://images.assettype.com/dailythanthi/2026-07-01/kkhbprbt/TNEA_2026_DETAILED_COUNSELLING_SCHEDULE_30_6_2026.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "tn-ayush-prospectus",
+   "title": "BSMS, BAMS, BUMS and BHMS prospectus 2026–27",
+   "publisher": "Selection Committee, Directorate of Indian Medicine and Homoeopathy",
+   "url": "https://tnmedicalselection.net/news/12072026210914.pdf",
+   "kind": "PDF"
+  },
+  {
+   "slug": "tn-bnys-prospectus",
+   "title": "BNYS prospectus 2026–27",
+   "publisher": "Selection Committee, Directorate of Indian Medicine and Homoeopathy",
+   "url": "https://tnmedicalselection.net/news/12072026211023.pdf",
+   "kind": "PDF"
+  }
+ ],
+ "exam": {
+  "slug": "tn-class-12",
+  "name": "Tamil Nadu Class 12 public exam",
+  "body": "Directorate of Government Examinations, Tamil Nadu",
+  "kind": "Board exam",
+  "cycle": "2027",
+  "summary": "The State Board exam at the end of Class 12. Most admissions in Tamil Nadu use these marks, so these dates come first in every plan.",
+  "eligibility": [
+   "Students in Class 12 of the Tamil Nadu State Board. CBSE and CISCE publish their own timetables"
+  ],
+  "pattern": null,
+  "syllabus": null,
+  "fee": null,
+  "fields": [
+   "Engineering",
+   "Medicine and health",
+   "Arts, science and commerce"
+  ],
+  "note": "The result date is the board’s tentative date.",
+  "url": "https://dge.tn.gov.in/",
+  "source": "dge-timetable",
+  "events": [
+   {
+    "label": "Practical exams",
+    "start": "2027-02-08",
+    "end": "2027-02-18",
+    "type": "exam"
+   },
+   {
+    "label": "Theory exams",
+    "start": "2027-03-03",
+    "end": "2027-03-29",
+    "type": "exam"
+   },
+   {
+    "label": "Results (tentative)",
+    "start": "2027-05-07",
+    "end": "2027-05-07",
+    "type": "exam"
+   }
+  ]
+ },
+ "apply": {
+  "tnea": {
+   "source": "tnea-brochure",
+   "dates": "tnea-schedule",
+   "steps": [
+    "Register at tneaonline.org, or go to a TNEA Facilitation Centre (TFC) for help. You need a mobile number and an email address that you will keep.",
+    "Fill in your school, Class 10 and Class 12 details, then pay the registration fee online.",
+    "Upload your certificates before the last date. A TFC checks them online.",
+    "Check your random number and rank when the list comes out. If something is wrong, tell your TFC within five days.",
+    "When your round opens, list colleges and branches in the order you truly want them. You have three days. Put your favourite first.",
+    "Look at your tentative allotment and confirm within two days. You can accept and join, accept and wait for a better choice, or decline.",
+    "If you accept and join, report to the college with your originals and fee within five days."
+   ],
+   "documents": [
+    "Class 10, Class 11 and Class 12 mark sheets",
+    "Transfer Certificate",
+    "Permanent community certificate, if you claim a reserved place",
+    "Nativity e-certificate, if it applies to you",
+    "First Graduate certificate and joint declaration, if you claim it",
+    "Income certificate, if you claim a fee concession",
+    "Proof of Classes 6 to 12 in government schools, for the 7.5% reservation",
+    "Aadhaar number"
+   ],
+   "last": [
+    {
+     "label": "Online registration",
+     "start": "2026-05-03",
+     "end": "2026-06-05",
+     "type": "apply"
+    },
+    {
+     "label": "Last date to upload certificates",
+     "start": "2026-06-06",
+     "end": "2026-06-06",
+     "type": "apply"
+    },
+    {
+     "label": "Rank list",
+     "start": "2026-07-01",
+     "end": "2026-07-01",
+     "type": "exam"
+    },
+    {
+     "label": "General counselling",
+     "start": "2026-07-20",
+     "end": "2026-08-30",
+     "type": "exam"
+    }
+   ]
+  },
+  "jee-main": {
+   "source": "jeemain-bulletin",
+   "steps": [
+    "Register at jeemain.nta.nic.in and note your application number.",
+    "Fill in the form. Choose the paper: Paper 1 for B.E. and B.Tech., Paper 2A for B.Arch.",
+    "Upload your photo, signature and Class 10 certificate.",
+    "Pay the fee and download the confirmation page.",
+    "Download your admit card and take the exam. You may sit both sessions, and the better score counts.",
+    "For seats in NITs and IIITs, register for JoSAA counselling after the results. The dates are announced later."
+   ],
+   "documents": [
+    "Class 10 certificate or mark sheet",
+    "Recent photograph and your signature, scanned",
+    "Category certificate, if it applies",
+    "UDID card or disability certificate, if it applies"
+   ],
+   "last": []
+  },
+  "jee-advanced": {
+   "source": "jeeadv",
+   "steps": [
+    "Take JEE (Main) first. Only the top 2,50,000 in the B.E./B.Tech. paper can go on.",
+    "Register for JEE (Advanced) at jeeadv.ac.in when it opens after the JEE (Main) results.",
+    "Take both papers on the exam day.",
+    "If you get a rank, join JoSAA counselling and list the IIT seats you want."
+   ],
+   "documents": null,
+   "last": []
+  },
+  "viteee": {
+   "source": "viteee",
+   "steps": [
+    "Register at viteee.vit.ac.in with a mobile number and email address. They cannot be changed later.",
+    "Fill in your school and board details, and choose the Maths or the Biology version of the test.",
+    "Upload your photo, signature and photo ID, then pay the fee.",
+    "Book your test city and slot, and take the computer test.",
+    "If you get a rank, choose courses and campuses in VIT’s own online counselling. Check the yearly fee before you accept."
+   ],
+   "documents": [
+    "Recent photograph and signature, scanned",
+    "School ID card or another photo ID",
+    "Class 10 and Class 12 details"
+   ],
+   "last": [],
+   "events": [
+    {
+     "label": "Application",
+     "start": "2026-10-20",
+     "end": "2027-03-31",
+     "type": "apply"
+    },
+    {
+     "label": "Exam (tentative)",
+     "start": "2027-04-27",
+     "end": "2027-05-02",
+     "type": "exam"
+    }
+   ],
+   "note": "The exam and result dates are marked tentative on the official page.",
+   "eventSource": "viteee"
+  },
+  "nata": {
+   "source": "nata-brochure",
+   "steps": [
+    "Create a login at nata.in and fill in your personal details.",
+    "Upload your photo and signature.",
+    "Choose your test city and dates, pay the fee for each test, and keep the confirmation page.",
+    "Take the test: a drawing part on paper and a computer part.",
+    "Download your score card. In 2026 you could take up to two tests in the first phase, and the better score counted.",
+    "Apply for B.Arch. counselling or to the college with your NATA score and Class 12 marks. The score alone does not give a seat."
+   ],
+   "documents": [
+    "Colour photograph with both ears visible",
+    "Signature, scanned",
+    "Category or disability certificate, if it applies",
+    "Photo ID for the exam day"
+   ],
+   "last": [
+    {
+     "label": "Phase 1 tests, for counselling",
+     "start": "2026-04-04",
+     "end": "2026-06-13",
+     "type": "exam"
+    },
+    {
+     "label": "Phase 2 tests, for vacant seats",
+     "start": "2026-08-07",
+     "end": "2026-08-08",
+     "type": "exam"
+    }
+   ],
+   "fill": {
+    "eligibility": [
+     "Passed or taking Class 12, or a 10+3 diploma with Mathematics",
+     "For B.Arch. admission: Class 12 with Physics and Mathematics, plus one more listed subject such as Chemistry, Biology or Computer Science, with at least 45% in total",
+     "These are the 2026 rules"
+    ],
+    "pattern": [
+     "Part A: drawing and composition on paper, 3 questions, 80 marks, 90 minutes",
+     "Part B: computer-based adaptive test, 50 questions, 120 marks, 90 minutes",
+     "2026 pattern, 200 marks in total"
+    ],
+    "syllabus": [
+     "Drawing, colour and 3D composition",
+     "Visual and logical reasoning",
+     "General knowledge of architecture and design",
+     "Language, design sensitivity and basic numbers"
+    ],
+    "fee": "₹1,750 a test for General and OBC (NCL); ₹1,250 for SC, ST, EWS and PwD; ₹1,000 for transgender candidates (2026 brochure)"
+   }
+  },
+  "neet-ug": {
+   "source": "neet-bulletin",
+   "steps": [
+    "Before the form opens, make sure your name, date of birth, photo and address are right on your Aadhaar card. Get your category certificate ready.",
+    "Register at neet.nta.nic.in and note your application number.",
+    "Fill in the form and choose your exam cities and language. Tamil is one of the languages.",
+    "Upload your photos, signature, finger and thumb impressions, Class 10 certificate and category certificate.",
+    "Pay the fee and download the confirmation page. Use the correction window if you find a mistake.",
+    "Download your admit card and take the exam, on paper.",
+    "NEET does not give you a seat by itself. After the result, apply separately for Tamil Nadu counselling, and for the 15% All India Quota at mcc.nic.in if you want it."
+   ],
+   "documents": [
+    "Class 10 certificate or mark sheet",
+    "Recent photographs, taken as the bulletin says",
+    "Signature, and left and right finger and thumb impressions",
+    "Category certificate (SC, ST, OBC-NCL or EWS), if it applies",
+    "UDID card or disability certificate, if it applies",
+    "Proof of identity and address"
+   ],
+   "last": [
+    {
+     "label": "Application",
+     "start": "2026-02-08",
+     "end": "2026-03-08",
+     "type": "apply"
+    },
+    {
+     "label": "Correction window",
+     "start": "2026-03-10",
+     "end": "2026-03-12",
+     "type": "apply"
+    },
+    {
+     "label": "Exam, 2:00 p.m. to 5:00 p.m.",
+     "start": "2026-05-03",
+     "end": "2026-05-03",
+     "type": "exam"
+    }
+   ],
+   "fill": {
+    "eligibility": [
+     "At least 17 years old by 31 December of the admission year",
+     "See the bulletin for the Class 12 subjects and marks you need",
+     "These are the 2026 rules"
+    ],
+    "pattern": [
+     "180 compulsory questions in 180 minutes, 720 marks",
+     "Physics 45, Chemistry 45 and Biology 90 questions",
+     "4 marks for a right answer, minus 1 for a wrong one (2026 pattern)"
+    ],
+    "fee": "General ₹1,700; EWS and OBC-NCL ₹1,600; SC, ST, PwD and third gender ₹1,000 (2026 cycle)"
+   }
+  },
+  "cuet-ug": {
+   "source": "cuet-bulletin",
+   "steps": [
+    "List the universities and degrees you want. Read each university’s own rule on which CUET subjects it asks for.",
+    "Register at cuet.nta.nic.in and fill in the form.",
+    "Choose up to five test subjects that match those rules.",
+    "Upload your documents, pay the fee and download the confirmation page.",
+    "Take the computer test on the dates on your admit card.",
+    "After the result, apply on each university’s own website. CUET does not give seats by itself."
+   ],
+   "documents": [
+    "Recent photograph and signature, scanned",
+    "Your Class 12 subjects and school details",
+    "Category certificate, if it applies",
+    "UDID card or disability certificate, if it applies"
+   ],
+   "last": [
+    {
+     "label": "Application",
+     "start": "2026-01-03",
+     "end": "2026-01-30",
+     "type": "apply"
+    },
+    {
+     "label": "Exam (tentative dates in the bulletin)",
+     "start": "2026-05-11",
+     "end": "2026-05-31",
+     "type": "exam"
+    }
+   ],
+   "fill": {
+    "eligibility": [
+     "Passed or taking Class 12 or its equivalent",
+     "No age limit for the exam. Universities can set their own",
+     "These are the 2026 rules"
+    ],
+    "pattern": [
+     "Up to five subjects",
+     "50 compulsory questions in 60 minutes for each subject",
+     "5 marks for a right answer (2026 pattern)"
+    ],
+    "fee": "Up to three subjects: General ₹1,000; OBC-NCL and EWS ₹900; SC, ST, PwD and third gender ₹800. Each extra subject: ₹400, ₹375 or ₹350 (2026 cycle)"
+   }
+  },
+  "tn-medical-counselling": {
+   "source": "tn-mbbs",
+   "steps": [
+    "Take NEET (UG) first and get a qualifying score.",
+    "Read the prospectus at tnmedicalselection.org and apply online. Government quota and management quota are separate applications.",
+    "Upload every document with the form. The committee does not accept papers later.",
+    "Check the merit list for your rank and category.",
+    "Register for the counselling round and pay the registration fee. A refundable deposit is added if you choose private colleges.",
+    "List your colleges in order and lock the list before the round closes.",
+    "If you get a seat, pay the tuition fee, download the allotment order and join with your originals by the date on it."
+   ],
+   "documents": [
+    "NEET (UG) admit card and score card",
+    "Class 10, 11 and 12 mark sheets",
+    "Transfer Certificate",
+    "Nativity certificate, if it applies to you",
+    "Permanent community certificate, if you claim a reserved place",
+    "Bonafide certificate for Classes 6 to 12 in government schools, signed as the prospectus says, for the 7.5% quota",
+    "First Graduate or income certificate, if you claim a concession"
+   ],
+   "last": [
+    {
+     "label": "Applications opened",
+     "start": "2026-06-29",
+     "end": "2026-06-29",
+     "type": "apply"
+    },
+    {
+     "label": "Round 1 counselling",
+     "start": "2026-08-13",
+     "end": "2026-08-19",
+     "type": "exam"
+    },
+    {
+     "label": "Round 1 result",
+     "start": "2026-08-20",
+     "end": "2026-08-20",
+     "type": "exam"
+    },
+    {
+     "label": "Last date to join, round 1",
+     "start": "2026-08-28",
+     "end": "2026-08-28",
+     "type": "exam"
+    }
+   ],
+   "fill": {
+    "fee": "₹500 for government quota, no fee for SC, SCA and ST; ₹1,000 for management quota (2026 cycle)"
+   }
+  },
+  "tn-ayush-admission": {
+   "source": "tn-ayush-prospectus",
+   "steps": [
+    "For BSMS, BAMS, BHMS and BUMS, take NEET (UG) first. BNYS uses Class 12 marks and does not need NEET.",
+    "Read the prospectus for your course at tnayushselection.org.",
+    "Register online and pay the fee. Apply separately for the government quota, the management quota and the All India quota.",
+    "Upload your documents as PDF files.",
+    "Check the rank list for your course and quota.",
+    "Pay the processing and advance fees, then list your colleges in order when the round opens.",
+    "If you get a seat, download the allotment order and join by the date on it."
+   ],
+   "documents": [
+    "NEET (UG) score card (not needed for BNYS)",
+    "Class 10 mark sheet or birth certificate",
+    "Class 11 and Class 12 mark sheets, both sides",
+    "Nativity certificate",
+    "Permanent community certificate, if you claim a reserved place",
+    "Income certificate, if you claim a concession"
+   ],
+   "last": [
+    {
+     "label": "Online application",
+     "start": "2026-07-13",
+     "end": "2026-08-07",
+     "type": "apply"
+    }
+   ],
+   "lastSource": "tn-ayush"
+  },
+  "tn-nursing-allied-health-admission": {
+   "source": "tn-ahs",
+   "steps": [
+    "Read the prospectus at tnmedicalselection.org. One application fee covers nursing, pharmacy, speech and hearing, prosthetics and the allied health degrees.",
+    "Fill in one online application only. You cannot change it after you submit, so check it with a parent or teacher.",
+    "Pay the fee and upload every document before the last date and time.",
+    "Check the merit list, which is made from your Class 12 marks.",
+    "When counselling opens, choose your course and college in order.",
+    "If you get a seat, download the allotment order and join by the date on it."
+   ],
+   "documents": [
+    "Class 10 mark sheet",
+    "Class 12 mark sheets",
+    "Transfer Certificate",
+    "Nativity certificate",
+    "Community certificate, if you claim a reserved place",
+    "Proof of where you studied Classes 6 to 12",
+    "First Graduate certificate, if you claim it",
+    "Parent’s community certificate",
+    "Special category certificates, if they apply"
+   ],
+   "last": [
+    {
+     "label": "Online application",
+     "start": "2026-06-21",
+     "end": "2026-07-03",
+     "type": "apply"
+    }
+   ],
+   "fill": {
+    "fee": "₹500, which covers all these courses; no fee for SC, SCA and ST (2026 cycle)"
+   }
+  },
+  "tngasa": {
+   "source": "dce-guidelines",
+   "steps": [
+    "Choose your colleges and degrees. Check the Class 12 subjects each degree asks for.",
+    "Register at tngasa.in and fill in one online application.",
+    "Upload your documents and pay the fee.",
+    "Watch for the rank list on the website of each college you chose.",
+    "Go to counselling on the date for your rank, with your originals.",
+    "Pay the college fee and keep the receipt.",
+    "For aided and private colleges, apply on each college’s own website as well. They do not all wait for TNGASA."
+   ],
+   "documents": [
+    "Class 12 mark sheet",
+    "Transfer Certificate",
+    "Community certificate, if it applies",
+    "Proof for a special quota such as sports, NCC, ex-servicemen or disability, if you claim one",
+    "Eligibility certificate, if you studied under another board"
+   ],
+   "last": [
+    {
+     "label": "Online application, first window",
+     "start": "2026-05-07",
+     "end": "2026-05-29",
+     "type": "apply"
+    }
+   ],
+   "lastSource": "tngasa-news",
+   "fill": {
+    "fee": "₹48 application fee and ₹2 registration fee; SC and ST pay only ₹2 (2026 cycle)"
+   }
+  }
+ }
+}

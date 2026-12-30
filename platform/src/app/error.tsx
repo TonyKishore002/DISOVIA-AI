@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({ reset }: { error: Error; reset: () => void }) { return <div className="page wrap"><header className="page-head"><p className="eyebrow">Something went wrong</p><h1 className="title">This page did not load</h1><p className="lead">The problem is on our side. Your saved information is safe.</p><div><button className="btn" onClick={reset}>Try again</button></div></header></div>; }
